@@ -79,6 +79,15 @@ def fabriquer():
     d = t(1.0); f0 = 1567.98
     ding = (np.sin(2 * np.pi * f0 * d) + 0.4 * np.sin(2 * np.pi * f0 * 2.0 * d) + 0.2 * np.sin(2 * np.pi * f0 * 3.01 * d)) * env(len(d), 0.002, 0.35)
     ecrire("ding", ding, 0.7)
+    # tampon : coup sourd sur la table + petit claquement (réel type 2)
+    d = t(0.35)
+    th = np.sin(2 * np.pi * np.cumsum(70 + 60 * np.exp(-d / 0.03)) / SR) * env(len(d), 0.001, 0.08)
+    th += passe_bas(rng.normal(0, 1, len(d)), 3000) * env(len(d), 0.0005, 0.015) * 0.8
+    ecrire("tampon", th, 0.9)
+    # papier : feuille posée / glissée (réel type 2)
+    d = t(0.3); b = rng.normal(0, 1, len(d))
+    pa = (passe_bas(b, 6000) - passe_bas(b, 1200)) * np.sin(np.pi * d / d[-1]) ** 1.5
+    ecrire("papier", pa, 0.6)
 
 
 def lire_wav(p):
@@ -130,9 +139,9 @@ def evenements(script):
     return ev
 
 
-def bande_son(script, duree, sortie: Path, base: Path):
+def bande_son(script, duree, sortie: Path, base: Path, ev=None):
     """mixe musique + bruitages → WAV stéréo ; renvoie le chemin"""
-    if not (SONS / "eclat.wav").exists():
+    if not (SONS / "papier.wav").exists():
         fabriquer()
     n = int(duree * SR)
     mix = np.zeros(n)
@@ -149,7 +158,7 @@ def bande_son(script, duree, sortie: Path, base: Path):
         cache = {}
         alea = np.random.default_rng(sum(map(ord, str(script.get("humain", script.get("titre", "q"))))))
         humain = script.get("humain", True) is not False
-        for t0, nom, g in evenements(script):
+        for t0, nom, g in (ev if ev is not None else evenements(script)):
             if humain:                                   # bruitages joués « à la main » : volume et calage légèrement variables
                 g *= alea.uniform(0.82, 1.15); t0 += alea.uniform(-0.02, 0.03)
             x = cache.setdefault(nom, lire_wav(SONS / f"{nom}.wav"))

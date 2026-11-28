@@ -109,3 +109,14 @@ Ton : chaleureux, complice, un peu d'humour, vouvoiement, phrases courtes, 2-3 e
 - Ajoute une ligne **en haut** du tableau de `reels/historique.md` (date, dossier, sujet + n°, accroche, mot-clé principal, secondaires, « non » pour publié).
 - Réponds de façon **concise** (pas de récapitulatif détaillé du travail) avec : le chemin de `reel.mp4`, la planche de contrôle, la légende Instagram et la légende TikTok prêtes à copier (blocs de code), le commentaire épinglé, le texte de couverture, et toute question ouverte (promesse à confirmer, etc.).
 - Publication/programmation : **seulement si l'utilisateur le demande explicitement**. Alors, si Metricool est connecté : meilleur créneau avec `getBestTimeToPostByNetwork`, propose-le, puis `createScheduledPost` après son accord.
+
+
+## Réel type 2 (sur demande « réel type 2 »)
+
+Lis le point 12 de `reels/consignes.md`. Thème libre (toujours relié au produit et à `faits-produit.md`). Écris `script.json` au format décrit en tête de `reels/render_reel_type2.py` (modèle complet : `reels/sorties/2026-11-28_type2-demo/script.json`), génère des images **carrées** (`1024x1024 ( 1:1 )`) dans la DA illustrée habituelle, puis :
+```
+cd reels/sorties/<dossier>
+python3 ../../render_reel_type2.py script.json apercu/a.jpg --apercu 1.5,5,9,13,17,22   # vérifier
+python3 ../../render_reel_type2.py script.json reel.mp4
+```
+Toutes les autres règles s'appliquent (CTA vers le site, aucun prix chiffré, musique unique, description SEO, historique avec « type 2 »).

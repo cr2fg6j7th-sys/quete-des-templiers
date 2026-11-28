@@ -1,0 +1,337 @@
+{
+  "titre": "Votre ville cache un secret",
+  "type": "type2",
+  "sujet": "Démo du réel type 2 : les lieux de votre ville deviennent une quête",
+  "promesses": [
+    "ville",
+    "pret-2-minutes",
+    "prix-par-groupe",
+    "apercu-gratuit"
+  ],
+  "musique": "piste-99473",
+  "duree": 24,
+  "titre_accroche": {
+    "texte": "Votre ville\ncache un **secret**.",
+    "debut": 0,
+    "fin": 3.3
+  },
+  "sous_titres": [
+    {
+      "debut": 0.15,
+      "fin": 1.25,
+      "texte": "Chaque rue"
+    },
+    {
+      "debut": 1.25,
+      "fin": 2.35,
+      "texte": "de votre **ville**"
+    },
+    {
+      "debut": 2.35,
+      "fin": 3.45,
+      "texte": "cache un **secret**."
+    },
+    {
+      "debut": 3.6,
+      "fin": 4.5,
+      "texte": "La **fontaine**,"
+    },
+    {
+      "debut": 4.5,
+      "fin": 5.4,
+      "texte": "la vieille **maison**,"
+    },
+    {
+      "debut": 5.4,
+      "fin": 6.6,
+      "texte": "la **ruelle**…"
+    },
+    {
+      "debut": 6.7,
+      "fin": 7.6,
+      "texte": "Pour vous :"
+    },
+    {
+      "debut": 7.6,
+      "fin": 8.6,
+      "texte": "des **décors**."
+    },
+    {
+      "debut": 8.6,
+      "fin": 9.6,
+      "texte": "Pour vos enfants :"
+    },
+    {
+      "debut": 9.7,
+      "fin": 10.7,
+      "texte": "des **énigmes**,"
+    },
+    {
+      "debut": 10.7,
+      "fin": 11.7,
+      "texte": "des **indices**,"
+    },
+    {
+      "debut": 11.7,
+      "fin": 12.8,
+      "texte": "un **mot secret**."
+    },
+    {
+      "debut": 13.8,
+      "fin": 14.9,
+      "texte": "D'étape en **étape**…"
+    },
+    {
+      "debut": 14.9,
+      "fin": 16.2,
+      "texte": "jusqu'au **trésor**."
+    },
+    {
+      "debut": 16.2,
+      "fin": 17.2,
+      "texte": "Même prix,"
+    },
+    {
+      "debut": 17.2,
+      "fin": 18.2,
+      "texte": "quel que soit"
+    },
+    {
+      "debut": 18.2,
+      "fin": 19.5,
+      "texte": "le **nombre d'enfants**."
+    }
+  ],
+  "planche": [
+    {
+      "type": "vide",
+      "t": 0,
+      "fin": 3.7,
+      "x": 290,
+      "y": 700,
+      "rot": -5,
+      "legende": "Lieu 1 ?"
+    },
+    {
+      "type": "vide",
+      "t": 0,
+      "fin": 4.6,
+      "x": 790,
+      "y": 675,
+      "rot": 4,
+      "legende": "Lieu 2 ?"
+    },
+    {
+      "type": "photo",
+      "t": 3.7,
+      "x": 290,
+      "y": 700,
+      "rot": -5,
+      "image": "img/fontaine.jpg",
+      "cadrage": "78% 55%",
+      "legende": "La fontaine"
+    },
+    {
+      "type": "photo",
+      "t": 4.6,
+      "x": 790,
+      "y": 675,
+      "rot": 4,
+      "image": "img/maison.jpg",
+      "cadrage": "50% 30%",
+      "legende": "La vieille maison"
+    },
+    {
+      "type": "photo",
+      "t": 5.5,
+      "x": 540,
+      "y": 1238,
+      "rot": -2,
+      "image": "img/ruelle.jpg",
+      "cadrage": "28% 55%",
+      "legende": "La ruelle"
+    },
+    {
+      "type": "tampon",
+      "t": 7.5,
+      "x": 540,
+      "y": 950,
+      "rot": -9,
+      "texte": "VUS 1 000 FOIS"
+    },
+    {
+      "type": "note",
+      "t": 9.8,
+      "x": 260,
+      "y": 1612,
+      "rot": -6,
+      "titre": "Énigme n° 1",
+      "texte": "Combien de fenêtres sur la vieille maison ?"
+    },
+    {
+      "type": "note",
+      "t": 10.8,
+      "x": 730,
+      "y": 1750,
+      "rot": 5,
+      "titre": "Indice du Grand Maître",
+      "texte": "Cherchez près de l'eau qui chante."
+    },
+    {
+      "type": "note",
+      "t": 11.8,
+      "x": 330,
+      "y": 1950,
+      "rot": -3,
+      "titre": "Mot secret",
+      "texte": "_ _ _ _ _ _ _"
+    },
+    {
+      "type": "photo",
+      "t": 13.9,
+      "x": 300,
+      "y": 2412,
+      "rot": -4,
+      "image": "img/chevaliers.jpg",
+      "cadrage": "55% 55%",
+      "legende": "Les chevaliers"
+    },
+    {
+      "type": "photo",
+      "t": 15.2,
+      "x": 740,
+      "y": 2725,
+      "rot": 5,
+      "image": "img/tresor.jpg",
+      "cadrage": "45% 72%",
+      "legende": "Le trésor !"
+    },
+    {
+      "type": "tampon",
+      "t": 16.4,
+      "x": 600,
+      "y": 2230,
+      "rot": 7,
+      "texte": "MÊME PRIX POUR TOUS"
+    }
+  ],
+  "liens": [
+    {
+      "d": "M 290 925 C 300 1075 420 1125 500 1025",
+      "t": 5.2
+    },
+    {
+      "d": "M 790 900 C 780 1075 660 1125 580 1025",
+      "t": 5.3
+    },
+    {
+      "d": "M 540 1462 C 520 1538 420 1525 330 1800",
+      "t": 9.6
+    },
+    {
+      "d": "M 330 2100 C 320 2175 300 2175 300 2200",
+      "t": 13.7
+    },
+    {
+      "d": "M 450 2450 C 560 2500 640 2475 700 2512",
+      "t": 15.0
+    }
+  ],
+  "camera": [
+    {
+      "t": 0,
+      "x": 540,
+      "y": 862,
+      "z": 0.9
+    },
+    {
+      "t": 3.2,
+      "x": 540,
+      "y": 862,
+      "z": 0.9
+    },
+    {
+      "t": 3.7,
+      "x": 540,
+      "y": 975,
+      "z": 1.0
+    },
+    {
+      "t": 6.4,
+      "x": 540,
+      "y": 1075,
+      "z": 0.98
+    },
+    {
+      "t": 9.3,
+      "x": 540,
+      "y": 1100,
+      "z": 0.95
+    },
+    {
+      "t": 9.8,
+      "x": 540,
+      "y": 1662,
+      "z": 1.0
+    },
+    {
+      "t": 13.3,
+      "x": 540,
+      "y": 1750,
+      "z": 0.98
+    },
+    {
+      "t": 13.8,
+      "x": 540,
+      "y": 2450,
+      "z": 1.0
+    },
+    {
+      "t": 18.3,
+      "x": 540,
+      "y": 2650,
+      "z": 0.95
+    },
+    {
+      "t": 19.0,
+      "x": 540,
+      "y": 1812,
+      "z": 0.48
+    },
+    {
+      "t": 24,
+      "x": 540,
+      "y": 1812,
+      "z": 0.46
+    }
+  ],
+  "encart": {
+    "grand": "Prête en 2 minutes",
+    "petit": "sur le site, dans votre ville",
+    "debut": 12.0,
+    "fin": 14.6
+  },
+  "fin": {
+    "debut": 19.6,
+    "titre": "Votre ville,\n**en quête.**",
+    "photos": [
+      {
+        "image": "img/chevaliers.jpg",
+        "cadrage": "55% 55%",
+        "legende": "Énigmes"
+      },
+      {
+        "image": "img/bande.jpg",
+        "cadrage": "50% 70%",
+        "legende": "Copains"
+      },
+      {
+        "image": "img/tresor.jpg",
+        "cadrage": "45% 72%",
+        "legende": "Trésor"
+      }
+    ],
+    "bouton": "CRÉER MON APERÇU GRATUIT",
+    "sous": "Détails sur notre site · lien en bio"
+  }
+}

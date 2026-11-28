@@ -1,0 +1,241 @@
+<!doctype html>
+<!-- Gabarit du « Réel type 2 » (Ma Quête Légendaire) — consigne 12 de consignes.md.
+     Direction artistique du modèle reference/type2/modele.mp4 : fond papier ancien, polaroïds scotchés qui
+     apparaissent un à un sur une grande planche, traits qui relient les étapes, notes épinglées, tampon, encart,
+     caméra qui se déplace sur la planche, sous-titres « karaoké » en pastille, carte finale avec bouton.
+     Couleurs et typographies du Réel classique (crème, bordeaux, marine, or ; DejaVu Serif Bold + DejaVu Sans Bold).
+     Piloté image par image par render_reel_type2.py : window.render(t). -->
+<html lang="fr"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"Titre";src:url("__FONTS__/DejaVuSerif-Bold.ttf") format("truetype");font-weight:700}
+@font-face{font-family:"Texte";src:url("__FONTS__/DejaVuSans-Bold.ttf") format("truetype");font-weight:700}
+:root{--bordeaux:#a33350;--bordeaux2:#97314c;--marine:#1f2a3d;--or:#9a6a2a;--creme:#fcf6ef;--papier:#f1e6d4}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{position:relative;background:#efe3cf;font-family:"Texte",sans-serif;font-weight:700;-webkit-font-smoothing:antialiased}
+/* papier ancien : dégradé crème, grain et vignettage */
+#papier{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,#f6ecdc 0%,#efe2cc 55%,#dcc8a8 100%)}
+#grain{position:absolute;inset:0;opacity:.35;mix-blend-mode:multiply}
+#vignette{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 55%,rgba(90,60,30,.22) 100%)}
+/* planche (coordonnées propres, déplacée par la caméra) */
+#planche{position:absolute;left:0;top:0;width:1080px;height:4000px;transform-origin:0 0}
+.liens{position:absolute;left:0;top:0;overflow:visible}
+.liens path{fill:none;stroke:#8c6b4a;stroke-width:4;stroke-linecap:round;stroke-dasharray:2 14}
+.item{position:absolute;transform:translate(-50%,-50%)}
+.pola{width:380px;padding:18px 18px 0;background:#fffdf8;box-shadow:0 14px 28px rgba(70,45,20,.28),0 2px 4px rgba(70,45,20,.2)}
+.pola .ph{width:344px;height:344px;overflow:hidden;background:#e9dcc6}
+.pola .ph img{width:100%;height:100%;object-fit:cover;filter:sepia(.18) saturate(.95)}
+.pola .leg{height:76px;display:flex;align-items:center;justify-content:center;font-family:"Titre";font-style:italic;font-size:32px;color:var(--marine)}
+.vide{width:380px;height:440px;border:4px dashed #a8916f;background:rgba(255,250,240,.45);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#8c6b4a}
+.vide .q{font-family:"Titre";font-style:italic;font-size:160px;line-height:1}
+.vide .leg{font-family:"Titre";font-style:italic;font-size:32px;margin-top:50px}
+.scotch{position:absolute;width:130px;height:40px;background:rgba(222,205,170,.78);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.scotch.g{left:-30px;top:-10px;transform:rotate(-38deg)}
+.scotch.d{right:-30px;top:-10px;transform:rotate(38deg)}
+.note{width:390px;padding:22px 26px 24px;background:#f7efdf;box-shadow:0 8px 18px rgba(70,45,20,.22);border:1px solid #e2d3b6}
+.note .tt{font-family:"Titre";font-size:32px;color:var(--marine);border-bottom:2px solid #d8c7a6;padding-bottom:6px;margin-bottom:8px}
+.note .tx{font-family:"Titre";font-style:italic;font-size:30px;color:#5a4632;line-height:1.3}
+.tampon{font-family:"Texte";font-size:50px;letter-spacing:.06em;color:var(--bordeaux);border:6px solid var(--bordeaux);border-radius:10px;padding:10px 26px;opacity:.88;mix-blend-mode:multiply;white-space:nowrap}
+/* éléments fixes à l'écran */
+.c{position:absolute;left:540px;transform:translate(-50%,-50%);text-align:center}
+#titre{top:270px;width:960px;white-space:pre-line;font-family:"Titre";font-size:74px;line-height:1.12;color:var(--marine)}
+#titre b,.fin-titre b{color:var(--bordeaux2)}
+#encart{top:250px;background:var(--marine);color:#fff;padding:20px 44px 18px;border-radius:12px;box-shadow:0 12px 26px rgba(31,42,61,.3);white-space:nowrap}
+#encart .g{font-family:"Titre";font-size:58px;line-height:1.1}
+#encart .p{font-family:"Texte";font-size:24px;opacity:.85;margin-top:6px}
+#soustitre{top:1290px;max-width:820px;background:#fffdf8;color:var(--marine);font-size:44px;line-height:1.25;padding:14px 30px;border-radius:18px;box-shadow:0 10px 24px rgba(70,45,20,.22);white-space:nowrap}
+#soustitre b{color:var(--bordeaux)}
+#soustitre span{display:inline-block}
+#fin{position:absolute;inset:0;opacity:0}
+.fin-marque{top:230px;font-family:"Texte";font-size:44px;letter-spacing:.14em;padding-left:.14em;color:var(--bordeaux);white-space:nowrap}
+.fin-filet{top:290px;width:260px;height:4px;background:#c09e7c;border-radius:2px}
+.fin-titre{top:420px;width:960px;white-space:pre-line;font-family:"Titre";font-size:84px;line-height:1.1;color:var(--marine)}
+.eventail{position:absolute;left:540px;top:820px;width:0;height:0}
+.eventail .item .pola{width:300px;padding:14px 14px 0}
+.eventail .item .ph{width:272px;height:272px}
+.eventail .item .leg{height:54px;font-size:26px}
+.fin-bouton{top:1130px;font-family:"Texte";font-size:34px;letter-spacing:.04em;color:#fff;background:var(--marine);padding:24px 54px;border-radius:999px;box-shadow:0 12px 26px rgba(31,42,61,.3);white-space:nowrap}
+.fin-sous{top:1225px;font-family:"Texte";font-size:30px;color:var(--bordeaux);white-space:nowrap}
+</style></head>
+<body>
+<div id="papier"></div>
+<svg id="grain" width="1080" height="1920"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .35  0 0 0 0 .22  0 0 0 .55 0"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+<div id="planche"><svg class="liens" width="1080" height="4000"></svg></div>
+<div id="vignette"></div>
+<div id="titre" class="c" data-cle></div>
+<div id="encart" class="c" data-cle><div class="g"></div><div class="p"></div></div>
+<div id="soustitre" class="c" data-cle></div>
+<div id="fin">
+  <div class="c fin-marque" data-cle>MA QUÊTE LÉGENDAIRE</div>
+  <div class="c fin-filet"></div>
+  <div class="c fin-titre" data-cle></div>
+  <div class="eventail"></div>
+  <div class="c fin-bouton" data-cle></div>
+  <div class="c fin-sous" data-cle></div>
+</div>
+<script>
+const D = __DATA__;
+const $ = (s, r = document) => r.querySelector(s);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const ease = x => 1 - Math.pow(1 - clamp(x), 3);
+const easeIO = x => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const easeBack = x => { x = clamp(x); const c = 1.7; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;");
+const gras = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+let hs = [...String(D.humain ?? D.titre ?? "q")].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 2147483647, 97) || 97;
+const hr = () => (hs = (hs * 48271) % 2147483647) / 2147483647, hv = (a, b) => a + (b - a) * hr();
+
+// ---- planche ----
+const P = $("#planche"), L = $(".liens", P);
+const pola = (o, cls = "") => `<div class="pola ${cls}"><div class="ph"><img src="${o.image}" style="object-position:${o.cadrage || "50% 50%"}"></div><div class="leg">${esc(o.legende)}</div><span class="scotch g"></span><span class="scotch d"></span></div>`;
+const items = (D.planche || []).map((o, k) => {
+  const el = document.createElement("div");
+  el.className = "item"; el.style.left = o.x + "px"; el.style.top = o.y + "px";
+  o.rot = o.rot ?? hv(-5, 5);
+  if (o.type === "photo") el.innerHTML = pola(o);
+  else if (o.type === "vide") el.innerHTML = `<div class="vide"><div class="q">?</div><div class="leg">${esc(o.legende || "?")}</div></div>`;
+  else if (o.type === "note") el.innerHTML = `<div class="note"><div class="tt">${esc(o.titre)}</div><div class="tx">${esc(o.texte)}</div></div>`;
+  else if (o.type === "tampon") el.innerHTML = `<div class="tampon">${esc(o.texte)}</div>`;
+  P.appendChild(el);
+  return {o, el};
+});
+let lignes = "";
+(D.liens || []).forEach((l, k) => { lignes += `<path d="${l.d}" data-t="${l.t}" data-k="${k}"/>`; });
+L.innerHTML = lignes;
+L.querySelectorAll("path").forEach(p => { const n = p.getTotalLength(); p.dataset.n = n; });
+
+// ---- carte finale ----
+const F = D.fin || {};
+$(".fin-titre").innerHTML = gras(F.titre || "");
+$(".fin-bouton").textContent = (F.bouton || "CRÉER MON APERÇU GRATUIT") + " →";
+$(".fin-sous").textContent = F.sous || "Détails sur notre site · lien en bio";
+const fan = (F.photos || []).map((o, k, a) => {
+  const el = document.createElement("div");
+  el.className = "item";
+  const dx = (k - (a.length - 1) / 2) * 280, r = (k - (a.length - 1) / 2) * 7;
+  el.style.left = dx + "px"; el.style.top = Math.abs(dx) * 0.12 + "px";
+  el.innerHTML = pola(o); el.dataset.r = r;
+  $(".eventail").appendChild(el);
+  return el;
+});
+
+// ---- caméra (images-clés) ----
+const CAM = D.camera || [{t: 0, x: 540, y: 900, z: 1}];
+function camera(t) {
+  let a = CAM[0], b = CAM[CAM.length - 1];
+  for (let i = 0; i < CAM.length - 1; i++) if (t >= CAM[i].t && t <= CAM[i + 1].t) { a = CAM[i]; b = CAM[i + 1]; break; }
+  if (t <= CAM[0].t) a = b = CAM[0];
+  const q = a === b ? 0 : easeIO((t - a.t) / Math.max(.01, b.t - a.t));
+  const m = (u, v) => u + (v - u) * q;
+  return {x: m(a.x, b.x), y: m(a.y, b.y), z: m(a.z ?? 1, b.z ?? 1)};
+}
+const ECRAN_Y = D.ecran_y || 960;      // point de l'écran où se trouve le centre de la caméra
+
+window.render = function (t) {
+  const c = camera(t);
+  // léger tremblé de caméra tenue à la main
+  const tx = 2.2 * Math.sin(t * .8 + 1.3) + .8 * Math.sin(t * 2.1), ty = 1.6 * Math.cos(t * .7) + .6 * Math.sin(t * 1.7 + .4);
+  P.style.transform = `translate(${540 - c.x * c.z + tx}px, ${ECRAN_Y - c.y * c.z + ty}px) scale(${c.z})`;
+
+  for (const {o, el} of items) {
+    const u = t - o.t, fin = o.fin ?? 1e9;
+    const sortie = clamp((t - fin) / .25);
+    let op = 0, sc = 1, rot = o.rot, dy = 0;
+    if (o.type === "photo" || o.type === "vide") { const p = (u) / .4; op = clamp(p * 3); sc = .55 + .45 * easeBack(p); rot = o.rot * (.3 + .7 * ease(p)); }
+    else if (o.type === "note") { const p = u / .45; op = clamp(p * 3); dy = (1 - ease(p)) * 60; rot = o.rot + (1 - ease(p)) * 8; }
+    else if (o.type === "tampon") { const p = u / .22; op = clamp(p * 4); sc = 1 + 1.2 * (1 - ease(p)); }
+    el.style.display = u < 0 || sortie >= 1 ? "none" : "block";
+    el.style.opacity = op * (1 - sortie);
+    el.style.transform = `translate(-50%,-50%) translateY(${dy}px) rotate(${rot}deg) scale(${sc})`;
+  }
+  L.querySelectorAll("path[data-t]").forEach(p => {       // liens pointillés (le tracé progressif est géré dans ajuster)
+    p.style.visibility = t < +p.dataset.t ? "hidden" : "visible";
+  });
+
+  // titre d'accroche (début)
+  const T = D.titre_accroche || {}, ti = $("#titre");
+  ti.innerHTML = gras(T.texte || "");
+  const tA = clamp((t - (T.debut ?? 0)) / .3) * (1 - clamp((t - (T.fin ?? 0)) / .35));
+  ti.style.opacity = T.debut === 0 ? (1 - clamp((t - T.fin) / .35)) : tA;
+  ti.style.transform = `translate(-50%,-50%) translateY(${(1 - ease((t - (T.debut ?? 0)) / .4)) * (T.debut === 0 ? 0 : 30)}px)`;
+
+  // encart (badge) fixe
+  const E = D.encart, en = $("#encart");
+  if (E) {
+    $(".g", en).textContent = E.grand; $(".p", en).textContent = E.petit || "";
+    const p = (t - E.debut) / .35, s = clamp((t - E.fin) / .3);
+    en.style.display = p < 0 || s >= 1 ? "none" : "block";
+    en.style.opacity = clamp(p * 3) * (1 - s);
+    en.style.transform = `translate(-50%,-50%) translateY(${(1 - ease(p)) * -50}px) scale(${.9 + .1 * easeBack(p)})`;
+  } else en.style.display = "none";
+
+  // sous-titres karaoké : un groupe de mots à la fois, mots révélés un par un
+  const st = $("#soustitre"), G = (D.sous_titres || []).find(g => t >= g.debut && t < g.fin);
+  if (G) {
+    let enGras = false;
+    const mots = String(G.texte).split(/\s+/).filter(Boolean).map(w => {
+      const debutG = enGras || w.startsWith("**"); const nb = (w.match(/\*\*/g) || []).length;
+      if (nb % 2) enGras = !enGras;
+      const propre = esc(w.replace(/\*\*/g, ""));
+      return (debutG || nb) ? `<b>${propre}</b>` : propre;
+    });
+    const u = t - G.debut;
+    st.innerHTML = mots.map((m, k) => `<span style="opacity:${clamp((u - k * .09) / .12)}">${m}</span>`).join(" ");
+    const p = u / .25, s = clamp((t - (G.fin - .12)) / .12);
+    st.style.display = "block";
+    st.style.opacity = 1 - s;
+    st.style.transform = `translate(-50%,-50%) scale(${.92 + .08 * easeBack(p)})`;
+  } else st.style.display = "none";
+
+  // carte finale
+  const fi = $("#fin"), tf = F.debut ?? 1e9, pf = clamp((t - tf) / .45);
+  fi.style.opacity = pf;
+  P.style.opacity = 1 - .85 * pf;
+  fan.forEach((el, k) => {
+    const p = (t - tf - .35 - k * .18) / .4;
+    el.style.opacity = clamp(p * 3);
+    el.style.transform = `translate(-50%,-50%) rotate(${(+el.dataset.r) * ease(p)}deg) scale(${.6 + .4 * easeBack(p)})`;
+  });
+  const bo = $(".fin-bouton"), pb = (t - tf - 1.1) / .4;
+  bo.style.opacity = clamp(pb * 3);
+  bo.style.transform = `translate(-50%,-50%) scale(${(.9 + .1 * easeBack(pb)) * (1 + .035 * Math.max(0, Math.sin((t - tf - 1.8) * Math.PI * 1.4)))})`;
+  $(".fin-sous").style.opacity = clamp((t - tf - 1.5) / .3);
+  $(".fin-titre").style.transform = `translate(-50%,-50%) translateY(${(1 - ease((t - tf - .15) / .45)) * 40}px)`;
+};
+
+// tracé progressif des liens pointillés : stroke-dashoffset sur une copie « masque » couleur papier
+window.ajuster = function () {
+  L.querySelectorAll("path").forEach(p => {
+    const n = +p.dataset.n, m = p.cloneNode();
+    m.removeAttribute("data-t"); m.setAttribute("class", "masque");
+    m.style.stroke = "#efe3cf"; m.style.strokeWidth = 12; m.style.strokeDasharray = `${n} ${n}`;
+    m.dataset.n = n; m.dataset.t2 = p.dataset.t;
+    L.appendChild(m);
+  });
+  const old = window.render;
+  window.render = t => {
+    old(t);
+    L.querySelectorAll("path.masque").forEach(m => {
+      const n = +m.dataset.n, q = ease((t - +m.dataset.t2) / .7);
+      m.style.strokeDashoffset = -n * q;          // le masque glisse et découvre le pointillé
+      m.style.display = (q >= 1 || t < +m.dataset.t2) ? "none" : "inline";
+      m.style.opacity = 1;
+    });
+  };
+};
+
+window.controle = function () {
+  const err = [];
+  document.querySelectorAll("[data-cle]").forEach(e => {
+    let p = e; while (p && p !== document.body) { const cs = getComputedStyle(p); if (cs.display === "none" || +cs.opacity < .5) return; p = p.parentElement; }
+    const r = e.getBoundingClientRect(), nom = e.textContent.trim().slice(0, 40);
+    if (!nom) return;
+    if (r.top < 125) err.push(`« ${nom} » au-dessus de y=130 (${r.top | 0})`);
+    if (r.bottom > 1480) err.push(`« ${nom} » sous y=1480 (${r.bottom | 0})`);
+    if (r.left < 40 || r.right > 1040) err.push(`« ${nom} » sort de l'écran (${r.left | 0}→${r.right | 0})`);
+    if (r.right > 940 && r.bottom > 1000 && r.top < 1750) err.push(`« ${nom} » dans la colonne de boutons`);
+  });
+  return err;
+};
+</script>
+</body></html>
