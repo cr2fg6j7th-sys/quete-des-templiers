@@ -51,3 +51,4 @@ reels/sorties/*/apercu/
 # modèles de voix (téléchargés par reels/voix.py)
 reels/.modeles/
 reels/sorties/*/voix/
+reels/sorties/*/separation/

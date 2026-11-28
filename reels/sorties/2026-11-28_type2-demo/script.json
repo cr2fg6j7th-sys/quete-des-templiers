@@ -247,9 +247,19 @@
     "bouton": "CRÉER MON APERÇU GRATUIT",
     "sous": "Détails sur notre site · lien en bio"
   },
-  "voix_fichier": "voix-off-montee.mp3",
+  "voix_fichier": "voix-off-mixee.mp3",
   "bruitages": false,
   "sous_titres": [
+    {
+      "debut": 0.0,
+      "fin": 0.68,
+      "texte": "Votre **ville**"
+    },
+    {
+      "debut": 0.68,
+      "fin": 1.8,
+      "texte": "cache un **secret**."
+    },
     {
       "debut": 1.83,
       "fin": 2.92,
