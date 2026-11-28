@@ -119,4 +119,4 @@ cd reels/sorties/<dossier>
 python3 ../../render_reel_type2.py script.json apercu/a.jpg --apercu 1.5,5,9,13,17,22   # vérifier
 python3 ../../render_reel_type2.py script.json reel.mp4
 ```
-Toutes les autres règles s'appliquent (CTA vers le site, aucun prix chiffré, musique unique, description SEO, historique avec « type 2 »).
+Voix off féminine : bloc `voix` du script (voir consigne 13 et `reels/voix.py` ; prérequis : `pip install kokoro-onnx soundfile`, `apt-get install -y espeak-ng`, accès huggingface.co/github.com pour le premier téléchargement du modèle). Toutes les autres règles s'appliquent (CTA vers le site, aucun prix chiffré, musique unique, description SEO, historique avec « type 2 »).

@@ -18,6 +18,7 @@ import argparse, json, math, subprocess, sys
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 from sons import bande_son
+import voix as VOIX
 
 ICI = Path(__file__).resolve().parent
 FPS, W, H = 30, 1080, 1920
@@ -71,7 +72,24 @@ def main():
     ap.add_argument("--force", action="store_true"); ap.add_argument("--apercu")
     a = ap.parse_args()
     sp, sortie = Path(a.script).resolve(), Path(a.sortie).resolve()
-    s, err = charger(sp)
+    pistes = None
+    s0 = json.loads(sp.read_text(encoding="utf-8"))
+    if s0.get("voix"):                                 # voix off : sous-titres et repères calés sur la voix réelle
+        print("Voix off :")
+        pistes, st, rep = VOIX.preparer(s0, sp.parent / "voix")
+        s0["sous_titres"] = st
+        def caler(o):
+            if "sur" in o:
+                i, j = o["sur"]; o["t"] = round(rep[(i, j)] + o.get("decalage", 0), 3)
+            if "fin_sur" in o:
+                i, j = o["fin_sur"]; o["fin"] = round(rep[(i, j)], 3)
+        for o in s0.get("planche", []) + s0.get("liens", []): caler(o)
+        if s0.get("encart") and "sur" in s0["encart"]:
+            i, j = s0["encart"]["sur"]; s0["encart"]["debut"] = rep[(i, j)]; s0["encart"]["fin"] = s0["encart"]["debut"] + s0["encart"].get("duree", 2.6)
+        tmpj = sp.parent / "_script_voix.json"; tmpj.write_text(json.dumps(s0, ensure_ascii=False), encoding="utf-8")
+        s, err = charger(tmpj); tmpj.unlink()
+    else:
+        s, err = charger(sp)
     if err and not a.force:
         sys.exit("Script refusé :\n- " + "\n- ".join(err))
     html = (ICI / "gabarit-type2.html").read_text(encoding="utf-8")
@@ -102,7 +120,7 @@ def main():
                 page.screenshot(path=str(f), type="jpeg", quality=92); print(f)
             nav.close(); tmp.unlink(missing_ok=True); return
         wav = sortie.with_suffix(".tmp.wav")
-        bande_son(s, duree, wav, sp.parent, evenements(s))
+        bande_son(s, duree, wav, sp.parent, evenements(s), pistes)
         tmp_mp4 = sortie.with_suffix(".tmp.mp4")
         ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-",
                                "-i", str(wav), "-map", "0:v", "-map", "1:a", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "44100",

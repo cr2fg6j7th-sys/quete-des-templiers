@@ -15,93 +15,6 @@
     "debut": 0,
     "fin": 3.3
   },
-  "sous_titres": [
-    {
-      "debut": 0.15,
-      "fin": 1.25,
-      "texte": "Chaque rue"
-    },
-    {
-      "debut": 1.25,
-      "fin": 2.35,
-      "texte": "de votre **ville**"
-    },
-    {
-      "debut": 2.35,
-      "fin": 3.45,
-      "texte": "cache un **secret**."
-    },
-    {
-      "debut": 3.6,
-      "fin": 4.5,
-      "texte": "La **fontaine**,"
-    },
-    {
-      "debut": 4.5,
-      "fin": 5.4,
-      "texte": "la vieille **maison**,"
-    },
-    {
-      "debut": 5.4,
-      "fin": 6.6,
-      "texte": "la **ruelle**…"
-    },
-    {
-      "debut": 6.7,
-      "fin": 7.6,
-      "texte": "Pour vous :"
-    },
-    {
-      "debut": 7.6,
-      "fin": 8.6,
-      "texte": "des **décors**."
-    },
-    {
-      "debut": 8.6,
-      "fin": 9.6,
-      "texte": "Pour vos enfants :"
-    },
-    {
-      "debut": 9.7,
-      "fin": 10.7,
-      "texte": "des **énigmes**,"
-    },
-    {
-      "debut": 10.7,
-      "fin": 11.7,
-      "texte": "des **indices**,"
-    },
-    {
-      "debut": 11.7,
-      "fin": 12.8,
-      "texte": "un **mot secret**."
-    },
-    {
-      "debut": 13.8,
-      "fin": 14.9,
-      "texte": "D'étape en **étape**…"
-    },
-    {
-      "debut": 14.9,
-      "fin": 16.2,
-      "texte": "jusqu'au **trésor**."
-    },
-    {
-      "debut": 16.2,
-      "fin": 17.2,
-      "texte": "Même prix,"
-    },
-    {
-      "debut": 17.2,
-      "fin": 18.2,
-      "texte": "quel que soit"
-    },
-    {
-      "debut": 18.2,
-      "fin": 19.5,
-      "texte": "le **nombre d'enfants**."
-    }
-  ],
   "planche": [
     {
       "type": "vide",
@@ -110,7 +23,11 @@
       "x": 290,
       "y": 700,
       "rot": -5,
-      "legende": "Lieu 1 ?"
+      "legende": "Lieu 1 ?",
+      "fin_sur": [
+        1,
+        0
+      ]
     },
     {
       "type": "vide",
@@ -119,7 +36,11 @@
       "x": 790,
       "y": 675,
       "rot": 4,
-      "legende": "Lieu 2 ?"
+      "legende": "Lieu 2 ?",
+      "fin_sur": [
+        1,
+        1
+      ]
     },
     {
       "type": "photo",
@@ -129,7 +50,11 @@
       "rot": -5,
       "image": "img/fontaine.jpg",
       "cadrage": "78% 55%",
-      "legende": "La fontaine"
+      "legende": "La fontaine",
+      "sur": [
+        1,
+        0
+      ]
     },
     {
       "type": "photo",
@@ -139,7 +64,11 @@
       "rot": 4,
       "image": "img/maison.jpg",
       "cadrage": "50% 30%",
-      "legende": "La vieille maison"
+      "legende": "La vieille maison",
+      "sur": [
+        1,
+        1
+      ]
     },
     {
       "type": "photo",
@@ -149,7 +78,11 @@
       "rot": -2,
       "image": "img/ruelle.jpg",
       "cadrage": "28% 55%",
-      "legende": "La ruelle"
+      "legende": "La ruelle",
+      "sur": [
+        1,
+        2
+      ]
     },
     {
       "type": "tampon",
@@ -157,7 +90,11 @@
       "x": 540,
       "y": 950,
       "rot": -9,
-      "texte": "VUS 1 000 FOIS"
+      "texte": "VUS 1 000 FOIS",
+      "sur": [
+        2,
+        1
+      ]
     },
     {
       "type": "note",
@@ -166,7 +103,11 @@
       "y": 1612,
       "rot": -6,
       "titre": "Énigme n° 1",
-      "texte": "Combien de fenêtres sur la vieille maison ?"
+      "texte": "Combien de fenêtres sur la vieille maison ?",
+      "sur": [
+        3,
+        1
+      ]
     },
     {
       "type": "note",
@@ -175,7 +116,11 @@
       "y": 1750,
       "rot": 5,
       "titre": "Indice du Grand Maître",
-      "texte": "Cherchez près de l'eau qui chante."
+      "texte": "Cherchez près de l'eau qui chante.",
+      "sur": [
+        3,
+        2
+      ]
     },
     {
       "type": "note",
@@ -184,7 +129,11 @@
       "y": 1950,
       "rot": -3,
       "titre": "Mot secret",
-      "texte": "_ _ _ _ _ _ _"
+      "texte": "_ _ _ _ _ _ _",
+      "sur": [
+        3,
+        3
+      ]
     },
     {
       "type": "photo",
@@ -194,7 +143,11 @@
       "rot": -4,
       "image": "img/chevaliers.jpg",
       "cadrage": "55% 55%",
-      "legende": "Les chevaliers"
+      "legende": "Les chevaliers",
+      "sur": [
+        4,
+        0
+      ]
     },
     {
       "type": "photo",
@@ -204,7 +157,11 @@
       "rot": 5,
       "image": "img/tresor.jpg",
       "cadrage": "45% 72%",
-      "legende": "Le trésor !"
+      "legende": "Le trésor !",
+      "sur": [
+        4,
+        1
+      ]
     },
     {
       "type": "tampon",
@@ -212,29 +169,58 @@
       "x": 600,
       "y": 2230,
       "rot": 7,
-      "texte": "MÊME PRIX POUR TOUS"
+      "texte": "MÊME PRIX POUR TOUS",
+      "sur": [
+        5,
+        0
+      ]
     }
   ],
   "liens": [
     {
       "d": "M 290 925 C 300 1075 420 1125 500 1025",
-      "t": 5.2
+      "t": 5.2,
+      "sur": [
+        1,
+        2
+      ],
+      "decalage": -0.3
     },
     {
       "d": "M 790 900 C 780 1075 660 1125 580 1025",
-      "t": 5.3
+      "t": 5.3,
+      "sur": [
+        1,
+        2
+      ],
+      "decalage": -0.2
     },
     {
       "d": "M 540 1462 C 520 1538 420 1525 330 1800",
-      "t": 9.6
+      "t": 9.6,
+      "sur": [
+        3,
+        0
+      ],
+      "decalage": 0.2
     },
     {
       "d": "M 330 2100 C 320 2175 300 2175 300 2200",
-      "t": 13.7
+      "t": 13.7,
+      "sur": [
+        4,
+        0
+      ],
+      "decalage": -0.25
     },
     {
       "d": "M 450 2450 C 560 2500 640 2475 700 2512",
-      "t": 15.0
+      "t": 15.0,
+      "sur": [
+        4,
+        1
+      ],
+      "decalage": -0.25
     }
   ],
   "camera": [
@@ -308,8 +294,11 @@
   "encart": {
     "grand": "Prête en 2 minutes",
     "petit": "sur le site, dans votre ville",
-    "debut": 12.0,
-    "fin": 14.6
+    "sur": [
+      3,
+      "fin"
+    ],
+    "duree": 2.4
   },
   "fin": {
     "debut": 19.6,
@@ -333,5 +322,69 @@
     ],
     "bouton": "CRÉER MON APERÇU GRATUIT",
     "sous": "Détails sur notre site · lien en bio"
+  },
+  "voix": {
+    "voix": "ff_siwis",
+    "vitesse": 0.9,
+    "phrases": [
+      {
+        "debut": 0.2,
+        "texte": "Chaque rue de votre ville cache un secret.",
+        "sous_titres": [
+          "Chaque rue",
+          "de votre **ville**",
+          "cache un **secret**."
+        ]
+      },
+      {
+        "debut": 3.6,
+        "texte": "La fontaine, la vieille maison, la ruelle…",
+        "sous_titres": [
+          "La **fontaine**,",
+          "la vieille **maison**,",
+          "la **ruelle**…"
+        ]
+      },
+      {
+        "debut": 6.9,
+        "texte": "Pour vous, ce sont des décors.",
+        "sous_titres": [
+          "Pour vous,",
+          "ce sont des **décors**."
+        ]
+      },
+      {
+        "debut": 8.8,
+        "texte": "Pour vos enfants : des énigmes, des indices, un mot secret.",
+        "sous_titres": [
+          "Pour vos enfants :",
+          "des **énigmes**,",
+          "des **indices**,",
+          "un **mot secret**."
+        ]
+      },
+      {
+        "debut": 13.8,
+        "texte": "D'étape en étape, jusqu'au trésor.",
+        "sous_titres": [
+          "D'étape en **étape**,",
+          "jusqu'au **trésor**."
+        ]
+      },
+      {
+        "debut": 16.2,
+        "texte": "Le même prix, quel que soit le nombre d'enfants.",
+        "sous_titres": [
+          "Le même prix,",
+          "quel que soit",
+          "le **nombre d'enfants**."
+        ]
+      },
+      {
+        "debut": 19.9,
+        "texte": "Votre ville, en quête. Créez votre aperçu gratuit !",
+        "sous_titres": []
+      }
+    ]
   }
 }

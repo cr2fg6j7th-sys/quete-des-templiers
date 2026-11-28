@@ -139,7 +139,7 @@ def evenements(script):
     return ev
 
 
-def bande_son(script, duree, sortie: Path, base: Path, ev=None):
+def bande_son(script, duree, sortie: Path, base: Path, ev=None, voix=None):
     """mixe musique + bruitages → WAV stéréo ; renvoie le chemin"""
     if not (SONS / "papier.wav").exists():
         fabriquer()
@@ -153,7 +153,14 @@ def bande_son(script, duree, sortie: Path, base: Path, ev=None):
         mus = np.pad(mus, (0, n - len(mus)))
         tt = np.arange(n) / SR
         fondu = np.minimum(1, tt / 0.5) * np.clip((duree - tt) / 1.5, 0, 1)
-        mix += mus * fondu * 10 ** (script.get("musique_db", -12) / 20)
+        gm = fondu * 10 ** (script.get("musique_db", -12) / 20)
+        if voix:                                   # la musique s'efface sous la voix (-9 dB), en douceur
+            pres = np.zeros(n)
+            for t0, x in voix:
+                i = int(t0 * SR); pres[i:i + len(x)] = 1
+            k = int(.25 * SR); pres = np.convolve(pres, np.ones(k) / k, mode="same")
+            gm = gm * (1 - .65 * np.clip(pres, 0, 1))
+        mix += mus * gm
     if script.get("bruitages", True):
         cache = {}
         alea = np.random.default_rng(sum(map(ord, str(script.get("humain", script.get("titre", "q"))))))
@@ -166,6 +173,9 @@ def bande_son(script, duree, sortie: Path, base: Path, ev=None):
             if i < n:
                 seg = x[: n - i]
                 mix[i:i + len(seg)] += seg * g
+    for t0, x in (voix or []):                    # voix off, devant tout le reste
+        i = int(t0 * SR); x = x[: max(0, n - i)]
+        mix[i:i + len(x)] += x / (np.abs(x).max() + 1e-9) * 0.85
     crete = np.abs(mix).max()
     if crete > 0.95:
         mix *= 0.95 / crete
