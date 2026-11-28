@@ -74,7 +74,13 @@ def main():
     sp, sortie = Path(a.script).resolve(), Path(a.sortie).resolve()
     pistes = None
     s0 = json.loads(sp.read_text(encoding="utf-8"))
-    if s0.get("voix"):                                 # voix off : sous-titres et repères calés sur la voix réelle
+    if s0.get("voix_fichier"):                         # voix (ou bande-son complète) enregistrée ailleurs, posée à t = 0
+        import numpy as np
+        f = (sp.parent / s0["voix_fichier"]).resolve()
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-ac", "1", "-ar", "44100", "-f", "f32le", "-"], capture_output=True, check=True).stdout
+        pistes = [(0.0, np.frombuffer(raw, np.float32).copy())]
+        s, err = charger(sp)
+    elif s0.get("voix"):                                 # voix off : sous-titres et repères calés sur la voix réelle
         print("Voix off :")
         pistes, st, rep = VOIX.preparer(s0, sp.parent / "voix")
         s0["sous_titres"] = st
