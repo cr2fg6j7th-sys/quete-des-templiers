@@ -38,3 +38,6 @@
    - Bonus : reprendre **le mot-clé principal tel quel** dans le texte de couverture (≤ 5 mots) et dans la **1re phrase du commentaire épinglé**.
    - Validation (analyse-reels) : taux de visionnage > 3 s **au-dessus de 33 %** sur les 2 premiers Reels du test (médiane du compte : 23,1 %). Sinon, retour à la scène-constat simple (point 10).
    - Dans `historique.md`, colonne Accroche : « TEST : Oui… mais ».
+12. **Deux modules de Reels (consigne du 28/11/2026)** :
+   - « Réel classique » : le module actuel (gabarit `gabarit-reel.html`, problème de parent → solution, consignes 1 à 11).
+   - « Réel type 2 » : thème libre, **direction artistique (mise en page, rythme, animations) du modèle TikTok envoyé par Nathan** (https://vm.tiktok.com/ZN8HQyKg9/, à déposer dans `reels/reference/type2/`), mais avec **les couleurs et les typographies du Réel classique** (palette crème / bordeaux / marine / or, DejaVu Serif Bold + DejaVu Sans Bold). Gabarit et moteur dédiés, à créer dès que la vidéo modèle est disponible. Les règles de fond restent valables (faits-produit, aucun prix chiffré, zones protégées, CTA vers le site, description SEO, montage humain).
