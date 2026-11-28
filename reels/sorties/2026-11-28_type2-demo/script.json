@@ -9,17 +9,17 @@
     "apercu-gratuit"
   ],
   "musique": null,
-  "duree": 24,
+  "duree": 21.02,
   "titre_accroche": {
     "texte": "Votre ville\ncache un **secret**.",
     "debut": 0,
-    "fin": 4.4
+    "fin": 1.75
   },
   "planche": [
     {
       "type": "vide",
       "t": 0,
-      "fin": 4.85,
+      "fin": 1.87,
       "x": 290,
       "y": 700,
       "rot": -5,
@@ -28,7 +28,7 @@
     {
       "type": "vide",
       "t": 0,
-      "fin": 6.16,
+      "fin": 3.18,
       "x": 790,
       "y": 675,
       "rot": 4,
@@ -36,7 +36,7 @@
     },
     {
       "type": "photo",
-      "t": 4.85,
+      "t": 1.87,
       "x": 290,
       "y": 700,
       "rot": -5,
@@ -46,7 +46,7 @@
     },
     {
       "type": "photo",
-      "t": 6.16,
+      "t": 3.18,
       "x": 790,
       "y": 675,
       "rot": 4,
@@ -56,7 +56,7 @@
     },
     {
       "type": "photo",
-      "t": 7.18,
+      "t": 4.2,
       "x": 540,
       "y": 1238,
       "rot": -2,
@@ -66,7 +66,7 @@
     },
     {
       "type": "tampon",
-      "t": 9.3,
+      "t": 6.32,
       "x": 540,
       "y": 950,
       "rot": -9,
@@ -74,7 +74,7 @@
     },
     {
       "type": "note",
-      "t": 11.25,
+      "t": 8.27,
       "x": 260,
       "y": 1612,
       "rot": -6,
@@ -83,7 +83,7 @@
     },
     {
       "type": "note",
-      "t": 11.95,
+      "t": 8.97,
       "x": 730,
       "y": 1750,
       "rot": 5,
@@ -92,7 +92,7 @@
     },
     {
       "type": "note",
-      "t": 12.85,
+      "t": 9.87,
       "x": 330,
       "y": 1950,
       "rot": -3,
@@ -101,7 +101,7 @@
     },
     {
       "type": "photo",
-      "t": 13.66,
+      "t": 10.68,
       "x": 300,
       "y": 2412,
       "rot": -4,
@@ -111,7 +111,7 @@
     },
     {
       "type": "photo",
-      "t": 15.52,
+      "t": 12.54,
       "x": 740,
       "y": 2725,
       "rot": 5,
@@ -121,7 +121,7 @@
     },
     {
       "type": "tampon",
-      "t": 16.3,
+      "t": 13.32,
       "x": 600,
       "y": 2230,
       "rot": 7,
@@ -131,23 +131,23 @@
   "liens": [
     {
       "d": "M 290 925 C 300 1075 420 1125 500 1025",
-      "t": 6.85
+      "t": 3.87
     },
     {
       "d": "M 790 900 C 780 1075 660 1125 580 1025",
-      "t": 6.95
+      "t": 3.97
     },
     {
       "d": "M 540 1462 C 520 1538 420 1525 330 1800",
-      "t": 10.4
+      "t": 7.42
     },
     {
       "d": "M 330 2100 C 320 2175 300 2175 300 2200",
-      "t": 13.45
+      "t": 10.47
     },
     {
       "d": "M 450 2450 C 560 2500 640 2475 700 2512",
-      "t": 15.3
+      "t": 12.32
     }
   ],
   "camera": [
@@ -158,61 +158,61 @@
       "z": 0.9
     },
     {
-      "t": 4.3,
+      "t": 1.55,
       "x": 540,
       "y": 862,
       "z": 0.9
     },
     {
-      "t": 4.8,
+      "t": 1.75,
       "x": 540,
       "y": 975,
       "z": 1.0
     },
     {
-      "t": 8.0,
+      "t": 5.02,
       "x": 540,
       "y": 1075,
       "z": 0.98
     },
     {
-      "t": 9.6,
+      "t": 6.62,
       "x": 540,
       "y": 1100,
       "z": 0.95
     },
     {
-      "t": 10.0,
+      "t": 7.02,
       "x": 540,
       "y": 1662,
       "z": 1.0
     },
     {
-      "t": 13.2,
+      "t": 10.22,
       "x": 540,
       "y": 1750,
       "z": 0.98
     },
     {
-      "t": 13.7,
+      "t": 10.72,
       "x": 540,
       "y": 2450,
       "z": 1.0
     },
     {
-      "t": 18.1,
+      "t": 15.12,
       "x": 540,
       "y": 2650,
       "z": 0.95
     },
     {
-      "t": 18.75,
+      "t": 15.77,
       "x": 540,
       "y": 1812,
       "z": 0.48
     },
     {
-      "t": 24,
+      "t": 21.02,
       "x": 540,
       "y": 1812,
       "z": 0.46
@@ -221,11 +221,11 @@
   "encart": {
     "grand": "Prête en 2 minutes",
     "petit": "sur le site, dans votre ville",
-    "debut": 12.9,
-    "fin": 15.2
+    "debut": 9.92,
+    "fin": 12.22
   },
   "fin": {
-    "debut": 18.85,
+    "debut": 15.87,
     "titre": "Votre ville,\n**en quête.**",
     "photos": [
       {
@@ -247,102 +247,77 @@
     "bouton": "CRÉER MON APERÇU GRATUIT",
     "sous": "Détails sur notre site · lien en bio"
   },
-  "voix_fichier": "voix-off-elevenlabs.mp3",
+  "voix_fichier": "voix-off-montee.mp3",
   "bruitages": false,
   "sous_titres": [
     {
-      "debut": 0.0,
-      "fin": 0.68,
-      "texte": "Votre **ville**"
-    },
-    {
-      "debut": 0.68,
-      "fin": 1.66,
-      "texte": "cache un **secret**."
-    },
-    {
-      "debut": 1.66,
-      "fin": 2.94,
-      "texte": "Chaque rue"
-    },
-    {
-      "debut": 2.94,
-      "fin": 3.68,
-      "texte": "de votre **ville**"
-    },
-    {
-      "debut": 3.68,
-      "fin": 4.72,
-      "texte": "cache un **secret**…"
-    },
-    {
-      "debut": 4.81,
-      "fin": 5.9,
+      "debut": 1.83,
+      "fin": 2.92,
       "texte": "La **fontaine**,"
     },
     {
-      "debut": 6.1,
-      "fin": 6.95,
+      "debut": 3.12,
+      "fin": 3.97,
       "texte": "la vieille **maison**,"
     },
     {
-      "debut": 7.12,
-      "fin": 8.14,
+      "debut": 4.14,
+      "fin": 5.16,
       "texte": "la **ruelle**…"
     },
     {
-      "debut": 8.14,
-      "fin": 8.95,
+      "debut": 5.16,
+      "fin": 5.97,
       "texte": "Pour vous,"
     },
     {
-      "debut": 9.0,
-      "fin": 9.76,
+      "debut": 6.02,
+      "fin": 6.78,
       "texte": "des **décors**."
     },
     {
-      "debut": 9.76,
-      "fin": 11.1,
+      "debut": 6.78,
+      "fin": 8.12,
       "texte": "Pour vos enfants,"
     },
     {
-      "debut": 11.18,
-      "fin": 11.9,
+      "debut": 8.2,
+      "fin": 8.92,
       "texte": "des **énigmes**,"
     },
     {
-      "debut": 11.9,
-      "fin": 12.7,
+      "debut": 8.92,
+      "fin": 9.72,
       "texte": "des **indices**,"
     },
     {
-      "debut": 12.78,
-      "fin": 13.62,
+      "debut": 9.8,
+      "fin": 10.64,
       "texte": "un **mot secret**."
     },
     {
-      "debut": 13.62,
-      "fin": 15.3,
+      "debut": 10.64,
+      "fin": 12.32,
       "texte": "D'étape en **étape**,"
     },
     {
-      "debut": 15.46,
-      "fin": 16.26,
+      "debut": 12.48,
+      "fin": 13.28,
       "texte": "jusqu'au **trésor**."
     },
     {
-      "debut": 16.26,
-      "fin": 17.25,
+      "debut": 13.28,
+      "fin": 14.27,
       "texte": "Même prix,"
     },
     {
-      "debut": 17.3,
-      "fin": 17.84,
+      "debut": 14.32,
+      "fin": 14.86,
       "texte": "quel que soit"
     },
     {
-      "debut": 17.84,
-      "fin": 18.78,
+      "debut": 14.86,
+      "fin": 15.8,
       "texte": "le **nombre d'enfants**."
     }
   ]
