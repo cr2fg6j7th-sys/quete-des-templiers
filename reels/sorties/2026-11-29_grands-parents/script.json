@@ -1,0 +1,64 @@
+{
+  "titre": "Mercredi chez Mamie",
+  "sujet": "Grands-parents qui gardent les petits-enfants (11)",
+  "promesses": ["ville", "pret-2-minutes", "prix-par-groupe", "apercu-gratuit"],
+  "musique": "piste-50276",
+  "rebours": "Fin de l'ennui dans",
+  "scenes": [
+    {
+      "type": "probleme", "debut": 0, "fin": 3.4,
+      "badge": "REGARDEZ BIEN",
+      "l1": "Mercredi chez Mamie.",
+      "l2": "**Les cartes, encore.**",
+      "image": "img/s1.jpg",
+      "prompt": "A grandmother and a grandfather sit at a cozy kitchen table shuffling a deck of blank playing cards with patient smiles, while two grandchildren aged 7 and 9 yawn hugely with bored faces, afternoon light, a cat on a chair."
+    },
+    {
+      "type": "probleme", "debut": 3.4, "fin": 7.0,
+      "surtitre": "ET APRÈS LE GOÛTER…",
+      "l1": "La télé, les écrans,",
+      "l2": "**le temps s'étire.**",
+      "stickers": ["Encore les cartes", "La télé", "On fait quoi ?", "Les écrans"],
+      "image": "img/s2.jpg",
+      "prompt": "In a cozy grandparents' living room, the grandfather dozes in an armchair in front of a television with a blank screen, the grandmother knits on the sofa, and two grandchildren aged 7 and 9 lie on the carpet looking bored, warm lamp light."
+    },
+    {
+      "type": "solution", "debut": 7.0, "fin": 10.9,
+      "surtitre": "LA SOLUTION",
+      "l1": "Une quête à vivre",
+      "l2": "**entre générations.**",
+      "pastille": "DANS VOTRE VILLE",
+      "cta": "🔗 Votre quête : **lien en bio**",
+      "image": "img/s3.jpg",
+      "prompt": "A smiling grandmother holds a smartphone with a blank screen while two grandchildren aged 7 and 9 wearing cardboard knight armor and a helmet with a red plume jump with excitement, and the grandfather laughs while putting on a golden paper crown, cozy living room."
+    },
+    {
+      "type": "benefice", "debut": 10.9, "fin": 14.5,
+      "surtitre": "PRÊTE EN 2 MINUTES",
+      "l1": "Papi lit l'énigme,",
+      "l2": "ils trouvent **l'indice.**",
+      "cta": "👀 La fin est **la meilleure**…",
+      "image": "img/s4.jpg",
+      "prompt": "In a cobbled Alsatian lane with half-timbered houses, a grandfather with a cap reads a rolled blank parchment aloud while two grandchildren aged 7 and 9 dressed as knights find a small hidden wooden token in a geranium flower box, plain walls, no inscriptions."
+    },
+    {
+      "type": "benefice", "debut": 14.5, "fin": 18.2,
+      "surtitre": "PETIT PRIX",
+      "l1": "Cousins et cousines :",
+      "l2": "**même prix.**",
+      "cta": "📲 Créez la vôtre : **lien en bio**",
+      "image": "img/s5.jpg",
+      "prompt": "A joyful group of cousins aged 7 to 10 dressed as knights with crowns and red plumed helmets cheer with their smiling grandparents in a sunny Alsatian village square with half-timbered houses and a stone fountain."
+    },
+    {
+      "type": "cta", "debut": 18.2, "fin": 22,
+      "surtitre": "MAQUETELEGENDAIRE.FR",
+      "l1": "Des souvenirs",
+      "l2": "**à trois générations.**",
+      "bouton": "CRÉER MON APERÇU GRATUIT",
+      "sous_bouton": "Détails sur notre site · lien en bio",
+      "image": "img/s6.jpg",
+      "prompt": "Grandparents and their grandchildren dressed as knights open a small glowing treasure chest together on a wooden bench in a sunny Alsatian street with half-timbered houses at golden hour, a kind old wise man with a long white beard and a burgundy cloak applauds."
+    }
+  ]
+}
