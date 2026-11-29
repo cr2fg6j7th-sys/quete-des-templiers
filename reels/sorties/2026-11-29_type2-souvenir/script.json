@@ -1,0 +1,353 @@
+{
+  "titre": "Ce qu'il retiendra de son anniversaire",
+  "type": "type2",
+  "sujet": "Réel type 2 n° 1 : on oublie le gâteau, on se souvient de l'aventure",
+  "promesses": [
+    "ville",
+    "pret-2-minutes",
+    "prix-par-groupe",
+    "apercu-gratuit"
+  ],
+  "musique": "piste-29256",
+  "musique_db": -14,
+  "voix_fichier": "voix-a.mp3",
+  "duree": 23,
+  "titre_accroche": {
+    "texte": "Ce qu'il **retiendra**\nde son anniversaire.",
+    "debut": 0,
+    "fin": 4.1
+  },
+  "sous_titres": [
+    {
+      "debut": 0.0,
+      "fin": 0.9,
+      "texte": "Dans dix ans,"
+    },
+    {
+      "debut": 0.96,
+      "fin": 2.3,
+      "texte": "il aura oublié **le gâteau**,"
+    },
+    {
+      "debut": 2.4,
+      "fin": 3.25,
+      "texte": "**les cadeaux**,"
+    },
+    {
+      "debut": 3.3,
+      "fin": 4.2,
+      "texte": "**la déco**."
+    },
+    {
+      "debut": 4.28,
+      "fin": 5.15,
+      "texte": "Mais il se souviendra"
+    },
+    {
+      "debut": 5.2,
+      "fin": 6.32,
+      "texte": "du jour où il est devenu"
+    },
+    {
+      "debut": 6.36,
+      "fin": 7.3,
+      "texte": "**chevalier**."
+    },
+    {
+      "debut": 7.38,
+      "fin": 7.94,
+      "texte": "Une **énigme**"
+    },
+    {
+      "debut": 7.94,
+      "fin": 9.2,
+      "texte": "devant la **fontaine**."
+    },
+    {
+      "debut": 9.3,
+      "fin": 10.9,
+      "texte": "Un **indice** du Grand Maître,"
+    },
+    {
+      "debut": 10.98,
+      "fin": 12.0,
+      "texte": "un **mot secret**,"
+    },
+    {
+      "debut": 12.1,
+      "fin": 12.9,
+      "texte": "et **le trésor**"
+    },
+    {
+      "debut": 12.9,
+      "fin": 14.5,
+      "texte": "dans **sa propre ville**."
+    },
+    {
+      "debut": 14.74,
+      "fin": 15.85,
+      "texte": "Prête en **2 minutes**,"
+    },
+    {
+      "debut": 15.94,
+      "fin": 16.96,
+      "texte": "même prix quel que soit"
+    },
+    {
+      "debut": 16.96,
+      "fin": 18.0,
+      "texte": "le **nombre d'enfants**."
+    }
+  ],
+  "planche": [
+    {
+      "type": "vide",
+      "t": 0,
+      "fin": 1.74,
+      "x": 270,
+      "y": 700,
+      "rot": -5,
+      "legende": "?"
+    },
+    {
+      "type": "vide",
+      "t": 0,
+      "fin": 2.46,
+      "x": 800,
+      "y": 690,
+      "rot": 4,
+      "legende": "?"
+    },
+    {
+      "type": "vide",
+      "t": 0,
+      "fin": 3.36,
+      "x": 540,
+      "y": 1170,
+      "rot": -2,
+      "legende": "?"
+    },
+    {
+      "type": "photo",
+      "t": 1.74,
+      "x": 270,
+      "y": 700,
+      "rot": -5,
+      "image": "img/gateau.jpg",
+      "legende": "Le gâteau"
+    },
+    {
+      "type": "photo",
+      "t": 2.46,
+      "x": 800,
+      "y": 690,
+      "rot": 4,
+      "image": "img/cadeaux.jpg",
+      "legende": "Les cadeaux"
+    },
+    {
+      "type": "photo",
+      "t": 3.36,
+      "x": 540,
+      "y": 1170,
+      "rot": -2,
+      "image": "img/deco.jpg",
+      "cadrage": "30% 18%",
+      "legende": "La déco"
+    },
+    {
+      "type": "tampon",
+      "t": 3.9,
+      "x": 540,
+      "y": 930,
+      "rot": -9,
+      "texte": "OUBLIÉ"
+    },
+    {
+      "type": "photo",
+      "t": 6.36,
+      "x": 540,
+      "y": 1640,
+      "rot": 2,
+      "image": "img/adoubement.jpg",
+      "cadrage": "62% 45%",
+      "legende": "Chevalier !"
+    },
+    {
+      "type": "tampon",
+      "t": 6.9,
+      "x": 560,
+      "y": 1430,
+      "rot": 6,
+      "texte": "SOUVENIR GRAVÉ"
+    },
+    {
+      "type": "note",
+      "t": 7.5,
+      "x": 770,
+      "y": 1960,
+      "rot": 5,
+      "titre": "Énigme n° 1",
+      "texte": "Combien de bassins a la fontaine ?"
+    },
+    {
+      "type": "photo",
+      "t": 8.34,
+      "x": 290,
+      "y": 2030,
+      "rot": -4,
+      "image": "img/fontaine.jpg",
+      "cadrage": "72% 60%",
+      "legende": "La fontaine"
+    },
+    {
+      "type": "note",
+      "t": 9.4,
+      "x": 770,
+      "y": 2260,
+      "rot": -4,
+      "titre": "Indice du Grand Maître",
+      "texte": "Regardez sous le vieux banc."
+    },
+    {
+      "type": "note",
+      "t": 11.08,
+      "x": 290,
+      "y": 2370,
+      "rot": 3,
+      "titre": "Mot secret",
+      "texte": "C _ E V _ L I E R"
+    },
+    {
+      "type": "photo",
+      "t": 12.38,
+      "x": 560,
+      "y": 2700,
+      "rot": 3,
+      "image": "img/tresor.jpg",
+      "cadrage": "45% 55%",
+      "legende": "Le trésor !"
+    },
+    {
+      "type": "tampon",
+      "t": 15.98,
+      "x": 560,
+      "y": 2470,
+      "rot": -7,
+      "texte": "MÊME PRIX POUR TOUS"
+    }
+  ],
+  "liens": [
+    {
+      "d": "M 270 880 C 300 1000 380 1080 420 1110",
+      "t": 3.2
+    },
+    {
+      "d": "M 800 870 C 780 1000 700 1080 660 1110",
+      "t": 3.25
+    },
+    {
+      "d": "M 540 1790 C 520 1880 400 1860 330 1830",
+      "t": 7.3
+    },
+    {
+      "d": "M 290 2230 C 290 2280 290 2290 290 2290",
+      "t": 10.9
+    },
+    {
+      "d": "M 380 2450 C 460 2520 520 2500 540 2510",
+      "t": 12.15
+    }
+  ],
+  "camera": [
+    {
+      "t": 0,
+      "x": 540,
+      "y": 930,
+      "z": 0.92
+    },
+    {
+      "t": 3.9,
+      "x": 540,
+      "y": 950,
+      "z": 0.92
+    },
+    {
+      "t": 4.6,
+      "x": 540,
+      "y": 1500,
+      "z": 1.0
+    },
+    {
+      "t": 7.0,
+      "x": 540,
+      "y": 1560,
+      "z": 0.98
+    },
+    {
+      "t": 7.6,
+      "x": 540,
+      "y": 2120,
+      "z": 1.0
+    },
+    {
+      "t": 11.8,
+      "x": 540,
+      "y": 2180,
+      "z": 0.98
+    },
+    {
+      "t": 12.3,
+      "x": 540,
+      "y": 2560,
+      "z": 1.0
+    },
+    {
+      "t": 16.4,
+      "x": 540,
+      "y": 2580,
+      "z": 0.96
+    },
+    {
+      "t": 17.5,
+      "x": 540,
+      "y": 1700,
+      "z": 0.44
+    },
+    {
+      "t": 23,
+      "x": 540,
+      "y": 1700,
+      "z": 0.42
+    }
+  ],
+  "encart": {
+    "grand": "Prête en 2 minutes",
+    "petit": "sur le site, dans votre ville",
+    "debut": 14.74,
+    "fin": 17.0
+  },
+  "fin": {
+    "debut": 18.1,
+    "titre": "Offrez-lui\n**une légende.**",
+    "photos": [
+      {
+        "image": "img/fontaine.jpg",
+        "cadrage": "72% 60%",
+        "legende": "Énigmes"
+      },
+      {
+        "image": "img/adoubement.jpg",
+        "cadrage": "62% 45%",
+        "legende": "Chevalier"
+      },
+      {
+        "image": "img/tresor.jpg",
+        "cadrage": "45% 55%",
+        "legende": "Trésor"
+      }
+    ],
+    "bouton": "CRÉER MON APERÇU GRATUIT",
+    "sous": "Détails sur notre site · lien en bio"
+  }
+}
