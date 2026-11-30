@@ -1,0 +1,306 @@
+{
+  "titre": "Grand concours de Noël",
+  "type": "type2",
+  "sujet": "Réel type 2 : annonce du concours de Noël (tirage le vendredi 11 décembre)",
+  "promesses": [],
+  "musique": "piste-50753",
+  "musique_db": -14,
+  "voix_fichier": "voix-a.mp3",
+  "duree": 21,
+  "titre_accroche": {
+    "texte": "Grand **concours**\nde Noël !",
+    "debut": 0,
+    "fin": 2.6
+  },
+  "sous_titres": [
+    {
+      "debut": 0.0,
+      "fin": 1.6,
+      "texte": "Grand **concours** de Noël !"
+    },
+    {
+      "debut": 1.68,
+      "fin": 2.14,
+      "texte": "À gagner :"
+    },
+    {
+      "debut": 2.16,
+      "fin": 3.14,
+      "texte": "une **aventure**"
+    },
+    {
+      "debut": 3.18,
+      "fin": 4.1,
+      "texte": "Ma Quête Légendaire"
+    },
+    {
+      "debut": 4.12,
+      "fin": 4.66,
+      "texte": "**offerte**,"
+    },
+    {
+      "debut": 4.7,
+      "fin": 5.62,
+      "texte": "pour vivre la quête"
+    },
+    {
+      "debut": 5.66,
+      "fin": 6.7,
+      "texte": "avec **votre enfant**."
+    },
+    {
+      "debut": 6.82,
+      "fin": 7.96,
+      "texte": "Pour participer :"
+    },
+    {
+      "debut": 8.04,
+      "fin": 8.9,
+      "texte": "**abonnez-vous**,"
+    },
+    {
+      "debut": 8.94,
+      "fin": 9.82,
+      "texte": "**aimez** ce Reel,"
+    },
+    {
+      "debut": 9.86,
+      "fin": 10.5,
+      "texte": "**commentez**"
+    },
+    {
+      "debut": 10.52,
+      "fin": 11.46,
+      "texte": "et **partagez-le**."
+    },
+    {
+      "debut": 11.52,
+      "fin": 12.3,
+      "texte": "**Tirage au sort**"
+    },
+    {
+      "debut": 12.32,
+      "fin": 13.8,
+      "texte": "le **vendredi 11 décembre**."
+    },
+    {
+      "debut": 13.86,
+      "fin": 15.3,
+      "texte": "Juste à temps pour **Noël**."
+    }
+  ],
+  "planche": [
+    {
+      "type": "vide",
+      "t": 0,
+      "fin": 2.62,
+      "x": 270,
+      "y": 700,
+      "rot": -5,
+      "legende": "?"
+    },
+    {
+      "type": "vide",
+      "t": 0,
+      "fin": 5.38,
+      "x": 800,
+      "y": 690,
+      "rot": 4,
+      "legende": "?"
+    },
+    {
+      "type": "vide",
+      "t": 0,
+      "fin": 6.1,
+      "x": 380,
+      "y": 1170,
+      "rot": -2,
+      "legende": "?"
+    },
+    {
+      "type": "photo",
+      "t": 2.62,
+      "x": 270,
+      "y": 700,
+      "rot": -5,
+      "image": "img/tresor.jpg",
+      "cadrage": "50% 55%",
+      "legende": "Une aventure"
+    },
+    {
+      "type": "tampon",
+      "t": 4.12,
+      "x": 800,
+      "y": 1140,
+      "rot": -9,
+      "texte": "OFFERTE"
+    },
+    {
+      "type": "photo",
+      "t": 5.38,
+      "x": 800,
+      "y": 690,
+      "rot": 4,
+      "image": "img/famille.jpg",
+      "cadrage": "50% 60%",
+      "legende": "La quête"
+    },
+    {
+      "type": "photo",
+      "t": 6.1,
+      "x": 380,
+      "y": 1170,
+      "rot": -2,
+      "image": "img/telephone.jpg",
+      "cadrage": "45% 50%",
+      "legende": "Avec votre enfant"
+    },
+    {
+      "type": "note",
+      "t": 8.04,
+      "x": 290,
+      "y": 1590,
+      "rot": -4,
+      "titre": "Étape 1",
+      "texte": "Abonnez-vous"
+    },
+    {
+      "type": "note",
+      "t": 8.94,
+      "x": 790,
+      "y": 1600,
+      "rot": 3,
+      "titre": "Étape 2",
+      "texte": "Aimez ce Reel"
+    },
+    {
+      "type": "note",
+      "t": 9.86,
+      "x": 290,
+      "y": 1860,
+      "rot": 3,
+      "titre": "Étape 3",
+      "texte": "Commentez"
+    },
+    {
+      "type": "note",
+      "t": 10.56,
+      "x": 790,
+      "y": 1870,
+      "rot": -3,
+      "titre": "Étape 4",
+      "texte": "Partagez-le"
+    },
+    {
+      "type": "photo",
+      "t": 12.8,
+      "x": 540,
+      "y": 2970,
+      "rot": 3,
+      "image": "img/noel.jpg",
+      "cadrage": "45% 55%",
+      "legende": "Pour Noël !"
+    },
+    {
+      "type": "tampon",
+      "t": 13.86,
+      "x": 560,
+      "y": 2730,
+      "rot": -7,
+      "texte": "JOYEUX NOËL"
+    }
+  ],
+  "liens": [
+    {
+      "d": "M 485 1590 C 530 1560 560 1560 595 1590",
+      "t": 8.9
+    },
+    {
+      "d": "M 720 1700 C 640 1760 470 1730 380 1770",
+      "t": 9.8
+    },
+    {
+      "d": "M 485 1860 C 530 1830 560 1830 595 1865",
+      "t": 10.5
+    }
+  ],
+  "camera": [
+    {
+      "t": 0,
+      "x": 540,
+      "y": 930,
+      "z": 0.92
+    },
+    {
+      "t": 6.6,
+      "x": 540,
+      "y": 950,
+      "z": 0.92
+    },
+    {
+      "t": 7.3,
+      "x": 540,
+      "y": 1730,
+      "z": 1.0
+    },
+    {
+      "t": 11.3,
+      "x": 540,
+      "y": 1760,
+      "z": 0.98
+    },
+    {
+      "t": 11.9,
+      "x": 540,
+      "y": 2910,
+      "z": 1.0
+    },
+    {
+      "t": 15.0,
+      "x": 540,
+      "y": 2930,
+      "z": 0.97
+    },
+    {
+      "t": 16.2,
+      "x": 540,
+      "y": 1700,
+      "z": 0.44
+    },
+    {
+      "t": 21,
+      "x": 540,
+      "y": 1700,
+      "z": 0.42
+    }
+  ],
+  "encart": {
+    "grand": "Vendredi 11 décembre",
+    "petit": "tirage au sort parmi les participants",
+    "debut": 11.52,
+    "fin": 13.8
+  },
+  "fin": {
+    "debut": 15.36,
+    "titre": "Bonne chance,\n**chevaliers !**",
+    "photos": [
+      {
+        "image": "img/tresor.jpg",
+        "cadrage": "50% 55%",
+        "legende": "Aventure"
+      },
+      {
+        "image": "img/famille.jpg",
+        "cadrage": "50% 60%",
+        "legende": "En famille"
+      },
+      {
+        "image": "img/noel.jpg",
+        "cadrage": "45% 55%",
+        "legende": "Pour Noël"
+      }
+    ],
+    "bouton": "JE PARTICIPE",
+    "sous": "Tirage au sort le vendredi 11 décembre"
+  }
+}
