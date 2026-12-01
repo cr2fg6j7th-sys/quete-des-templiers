@@ -5,7 +5,7 @@
 **Lot** : une aventure Ma Quête Légendaire offerte (aucun prix chiffré)
 **Voix** : ElevenLabs, « Elisa - Dynamic French Commercial » (eleven_v4), prise A
 **Musique** : piste-50753 (composée pour ce Reel), atténuée sous la voix
-**Images** : reprises de Reels récents (quota Hugging Face épuisé le 30/11)
+**Images** : 5 images neuves créées pour ce Reel (cadeau, aventure, indice, trésor, Noël en famille)
 **Créneau conseillé** : jeu. 3/12 à 10 h (non programmé)
 **Tirage au sort** : ven. 11/12
 

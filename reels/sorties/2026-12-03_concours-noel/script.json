@@ -93,7 +93,7 @@
     {
       "type": "vide",
       "t": 0,
-      "fin": 2.62,
+      "fin": 1.88,
       "x": 270,
       "y": 700,
       "rot": -5,
@@ -119,13 +119,13 @@
     },
     {
       "type": "photo",
-      "t": 2.62,
+      "t": 1.88,
       "x": 270,
       "y": 700,
       "rot": -5,
-      "image": "img/tresor.jpg",
-      "cadrage": "50% 55%",
-      "legende": "Une aventure"
+      "image": "img/cadeau.jpg",
+      "cadrage": "50% 60%",
+      "legende": "À gagner !"
     },
     {
       "type": "tampon",
@@ -141,8 +141,8 @@
       "x": 800,
       "y": 690,
       "rot": 4,
-      "image": "img/famille.jpg",
-      "cadrage": "50% 60%",
+      "image": "img/tresor.jpg",
+      "cadrage": "45% 72%",
       "legende": "La quête"
     },
     {
@@ -151,8 +151,8 @@
       "x": 380,
       "y": 1170,
       "rot": -2,
-      "image": "img/telephone.jpg",
-      "cadrage": "45% 50%",
+      "image": "img/aventure.jpg",
+      "cadrage": "55% 60%",
       "legende": "Avec votre enfant"
     },
     {
@@ -193,21 +193,31 @@
     },
     {
       "type": "photo",
-      "t": 12.8,
-      "x": 540,
-      "y": 2970,
+      "t": 13.86,
+      "x": 790,
+      "y": 2990,
       "rot": 3,
       "image": "img/noel.jpg",
-      "cadrage": "45% 55%",
+      "cadrage": "50% 50%",
       "legende": "Pour Noël !"
     },
     {
       "type": "tampon",
-      "t": 13.86,
-      "x": 560,
-      "y": 2730,
+      "t": 14.66,
+      "x": 545,
+      "y": 2640,
       "rot": -7,
       "texte": "JOYEUX NOËL"
+    },
+    {
+      "type": "photo",
+      "t": 12.8,
+      "x": 300,
+      "y": 2950,
+      "rot": -4,
+      "image": "img/indice.jpg",
+      "cadrage": "45% 60%",
+      "legende": "Les indices"
     }
   ],
   "liens": [
@@ -285,18 +295,18 @@
     "titre": "Bonne chance,\n**chevaliers !**",
     "photos": [
       {
-        "image": "img/tresor.jpg",
-        "cadrage": "50% 55%",
-        "legende": "Aventure"
+        "image": "img/cadeau.jpg",
+        "cadrage": "50% 60%",
+        "legende": "Le cadeau"
       },
       {
-        "image": "img/famille.jpg",
-        "cadrage": "50% 60%",
-        "legende": "En famille"
+        "image": "img/tresor.jpg",
+        "cadrage": "45% 72%",
+        "legende": "Le trésor"
       },
       {
         "image": "img/noel.jpg",
-        "cadrage": "45% 55%",
+        "cadrage": "50% 50%",
         "legende": "Pour Noël"
       }
     ],
