@@ -58,6 +58,5 @@ Concours de Noël : une chasse au trésor de chevaliers Ma Quête Légendaire à
 
 ## À vérifier avant publication
 
-- Le pseudo exact du compte dans la légende (@maquetelegendaire).
 - Les conditions : majeurs uniquement ? France uniquement ? À ajuster si besoin.
 - Le jour du tirage : relever les participants qui remplissent les 4 conditions (Instagram ne permet pas toujours de voir qui a partagé en story, donc vérifier surtout l'abonnement, le like et le commentaire).
