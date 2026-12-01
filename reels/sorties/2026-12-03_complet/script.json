@@ -1,0 +1,64 @@
+{
+  "titre": "Atelier de Noël : complet",
+  "sujet": "Activités complètes ou à réserver longtemps à l'avance (12)",
+  "promesses": ["pret-2-minutes", "ville", "prix-par-groupe", "apercu-gratuit"],
+  "musique": "piste-83017",
+  "rebours": "Place libre dans",
+  "scenes": [
+    {
+      "type": "probleme", "debut": 0, "fin": 3.3,
+      "badge": "ON CONNAÎT TOUS ÇA",
+      "l1": "Atelier de Noël :",
+      "l2": "**complet.**",
+      "image": "img/s1.jpg",
+      "prompt": "A disappointed mother and her two children aged 7 and 9 in winter coats stand in front of the closed glass door of a cozy Christmas workshop decorated with garlands, a small blank sign hangs on the door, the children pout, light snowfall on a cobbled Alsatian street."
+    },
+    {
+      "type": "probleme", "debut": 3.3, "fin": 7.0,
+      "surtitre": "ET LE RESTE AUSSI…",
+      "l1": "Patinoire, spectacle,",
+      "l2": "**liste d'attente.**",
+      "stickers": ["Complet", "Liste d'attente", "Réservez en mars", "Plus de place"],
+      "image": "img/s2.jpg",
+      "prompt": "A tired father on the sofa scrolls a smartphone with a blank screen while two bored children aged 7 and 9 lean on his shoulders with sad faces, a cozy living room with a small Christmas tree, snowy window, a wall calendar with blank pages."
+    },
+    {
+      "type": "solution", "debut": 7.0, "fin": 10.8,
+      "surtitre": "LA SOLUTION",
+      "l1": "Une quête prête",
+      "l2": "**aujourd'hui même.**",
+      "pastille": "PRÊTE EN 2 MINUTES",
+      "cta": "🗝️ Lancez-la : **lien en bio**",
+      "image": "img/s3.jpg",
+      "prompt": "A smiling mother holds a smartphone with a blank screen while her two children aged 7 and 9 put on burgundy fabric knight tunics and small silver helmets with red plumes, jumping with joy in a cozy hallway with winter coats and a Christmas wreath on the door."
+    },
+    {
+      "type": "benefice", "debut": 10.8, "fin": 14.4,
+      "surtitre": "DANS VOTRE VILLE",
+      "l1": "Vos rues deviennent",
+      "l2": "**le terrain de jeu.**",
+      "cta": "👀 Le trésor arrive **à la fin**…",
+      "image": "img/s4.jpg",
+      "prompt": "Two children aged 7 and 9 wearing burgundy fabric knight tunics and small silver helmets with red plumes run along a snowy cobbled Alsatian lane with half-timbered houses decorated with Christmas lights, one holds a rolled blank parchment, their mother follows smiling, light snowfall, plain walls."
+    },
+    {
+      "type": "benefice", "debut": 14.4, "fin": 18.1,
+      "surtitre": "PETIT PRIX",
+      "l1": "Toute la fratrie :",
+      "l2": "**même prix.**",
+      "cta": "📲 Votre aperçu : **lien en bio**",
+      "image": "img/s5.jpg",
+      "prompt": "Four siblings and cousins aged 7 to 10 wearing burgundy fabric knight tunics and small silver helmets with red plumes cheer together around a snowy stone fountain in an Alsatian village square decorated for Christmas, two parents laugh behind them."
+    },
+    {
+      "type": "cta", "debut": 18.1, "fin": 22,
+      "surtitre": "MAQUETELEGENDAIRE.FR",
+      "l1": "Votre aventure,",
+      "l2": "**c'est ce week-end.**",
+      "bouton": "CRÉER MON APERÇU GRATUIT",
+      "sous_bouton": "Détails sur notre site · lien en bio",
+      "image": "img/s6.jpg",
+      "prompt": "Two children aged 7 and 9 wearing burgundy fabric knight tunics open a small wooden treasure chest glowing with golden light under a big decorated Christmas tree on a snowy Alsatian square at dusk, their parents hug behind them, a kind old wise man with a long white beard and a burgundy cloak applauds."
+    }
+  ]
+}
