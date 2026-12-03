@@ -123,7 +123,7 @@ Voix off féminine : bloc `voix` du script (voir consigne 13 et `reels/voix.py` 
 
 ## Réel type 3 (sur demande « réel type 3 » / « légendes de nos villes »)
 
-Lis le point 16 de `reels/consignes.md`. Modèle complet : `reels/sorties/2026-12-05_legende-obernai-1/script.json` (format en tête de `reels/render_reel_type3.py`). Étapes : choisir le lieu et l'anecdote (sources fiables, « selon la légende »), écrire le texte de la voix finissant sur l'intrigue + « enregistrez, abonnez-vous », voix ElevenLabs (prise gardée dans `voix_fichier`), caler plans / tampons / sous-titres sur les horodatages des mots, générer 5-7 images neuves (`img/`, prompts dans `images`), puis :
+Lis le point 16 de `reels/consignes.md`. Modèle complet : `reels/sorties/2026-12-05_legende-obernai-1/script.json` (format en tête de `reels/render_reel_type3.py`). Étapes : choisir le lieu et l'anecdote (sources fiables, « selon la légende »), écrire le texte de la voix finissant sur l'intrigue + « enregistrez, abonnez-vous », voix ElevenLabs (prise gardée dans `voix_fichier`), caler plans / tampons / sous-titres sur les horodatages des mots, chercher 5-8 images sur Wikimedia Commons (domaine public / CC0 en priorité, crédits sinon ; jamais d'images générées), les enregistrer dans `img/`, puis :
 ```
 cd reels/sorties/<dossier>
 python3 ../../render_reel_type3.py script.json apercu/a.jpg --apercu 0.3,4,10,22,27,29   # vérifier
