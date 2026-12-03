@@ -1,0 +1,74 @@
+{
+  "titre": "Il aura 8 ans une seule fois",
+  "sujet": "Anniversaire avec beaucoup d'invités (6) — format émotion parent",
+  "promesses": ["ville", "prix-par-groupe", "apercu-gratuit"],
+  "musique": null,
+  "bruitages": false,
+  "muet": true,
+  "grille": "120 bpm (temps = 0,5 s) : coupes à 2 et 4 s (4 temps), puis toutes les 4 s (8 temps) jusqu'à 24 s",
+  "rebours": "La suite dans",
+  "scenes": [
+    {
+      "type": "probleme", "debut": 0, "fin": 2.0,
+      "badge": "REGARDEZ JUSQU'AU BOUT",
+      "l1": "Il aura 8 ans",
+      "l2": "**une seule fois.**",
+      "image": "img/s1.jpg",
+      "prompt": "In a cozy family hallway, a mother kneels and draws a small pencil line on the white wooden door frame above the head of her son aged 8 who stands very straight and proud, several older small pencil lines below on the frame, the mother smiles with tender, slightly misty eyes."
+    },
+    {
+      "type": "probleme", "debut": 2.0, "fin": 4.0,
+      "l1": "Et il veut inviter",
+      "l2": "**toute sa classe.**",
+      "image": "img/s2.jpg",
+      "prompt": "In a small cozy living room, an excited boy aged 8 spreads his arms very wide to show how many friends he wants to invite, a big pile of blank colorful envelopes on the coffee table, his father on the sofa looks at him with wide amused eyes and raised eyebrows, a few balloons on the floor."
+    },
+    {
+      "type": "probleme", "debut": 4.0, "fin": 8.0,
+      "surtitre": "ET VOUS…",
+      "l1": "Vous voulez juste",
+      "l2": "**qu'il s'en souvienne.**",
+      "stickers": ["Salon trop petit", "Salle à louer ?", "Animateur ?", "Goûter pour tous"],
+      "image": "img/s3.jpg",
+      "prompt": "Evening in a small cozy apartment living room, a thoughtful mother sits on the sofa with a cup of tea, looking at a framed family photo of her child as a baby, the room is crowded with furniture, a few deflated balloons and a stack of folding chairs in the corner, warm lamp light, gently funny and tender mood."
+    },
+    {
+      "type": "solution", "debut": 8.0, "fin": 12.0,
+      "surtitre": "LA SOLUTION",
+      "l1": "Une chasse au trésor",
+      "l2": "pour **toute la bande.**",
+      "pastille": "DANS VOTRE VILLE",
+      "cta": "🏰 Sa quête : **lien en bio**",
+      "image": "img/s4.jpg",
+      "prompt": "A big joyful group of ten children aged 7 to 10 wearing burgundy and navy fabric knight tunics with a golden embroidered emblem, some with small silver helmets with red plumes, gather around an old blank treasure map in a sunny cobbled Alsatian lane with half-timbered houses and red geraniums, the birthday boy wears a golden fabric crown."
+    },
+    {
+      "type": "benefice", "debut": 12.0, "fin": 16.0,
+      "surtitre": "MÊME PRIX POUR TOUS",
+      "l1": "Toute la classe",
+      "l2": "**est de l'aventure.**",
+      "cta": "👀 Regardez **sa fierté**…",
+      "image": "img/s5.jpg",
+      "prompt": "Many children aged 7 to 10 in burgundy and navy fabric knight tunics run happily together across a wide sunny Alsatian village square with half-timbered houses and flower boxes, one holds a magnifying glass, another a wooden sword, colorful bunting, lots of open space."
+    },
+    {
+      "type": "benefice", "debut": 16.0, "fin": 20.0,
+      "surtitre": "SUR VOTRE TÉLÉPHONE",
+      "l1": "Vous lisez l'énigme,",
+      "l2": "c'est **lui qui trouve.**",
+      "cta": "🔗 Aperçu gratuit : **lien en bio**",
+      "image": "img/s6.jpg",
+      "prompt": "A smiling father holds a smartphone with a blank screen while his son aged 8, wearing a burgundy fabric knight tunic and a golden fabric crown, proudly points at a hidden small wooden box behind a flower box on a half-timbered Alsatian house, his friends in knight tunics cheer behind him, the father looks moved and proud."
+    },
+    {
+      "type": "cta", "debut": 20.0, "fin": 24.0,
+      "surtitre": "MAQUETELEGENDAIRE.FR",
+      "l1": "Dans vingt ans,",
+      "l2": "**il en parlera encore.**",
+      "bouton": "CRÉER MON APERÇU GRATUIT",
+      "sous_bouton": "Détails sur notre site · lien en bio",
+      "image": "img/s7.jpg",
+      "prompt": "A birthday boy aged 8 in a burgundy fabric knight tunic and golden fabric crown opens a small wooden treasure chest glowing with warm golden light, surrounded by many friends in knight tunics cheering, his mother and father hug behind him with tender eyes, a kind old wise man with a long white beard and a burgundy cloak applauds, sunny Alsatian square with half-timbered houses."
+    }
+  ]
+}

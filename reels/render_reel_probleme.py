@@ -8,6 +8,8 @@
 - Contrôle les zones protégées (Instagram/TikTok) au milieu de chaque scène : s'arrête en cas d'erreur, sauf --force.
 - Bande son (sons.py) : musique de fond (« musique » : "defaut" = musique du site, un chemin, ou null) + bruitages
   calés sur l'animation (« bruitages » : false pour les couper) ; assemble en H.264 + AAC avec ffmpeg.
+  « muet » : true → piste AAC silencieuse (ni musique, ni bruitages, ni voix), pour poser un son tendance
+  dans l'appli le jour de la publication.
 - --apercu : n'écrit que des images fixes aux instants donnés (pour régler vite), sans vidéo.
 """
 import argparse, json, math, subprocess, sys
@@ -99,8 +101,11 @@ def main():
             nav.close(); tmp_html.unlink(missing_ok=True); return
 
         audio_wav = sortie.with_suffix(".tmp.wav")
-        bande_son(s, duree, audio_wav, script_path.parent)
-        audio, afilt = ["-i", str(audio_wav)], ["-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "44100"]
+        if s.get("muet"):                         # piste audio standard, mais silencieuse
+            audio, afilt = ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"], ["-ar", "44100"]
+        else:
+            bande_son(s, duree, audio_wav, script_path.parent)
+            audio, afilt = ["-i", str(audio_wav)], ["-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "44100"]
         sortie.parent.mkdir(parents=True, exist_ok=True)
         tmp_mp4 = sortie.with_suffix(".tmp.mp4")
         ff = subprocess.Popen(
