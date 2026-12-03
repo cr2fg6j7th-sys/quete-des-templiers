@@ -48,10 +48,15 @@ Non retenus : IGRE29 reposts (toujours null), métriques payantes IGRE14-20/22 (
 | IGEV23 | Vues des Reels |
 | IGEV42 | Comptes ayant interagi |
 
+## Liste « Âge et genre des abonnés »
+
+`["IGAG01","IGAG02","IGAG03"]` → lignes (tranche d'âge, genre F/M/U, **nombre d'abonnés**). Période : 7 derniers jours suffit. Ne concerne que les **abonnés**, pas les comptes touchés.
+
 ## Non disponibles (ne pas citer de chiffre)
 
 - Visites du profil (IGEV07) et clics sur le site / lien en bio (IGEV10) : **dépréciés** dans Metricool.
-- Part de non-abonnés touchés : non fournie.
+- Part de non-abonnés touchés et âge des comptes touchés : non fournis (seulement dans l'appli Instagram).
+- Son utilisé par le Reel : non fourni → le noter dans `historique.md`.
 
 ## Meilleur créneau
 

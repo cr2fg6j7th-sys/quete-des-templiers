@@ -23,10 +23,11 @@ Tu analyses les Reels Instagram de **Ma Quête Légendaire** (@maquetelegendaire
 - Par défaut : depuis la date de la dernière analyse dans `journal.md` **moins 7 jours** (pour récupérer les stats consolidées des Reels de la fin de période précédente) jusqu'à aujourd'hui ; si le journal est vide : **30 derniers jours**. Si l'utilisateur donne une période, prends-la.
 - Les Reels publiés depuis **moins de 48 h** sont listés mais **exclus des conclusions** (« trop tôt »).
 
-### 2. Appels Metricool (3 appels, pas plus)
+### 2. Appels Metricool (4 appels, pas plus)
 1. `getAnalyticsDataByMetrics` — brandId et liste **« Reels (par Reel) »** du cache, période ci-dessus (format ISO avec fuseau `+01:00`/`+02:00` selon Europe/Paris).
 2. `getAnalyticsDataByMetrics` — liste **« Compte (par jour) »** du cache, même période (abonnés, gains/pertes).
-3. `getBestTimeToPostByNetwork` — `instagram`, fuseau `Europe/Paris`, sur les 7 prochains jours.
+3. `getAnalyticsDataByMetrics` — liste **« Âge et genre des abonnés »** du cache, 7 derniers jours. Cible client : **parents de 30-40 ans** ; signale tout écart.
+4. `getBestTimeToPostByNetwork` — `instagram`, fuseau `Europe/Paris`, sur les 7 prochains jours.
 
 Les colonnes reviennent **dans l'ordre des identifiants demandés**. Une valeur `null` = métrique non fournie : ne l'invente jamais, écris « n.d. ».
 
@@ -39,6 +40,8 @@ Les colonnes reviennent **dans l'ordre des identifiants demandés**. Une valeur 
 - **Portée** : `IGRE11` comptes atteints, `IGRE23` vues. Part de non-abonnés : non fournie par Metricool, ne pas la citer.
 - **Interactions** : partages, enregistrements, commentaires, j'aime ; taux = interactions / portée. Partages + enregistrements pèsent le plus.
 - **Conversion** : abonnés gagnés (`IGEV43`) les jours de publication et J+1. Visites du profil et clics sur le lien : métriques dépréciées dans Metricool → « n.d. ». N'attribue un gain d'abonnés à un Reel que s'il coïncide clairement avec un pic de portée de ce Reel.
+- **Son** : son tendance / son original / musique IA (d'après `historique.md` ; « n.d. » sinon). Compare les groupes dès qu'il y a des Reels avec son tendance.
+- **Viralité** : partages + enregistrements, et portée rapportée au nombre d'abonnés (portée ≤ abonnés = Reel resté dans la base).
 - **Contexte** : jour/heure de publication vs créneaux forts de `getBestTimeToPostByNetwork` ; durée (`IGRE26` souvent n.d.) ; sujet ; type d'accroche ; hashtags ; mot-clé de la 1re ligne de légende.
 - Compare les groupes (type d'accroche, sujet, tranche horaire) par leurs médianes ; cite le nombre de Reels de chaque groupe.
 - **Honnêteté statistique** : un groupe de moins de 3 Reels comparables → « hypothèse à tester », jamais une conclusion. Écarts de moins de 15 % à la médiane = « dans la norme ».
