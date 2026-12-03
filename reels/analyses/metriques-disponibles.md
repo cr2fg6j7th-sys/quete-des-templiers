@@ -36,7 +36,7 @@ Non retenus : IGRE29 reposts (toujours null), métriques payantes IGRE14-20/22 (
 
 ## Liste « Compte (par jour) » — une ligne par jour (la date AAAAMMJJ arrive en dernière colonne)
 
-`["IGEV01","IGEV43","IGEV44","IGEV22","IGEV26","IGEV23","IGEV42"]`
+`["IGEV01","IGEV43","IGEV44","IGEV22","IGEV26","IGEV23","IGEV42","IGEV06"]`
 
 | ID | Métrique |
 |---|---|
@@ -47,6 +47,12 @@ Non retenus : IGRE29 reposts (toujours null), métriques payantes IGRE14-20/22 (
 | IGEV26 | Portée des Reels |
 | IGEV23 | Vues des Reels |
 | IGEV42 | Comptes ayant interagi |
+| IGEV06 | Portée totale du compte (tous formats, organique + payant) |
+
+## Liste « Posts du fil (par post) »
+
+`["IGPO02","IGPO07","IGPO14","IGPO19","IGPO27","IGPO15","IGPO29"]` : date-heure, type, portée organique, portée payante, partages, enreg., abonnés gagnés (IGPO29, souvent null).
+Pour l'abonnement : comparer **IGEV06 (portée totale du compte, organique + payante)** à IGEV26 (portée Reels) + portée des posts : l'écart = autre source (pub, stories, boost).
 
 ## Liste « Âge et genre des abonnés »
 
