@@ -1,0 +1,83 @@
+{
+  "titre": "Obernai, la légende d'Odile (épisode 1)",
+  "type": "type3",
+  "serie": "LES LÉGENDES DE NOS VILLES · ÉP. 1",
+  "lieu": {"nom": "Obernai", "sous": "Bas-Rhin · Alsace"},
+  "sources": [
+    "https://en.wikipedia.org/wiki/Odile_of_Alsace",
+    "https://www.tourisme-obernai.fr/En/Things-to-see-and-do/Around-Obernai/Mont-Sainte-Odile.html"
+  ],
+  "musique": "piste-59548",
+  "musique_db": -15,
+  "voix_fichier": "voix-b.mp3",
+  "duree": 31.5,
+  "images": {
+    "img/obernai.jpg": "A medieval Alsatian town with half-timbered houses, a tall stone bell tower and red roofs, forested mountains behind with a small abbey on the summit, misty dawn light, seen from a hill, early middle ages atmosphere.",
+    "img/naissance.jpg": "Inside a medieval stone castle room lit by candles, a gentle duchess in a burgundy dress tenderly holds her newborn baby girl wrapped in a cream blanket, the baby's eyes are closed, a worried nurse beside her, warm soft light.",
+    "img/duc.jpg": "A stern medieval duke with a dark beard, a golden circlet and a red cloak stands in a great castle hall and turns his back with an angry gesture, servants look worried, dramatic window light, no weapons.",
+    "img/fuite.jpg": "At night, a nurse in a hooded cloak carries a baby wrapped in a blanket along a forest path under the moon, far away the warm lights of a stone monastery on a hill, quiet and tender mood.",
+    "img/monastere.jpg": "In a peaceful stone cloister with arches and a small garden, a gentle girl about twelve years old with her eyes closed, wearing a simple cream dress, walks guided by smiling nuns, soft morning light.",
+    "img/bapteme.jpg": "Inside a small dim romanesque chapel, a stone baptismal font glows with a mysterious golden light, a kind old bishop in a burgundy cope seen from behind raises his hand, rays of light, magical and mysterious mood."
+  },
+  "plans": [
+    {"debut": 0,     "fin": 2.5,   "image": "img/obernai.jpg",   "zoom": [1.0, 1.14], "transition": "coupe"},
+    {"debut": 2.5,   "fin": 4.08,  "image": "img/obernai.jpg",   "cadrage": "70% 40%", "zoom": [1.35, 1.22], "transition": "coup"},
+    {"debut": 4.08,  "fin": 5.7,   "image": "img/naissance.jpg", "zoom": [1.05, 1.18], "transition": "flash"},
+    {"debut": 5.7,   "fin": 7.24,  "image": "img/naissance.jpg", "cadrage": "35% 50%", "zoom": [1.25, 1.35], "dx": [40, -40], "transition": "coupe"},
+    {"debut": 7.24,  "fin": 8.95,  "image": "img/naissance.jpg", "cadrage": "50% 45%", "zoom": [1.5, 1.6], "transition": "coup"},
+    {"debut": 8.95,  "fin": 10.55, "image": "img/naissance.jpg", "cadrage": "50% 45%", "zoom": [1.8, 1.9], "filtre": "grayscale(.65) brightness(.9)", "transition": "coupe"},
+    {"debut": 10.55, "fin": 12.35, "image": "img/duc.jpg",       "zoom": [1.05, 1.15], "transition": "glisse"},
+    {"debut": 12.35, "fin": 14.7,  "image": "img/duc.jpg",       "cadrage": "50% 30%", "zoom": [1.4, 1.55], "transition": "coup"},
+    {"debut": 14.7,  "fin": 16.85, "image": "img/duc.jpg",       "cadrage": "50% 35%", "zoom": [1.75, 1.55], "filtre": "contrast(1.12) brightness(.82)", "transition": "flash"},
+    {"debut": 16.85, "fin": 18.9,  "image": "img/fuite.jpg",     "zoom": [1.05, 1.2], "transition": "glisse"},
+    {"debut": 18.9,  "fin": 20.4,  "image": "img/fuite.jpg",     "cadrage": "75% 35%", "zoom": [1.3, 1.45], "transition": "coupe"},
+    {"debut": 20.4,  "fin": 22.0,  "image": "img/monastere.jpg", "zoom": [1.05, 1.18], "transition": "flash"},
+    {"debut": 22.0,  "fin": 23.6,  "image": "img/bapteme.jpg",   "zoom": [1.0, 1.12], "transition": "coup"},
+    {"debut": 23.6,  "fin": 25.3,  "image": "img/bapteme.jpg",   "cadrage": "50% 45%", "zoom": [1.3, 1.6], "transition": "coupe"},
+    {"debut": 25.3,  "fin": 28.4,  "image": "img/bapteme.jpg",   "cadrage": "50% 45%", "zoom": [1.6, 1.75], "transition": "flash"},
+    {"debut": 28.4,  "fin": 31.5,  "image": "img/bapteme.jpg",   "cadrage": "50% 50%", "zoom": [1.25, 1.35], "transition": "coupe"}
+  ],
+  "tampons": [
+    {"t": 3.2,   "fin": 4.0,   "texte": "VERS L'AN 660", "rot": -6},
+    {"t": 7.92,  "fin": 8.9,   "texte": "ODILE", "rot": 5},
+    {"t": 9.44,  "fin": 10.5,  "texte": "NÉE AVEUGLE", "rot": -7},
+    {"t": 12.64, "fin": 13.9,  "texte": "LE DUC ETICHON", "rot": 4},
+    {"t": 15.8,  "fin": 16.8,  "texte": "REJETÉE", "rot": -8},
+    {"t": 22.08, "fin": 23.5,  "texte": "LE JOUR DU BAPTÊME…", "rot": -4}
+  ],
+  "sous_titres": [
+    {"debut": 0.0,   "fin": 2.45,  "texte": "**Obernai**, en Alsace."},
+    {"debut": 2.56,  "fin": 3.16,  "texte": "Il y a plus de"},
+    {"debut": 3.2,   "fin": 4.05,  "texte": "**treize siècles**,"},
+    {"debut": 4.08,  "fin": 5.64,  "texte": "une petite fille **naît ici**,"},
+    {"debut": 5.68,  "fin": 7.22,  "texte": "chez le **duc d'Alsace**."},
+    {"debut": 7.24,  "fin": 8.93,  "texte": "Elle s'appelle **Odile**…"},
+    {"debut": 8.96,  "fin": 10.5,  "texte": "et elle est **née aveugle**."},
+    {"debut": 10.56, "fin": 11.65, "texte": "Selon la **légende**,"},
+    {"debut": 11.68, "fin": 13.3,  "texte": "son père, le **duc Etichon**,"},
+    {"debut": 13.32, "fin": 14.68, "texte": "ne le **supporte pas**."},
+    {"debut": 14.72, "fin": 15.46, "texte": "Il ordonne qu'on la"},
+    {"debut": 15.48, "fin": 16.85, "texte": "**fasse disparaître**."},
+    {"debut": 16.88, "fin": 17.94, "texte": "Sa **mère** la cache,"},
+    {"debut": 17.96, "fin": 18.9,  "texte": "et l'envoie **loin**,"},
+    {"debut": 18.9,  "fin": 20.38, "texte": "dans un **monastère**."},
+    {"debut": 20.4,  "fin": 21.46, "texte": "Des **années** plus tard,"},
+    {"debut": 21.48, "fin": 23.0,  "texte": "le jour de son **baptême**…"},
+    {"debut": 23.04, "fin": 24.06, "texte": "il se passe quelque chose"},
+    {"debut": 24.08, "fin": 25.25, "texte": "**d'incroyable**."},
+    {"debut": 25.28, "fin": 25.95, "texte": "Je vous le raconte"},
+    {"debut": 25.96, "fin": 27.33, "texte": "dans la **prochaine vidéo**."},
+    {"debut": 27.36, "fin": 28.46, "texte": "**Enregistrez** celle-ci,"},
+    {"debut": 28.48, "fin": 29.15, "texte": "et **abonnez-vous**"},
+    {"debut": 29.16, "fin": 30.9,  "texte": "pour ne pas rater **la suite**."}
+  ],
+  "fin": {
+    "debut": 25.3,
+    "titre": "Que s'est-il passé\n**ce jour-là ?**",
+    "badge": "Réponse dans l'épisode 2",
+    "bouton1": "🔖 Enregistrez",
+    "bouton2": "➕ Abonnez-vous",
+    "t_bouton1": 27.36,
+    "t_bouton2": 28.64
+  }
+}

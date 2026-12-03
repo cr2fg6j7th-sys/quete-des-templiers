@@ -120,3 +120,12 @@ python3 ../../render_reel_type2.py script.json apercu/a.jpg --apercu 1.5,5,9,13,
 python3 ../../render_reel_type2.py script.json reel.mp4
 ```
 Voix off féminine : bloc `voix` du script (voir consigne 13 et `reels/voix.py` ; prérequis : `pip install kokoro-onnx soundfile`, `apt-get install -y espeak-ng`, accès huggingface.co/github.com pour le premier téléchargement du modèle). Toutes les autres règles s'appliquent (CTA vers le site, aucun prix chiffré, musique unique, description SEO, historique avec « type 2 »).
+
+## Réel type 3 (sur demande « réel type 3 » / « légendes de nos villes »)
+
+Lis le point 16 de `reels/consignes.md`. Modèle complet : `reels/sorties/2026-12-05_legende-obernai-1/script.json` (format en tête de `reels/render_reel_type3.py`). Étapes : choisir le lieu et l'anecdote (sources fiables, « selon la légende »), écrire le texte de la voix finissant sur l'intrigue + « enregistrez, abonnez-vous », voix ElevenLabs (prise gardée dans `voix_fichier`), caler plans / tampons / sous-titres sur les horodatages des mots, générer 5-7 images neuves (`img/`, prompts dans `images`), puis :
+```
+cd reels/sorties/<dossier>
+python3 ../../render_reel_type3.py script.json apercu/a.jpg --apercu 0.3,4,10,22,27,29   # vérifier
+python3 ../../render_reel_type3.py script.json reel.mp4
+```

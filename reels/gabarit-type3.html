@@ -1,0 +1,199 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Gabarit du « Réel type 3 » : « Les légendes de nos villes » (consigne 16 de consignes.md).
+     Une ville ou un village, une anecdote racontée en voix off, des plans plein cadre qui s'enchaînent
+     (zooms, flashs, coups de poing), des tampons sur les mots forts, sous-titres karaoké, carte finale
+     « réponse au prochain épisode » + Enregistrez / Abonnez-vous. Couleurs et typos du Réel classique.
+     Piloté image par image par render_reel_type3.py : window.render(t). -->
+<style>
+@font-face{font-family:"Titre";src:url("__FONTS__/DejaVuSerif-Bold.ttf") format("truetype");font-weight:700}
+@font-face{font-family:"Texte";src:url("__FONTS__/DejaVuSans-Bold.ttf") format("truetype");font-weight:700}
+:root{--bordeaux:#a33350;--bordeaux2:#97314c;--marine:#1f2a3d;--or:#9a6a2a;--creme:#fcf6ef}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{position:relative;background:#f3e8d8;font-family:"Texte",sans-serif;font-weight:700;-webkit-font-smoothing:antialiased}
+#papier{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,#f8efe2 0%,#f0e3cf 60%,#e2cfb2 100%)}
+#grain{position:absolute;inset:0;opacity:.08;mix-blend-mode:multiply}
+.c{position:absolute;left:540px;transform:translate(-50%,-50%);text-align:center;white-space:nowrap}
+#marque{top:162px;font-size:35px;letter-spacing:.09em;padding-left:.09em;color:var(--bordeaux);line-height:1}
+#filet{top:198px;width:120px;height:3px;background:var(--bordeaux);opacity:.55}
+#serie{top:250px;font-size:27px;letter-spacing:.08em;color:#fff;background:var(--bordeaux);padding:12px 26px 11px;border-radius:8px}
+#lieu{top:345px;font-family:"Titre";font-size:92px;line-height:1;color:var(--marine)}
+#lieu-sous{top:417px;font-family:"Titre";font-style:italic;font-size:32px;color:#6b5640}
+#cadre{position:absolute;left:50px;top:468px;width:980px;height:872px;border-radius:20px;overflow:hidden;background:#2a2620;
+  box-shadow:0 22px 44px rgba(70,45,20,.32),0 0 0 10px #fffdf8}
+#plans{position:absolute;inset:0;z-index:0}
+#vignette,#voile,#tampons,#fin-titre,#fin-badge,.fin-btn,#flash{z-index:1}
+#tampons{position:absolute;inset:0}
+.plan{position:absolute;inset:0;overflow:hidden}
+.plan img{position:absolute;left:50%;top:50%;width:100%;height:100%;object-fit:cover;filter:saturate(1.04)}
+#flash{position:absolute;inset:0;background:#fffaf0;opacity:0;pointer-events:none}
+#voile{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(31,42,61,.35),rgba(31,42,61,.88));opacity:0}
+#vignette{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(20,12,4,.35) 100%)}
+.tampon{position:absolute;left:490px;top:690px;transform:translate(-50%,-50%);font-family:"Texte";font-size:52px;letter-spacing:.05em;color:var(--bordeaux);
+  background:rgba(252,246,239,.93);border:6px solid var(--bordeaux);border-radius:12px;padding:12px 30px;white-space:nowrap;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+#fin-titre{position:absolute;left:490px;top:300px;transform:translate(-50%,-50%);width:900px;text-align:center;white-space:pre-line;font-family:"Titre";font-size:78px;line-height:1.12;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.4)}
+#fin-titre b{color:#f3c9a6}
+#fin-badge{position:absolute;left:490px;top:520px;transform:translate(-50%,-50%);font-size:36px;color:var(--marine);background:#f3c9a6;padding:16px 34px;border-radius:999px;white-space:nowrap}
+.fin-btn{position:absolute;top:690px;transform:translate(-50%,-50%);font-size:36px;color:#fff;background:var(--bordeaux);padding:20px 34px;border-radius:16px;white-space:nowrap;box-shadow:0 10px 22px rgba(0,0,0,.3)}
+#btn1{left:270px}#btn2{left:710px}
+#soustitre{top:1410px;max-width:900px;background:#fffdf8;color:var(--marine);font-size:46px;line-height:1.25;padding:14px 32px;border-radius:18px;box-shadow:0 10px 24px rgba(70,45,20,.22)}
+#soustitre b{color:var(--bordeaux)}
+#soustitre span{display:inline-block}
+#rail{position:absolute;left:50px;top:1350px;width:980px;height:6px;border-radius:3px;background:rgba(163,51,80,.18);overflow:hidden}
+#rail i{position:absolute;left:0;top:0;bottom:0;background:var(--bordeaux)}
+</style></head>
+<body>
+<div id="papier"></div>
+<svg id="grain" width="1080" height="1920"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .35  0 0 0 0 .22  0 0 0 .55 0"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+<div id="marque" class="c" data-cle>MA QUÊTE LÉGENDAIRE</div>
+<div id="filet" class="c"></div>
+<div id="serie" class="c" data-cle></div>
+<div id="lieu" class="c" data-cle></div>
+<div id="lieu-sous" class="c" data-cle></div>
+<div id="cadre">
+  <div id="plans"></div>
+  <div id="vignette"></div>
+  <div id="voile"></div>
+  <div id="tampons"></div>
+  <div id="fin-titre" data-cle></div>
+  <div id="fin-badge" data-cle></div>
+  <div id="btn1" class="fin-btn" data-cle></div>
+  <div id="btn2" class="fin-btn" data-cle></div>
+  <div id="flash"></div>
+</div>
+<div id="rail"><i></i></div>
+<div id="soustitre" class="c" data-cle></div>
+<script>
+const D = __DATA__;
+const $ = (s, r = document) => r.querySelector(s);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const ease = x => 1 - Math.pow(1 - clamp(x), 3);
+const easeIO = x => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const easeBack = x => { x = clamp(x); const c = 1.7; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;");
+const gras = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+
+$("#serie").textContent = D.serie || "LES LÉGENDES DE NOS VILLES";
+$("#lieu").textContent = D.lieu?.nom || "";
+$("#lieu-sous").textContent = D.lieu?.sous || "";
+
+// ---- plans (images plein cadre) ----
+const PL = (D.plans || []).map((p, k) => {
+  const el = document.createElement("div"); el.className = "plan";
+  el.innerHTML = `<img src="${p.image}">`;
+  $("#plans").appendChild(el);
+  return {p, el, img: $("img", el)};
+});
+// ---- tampons ----
+const TA = (D.tampons || []).map(o => {
+  const el = document.createElement("div"); el.className = "tampon"; el.textContent = o.texte;
+  $("#tampons").appendChild(el); return {o, el};
+});
+const F = D.fin || {};
+$("#fin-titre").innerHTML = gras(F.titre || "");
+$("#fin-badge").textContent = F.badge || "";
+$("#btn1").textContent = F.bouton1 || "🔖 Enregistrez";
+$("#btn2").textContent = F.bouton2 || "➕ Abonnez-vous";
+
+window.render = function (t) {
+  // en-tête : le nom du lieu arrive en grand puis se pose
+  const pl = ease(t / .5);
+  $("#lieu").style.transform = `translate(-50%,-50%) scale(${1.35 - .35 * easeBack(t / .55)})`;
+  $("#lieu").style.opacity = clamp(t / .15);
+  $("#lieu-sous").style.opacity = clamp((t - .35) / .3);
+  $("#serie").style.opacity = clamp((t - .1) / .3);
+
+  // plan courant + transition
+  let cur = PL.findIndex(({p}) => t >= p.debut && t < p.fin);
+  if (cur < 0) cur = t < (PL[0]?.p.debut ?? 0) ? 0 : PL.length - 1;
+  let flash = 0, secousse = 0;
+  PL.forEach(({p, el, img}, k) => {
+    const visible = k === cur || (k === cur - 1 && PL[cur].p.transition === "glisse" && t - PL[cur].p.debut < .3);
+    el.style.display = visible ? "block" : "none";
+    if (!visible) return;
+    const d = Math.max(.01, p.fin - p.debut), u = clamp((t - p.debut) / d);
+    const [z0, z1] = p.zoom || [1.06, 1.16];
+    const [x0, x1] = p.dx || [0, 0], [y0, y1] = p.dy || [0, 0];
+    const punch = p.transition === "coup" ? .1 * (1 - ease((t - p.debut) / .3)) : 0;
+    const z = z0 + (z1 - z0) * easeIO(u) + punch;
+    const x = x0 + (x1 - x0) * easeIO(u), y = y0 + (y1 - y0) * easeIO(u);
+    img.style.objectPosition = p.cadrage || "50% 50%";
+    img.style.transform = `translate(-50%,-50%) translate(${x}px,${y}px) scale(${z})`;
+    img.style.filter = p.filtre || "saturate(1.04)";
+    let tx = 0;
+    if (k === cur && p.transition === "glisse") tx = (1 - ease((t - p.debut) / .3)) * 980;
+    if (k === cur - 1) tx = -ease((t - PL[cur].p.debut) / .3) * 980;
+    el.style.transform = `translateX(${tx}px)`;
+    el.style.zIndex = k === cur ? 2 : 1;
+    if (k === cur && (p.transition === "flash" || p.transition === "coup")) flash = Math.max(flash, .85 * (1 - clamp((t - p.debut) / .16)));
+  });
+  // tampons : arrivée écrasée + secousse du cadre
+  TA.forEach(({o, el}) => {
+    const u = t - o.t, s = clamp((t - (o.fin ?? o.t + 1.6)) / .2);
+    const p = u / .2;
+    el.style.display = u < 0 || s >= 1 ? "none" : "block";
+    el.style.opacity = clamp(p * 4) * (1 - s);
+    el.style.transform = `translate(-50%,-50%) rotate(${o.rot ?? -6}deg) scale(${1 + 1.3 * (1 - ease(p))})`;
+    if (u >= .18 && u < .5) secousse = Math.max(secousse, 1 - (u - .18) / .32);
+  });
+  const sx = secousse * 9 * Math.sin(t * 90), sy = secousse * 6 * Math.cos(t * 77);
+  const tt = 1.6 * Math.sin(t * .9 + 1.1), ty = 1.2 * Math.cos(t * .8);   // caméra tenue à la main
+  $("#cadre").style.transform = `translate(${sx + tt}px,${sy + ty}px)`;
+  $("#flash").style.opacity = flash;
+
+  // carte finale (dans le cadre)
+  const tf = F.debut ?? 1e9, pf = clamp((t - tf) / .5);
+  $("#voile").style.opacity = pf;
+  const ft = $("#fin-titre"); ft.style.opacity = clamp((t - tf - .2) / .35);
+  ft.style.transform = `translate(-50%,-50%) translateY(${(1 - ease((t - tf - .2) / .45)) * 40}px)`;
+  const fb = $("#fin-badge"), pb = (t - tf - .8) / .35;
+  fb.style.opacity = clamp(pb * 3); fb.style.transform = `translate(-50%,-50%) scale(${.85 + .15 * easeBack(pb)})`;
+  [["#btn1", F.t_bouton1 ?? tf + 1.4], ["#btn2", F.t_bouton2 ?? tf + 1.8]].forEach(([id, tb]) => {
+    const b = $(id), q = (t - tb) / .3;
+    b.style.opacity = clamp(q * 3);
+    b.style.transform = `translate(-50%,-50%) scale(${(.8 + .2 * easeBack(q)) * (1 + .06 * Math.max(0, Math.sin((t - tb - .4) * Math.PI * 1.6)))})`;
+  });
+
+  // rail de progression (rétention)
+  $("#rail i").style.width = (100 * clamp(t / D.duree)) + "%";
+
+  // sous-titres karaoké
+  const st = $("#soustitre"), G = (D.sous_titres || []).find(g => t >= g.debut && t < g.fin);
+  if (G) {
+    let enGras = false;
+    const mots = String(G.texte).split(/\s+/).filter(Boolean).map(w => {
+      const debutG = enGras || w.startsWith("**"); const nb = (w.match(/\*\*/g) || []).length;
+      if (nb % 2) enGras = !enGras;
+      const propre = esc(w.replace(/\*\*/g, ""));
+      return (debutG || nb) ? `<b>${propre}</b>` : propre;
+    });
+    const u = t - G.debut, n = mots.length, dur = Math.max(.3, G.fin - G.debut - .1);
+    st.innerHTML = mots.map((m, k) => `<span style="opacity:${clamp((u - k * dur / n * .8) / .1)}">${m}</span>`).join(" ");
+    st.style.display = "block";
+    st.style.opacity = 1 - clamp((t - (G.fin - .08)) / .08);
+    st.style.transform = `translate(-50%,-50%) scale(${.94 + .06 * easeBack(u / .2)})`;
+  } else st.style.display = "none";
+};
+
+window.ajuster = function () {};
+
+window.controle = function () {
+  const err = [];
+  document.querySelectorAll("[data-cle]").forEach(e => {
+    let p = e; while (p && p !== document.body) { const cs = getComputedStyle(p); if (cs.display === "none" || +cs.opacity < .5) return; p = p.parentElement; }
+    const r = e.getBoundingClientRect(), nom = e.textContent.trim().slice(0, 40);
+    if (!nom) return;
+    if (r.top < 125) err.push(`« ${nom} » au-dessus de y=130 (${r.top | 0})`);
+    if (r.bottom > 1480) err.push(`« ${nom} » sous y=1480 (${r.bottom | 0})`);
+    if (r.left < 40 || r.right > 1040) err.push(`« ${nom} » sort de l'écran (${r.left | 0}→${r.right | 0})`);
+    if (r.right > 940 && r.bottom > 1000 && r.top < 1750 && e.id !== "btn2") err.push(`« ${nom} » dans la colonne de boutons`);
+  });
+  document.querySelectorAll(".tampon").forEach(e => {
+    if (e.style.display === "none" || +e.style.opacity < .9) return;
+    const r = e.getBoundingClientRect();
+    if (r.left < 50 || r.right > 1030) err.push(`tampon « ${e.textContent} » coupé par le cadre`);
+  });
+  return err;
+};
+</script>
+</body></html>
