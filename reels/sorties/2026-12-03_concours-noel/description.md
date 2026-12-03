@@ -5,6 +5,7 @@
 **Lot** : une aventure Ma Quête Légendaire offerte (aucun prix chiffré)
 **Voix** : ElevenLabs, « Elisa - Dynamic French Commercial » (eleven_v4), prise A
 **Musique** : piste-50753 (composée pour ce Reel), atténuée sous la voix
+**Musique tendance (compte pro)** : aucune liste vérifiable cette semaine. Dans les sons commerciaux (TikTok) ou libres de droits (Instagram), chercher « christmas », « magical christmas » ou « festive » et prendre un son marqué tendance, joyeux, avec clochettes. Si vous l’ajoutez, je vous fournis une version sans musique intégrée.
 **Images** : 5 images neuves créées pour ce Reel (cadeau, aventure, indice, trésor, Noël en famille)
 **Créneau** : ven. 4/12 à 10 h (non programmé)
 **Tirage au sort** : ven. 11/12
