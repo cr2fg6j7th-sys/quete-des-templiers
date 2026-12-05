@@ -6,6 +6,7 @@
 **Voix** : ElevenLabs, « Elisa - Dynamic French Commercial » (eleven_v4), prise B
 **Musique** : piste-59548 (même musique que l'épisode 1, pour la continuité de la série), atténuée sous la voix
 **Musique tendance (compte pro)** : aucune liste vérifiable cette semaine. Reprendre le même son que pour l'épisode 1 si vous en avez mis un (effet série), sinon chercher « mystery », « epic story » ou « storytelling » dans les sons commerciaux / libres de droits et prendre un son marqué tendance.
+**Montage** : habillage « humain » (plein écran, caméra à l'épaule, légendes 1-3 mots, coupes sur les mots)
 **Images** : 6 images fournies par Nathan + 2 images de l'épisode 1 (Wikimedia Commons)
 **Créneau conseillé** : 2 à 3 jours après l'épisode 1 (par ex. mar. 8/12 à 18 h), non programmé
 

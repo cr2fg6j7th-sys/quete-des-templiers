@@ -9,6 +9,9 @@ Script (JSON) :
   tampons [{t, fin?, texte, rot?}]            mots forts écrasés sur l'image (secousse du cadre)
   sous_titres [{debut, fin, texte}]           karaoké (y 1410), ≤ 30 caractères, **mot** en bordeaux
   fin {debut, titre, badge, bouton1, bouton2, t_bouton1, t_bouton2}   « réponse au prochain épisode »
+  habillage "humain" (gabarit-type3-humain.html, préféré depuis le 05/12/2026) : images plein écran, caméra à l'épaule,
+    grain, légendes 1-3 mots calées sur les mots (mots.json, voir mots_voix.py), transitions coupe|coup|file|flash,
+    titre_ecran (en haut), carton {debut, texte} final ; pas de tampons ni de carte « fin »
 """
 import argparse, json, subprocess, sys
 from pathlib import Path
@@ -21,13 +24,19 @@ FPS, W, H = 30, 1080, 1920
 
 def evenements(s):
     ev = []
+    humain = s.get("habillage") == "humain"
     for k, p in enumerate(s.get("plans", [])):
         if k == 0:
             continue
-        nom = {"coupe": "tic", "flash": "whoosh", "coup": "eclat", "glisse": "whoosh"}.get(p.get("transition", "coupe"), "tic")
-        ev.append((p["debut"] - (.06 if nom == "whoosh" else 0), nom, {"tic": .25, "whoosh": .3, "eclat": .3}[nom]))
+        tr = p.get("transition", "coupe")
+        if humain and tr == "coupe":
+            continue                      # habillage humain : coupes franches sans bruitage
+        nom = {"coupe": "tic", "flash": "whoosh", "coup": "eclat", "glisse": "whoosh", "file": "whoosh"}.get(tr, "tic")
+        ev.append((p["debut"] - (.06 if nom == "whoosh" else 0), nom, {"tic": .25, "whoosh": .3, "eclat": .22 if humain else .3}[nom]))
     for o in s.get("tampons", []):
         ev.append((o["t"] + .12, "tampon", .6))
+    if s.get("carton"):
+        ev.append((s["carton"]["debut"], "pop", .4))
     f = s.get("fin")
     if f:
         ev.append((f["debut"] + .1, "eclat", .4))
@@ -78,7 +87,8 @@ def main():
         pistes = [(s.get("voix_debut", 0.0), np.frombuffer(raw, np.float32).copy())]
     if err and not a.force:
         sys.exit("Script refusé :\n- " + "\n- ".join(err))
-    html = (ICI / "gabarit-type3.html").read_text(encoding="utf-8")
+    gabarit = "gabarit-type3-humain.html" if s.get("habillage") == "humain" else "gabarit-type3.html"
+    html = (ICI / gabarit).read_text(encoding="utf-8")
     html = html.replace("__FONTS__", (ICI / "fonts").as_uri()).replace("__DATA__", json.dumps(s, ensure_ascii=False))
     tmp = sp.parent / "_reel3.html"; tmp.write_text(html, encoding="utf-8")
     duree = s["duree"]; n = int(round(duree * FPS))

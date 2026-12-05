@@ -1,0 +1,567 @@
+[
+{
+"mot": "Au",
+"debut": 0.0,
+"fin": 0.18
+},
+{
+"mot": "Bernais,",
+"debut": 0.18,
+"fin": 0.58
+},
+{
+"mot": "la",
+"debut": 0.86,
+"fin": 0.98
+},
+{
+"mot": "légende",
+"debut": 0.98,
+"fin": 1.36
+},
+{
+"mot": "d",
+"debut": 1.36,
+"fin": 1.52
+},
+{
+"mot": "'Odile,",
+"debut": 1.52,
+"fin": 1.84
+},
+{
+"mot": "épisode",
+"debut": 2.12,
+"fin": 2.44
+},
+{
+"mot": "2.",
+"debut": 2.44,
+"fin": 2.8
+},
+{
+"mot": "Odile,",
+"debut": 3.76,
+"fin": 4.2
+},
+{
+"mot": "née",
+"debut": 4.6,
+"fin": 4.68
+},
+{
+"mot": "aveugle,",
+"debut": 4.68,
+"fin": 5.18
+},
+{
+"mot": "grandit",
+"debut": 5.46,
+"fin": 5.78
+},
+{
+"mot": "cachée",
+"debut": 5.78,
+"fin": 6.18
+},
+{
+"mot": "dans",
+"debut": 6.18,
+"fin": 6.3
+},
+{
+"mot": "un",
+"debut": 6.3,
+"fin": 6.48
+},
+{
+"mot": "monastère.",
+"debut": 6.48,
+"fin": 7.12
+},
+{
+"mot": "Elle",
+"debut": 7.72,
+"fin": 7.82
+},
+{
+"mot": "a",
+"debut": 7.82,
+"fin": 7.94
+},
+{
+"mot": "douze",
+"debut": 7.94,
+"fin": 8.2
+},
+{
+"mot": "ans",
+"debut": 8.2,
+"fin": 8.34
+},
+{
+"mot": "quand",
+"debut": 8.34,
+"fin": 8.48
+},
+{
+"mot": "l",
+"debut": 8.48,
+"fin": 8.62
+},
+{
+"mot": "'évêque",
+"debut": 8.62,
+"fin": 8.86
+},
+{
+"mot": "Erhardt",
+"debut": 8.86,
+"fin": 9.4
+},
+{
+"mot": "vient",
+"debut": 9.4,
+"fin": 9.52
+},
+{
+"mot": "la",
+"debut": 9.52,
+"fin": 9.68
+},
+{
+"mot": "baptiser.",
+"debut": 9.68,
+"fin": 10.12
+},
+{
+"mot": "Il",
+"debut": 10.74,
+"fin": 10.88
+},
+{
+"mot": "pose",
+"debut": 10.88,
+"fin": 11.12
+},
+{
+"mot": "l",
+"debut": 11.12,
+"fin": 11.3
+},
+{
+"mot": "'eau",
+"debut": 11.3,
+"fin": 11.34
+},
+{
+"mot": "sur",
+"debut": 11.34,
+"fin": 11.52
+},
+{
+"mot": "ses",
+"debut": 11.52,
+"fin": 11.7
+},
+{
+"mot": "yeux,",
+"debut": 11.7,
+"fin": 11.96
+},
+{
+"mot": "et",
+"debut": 12.58,
+"fin": 12.68
+},
+{
+"mot": "selon",
+"debut": 12.68,
+"fin": 12.92
+},
+{
+"mot": "la",
+"debut": 12.92,
+"fin": 13.12
+},
+{
+"mot": "légende,",
+"debut": 13.12,
+"fin": 13.58
+},
+{
+"mot": "Odile",
+"debut": 13.9,
+"fin": 14.2
+},
+{
+"mot": "ouvre",
+"debut": 14.2,
+"fin": 14.62
+},
+{
+"mot": "les",
+"debut": 14.62,
+"fin": 14.8
+},
+{
+"mot": "yeux.",
+"debut": 14.8,
+"fin": 15.04
+},
+{
+"mot": "Elle",
+"debut": 15.52,
+"fin": 15.68
+},
+{
+"mot": "voit,",
+"debut": 15.68,
+"fin": 16.02
+},
+{
+"mot": "pour",
+"debut": 16.6,
+"fin": 16.72
+},
+{
+"mot": "la",
+"debut": 16.72,
+"fin": 16.82
+},
+{
+"mot": "première",
+"debut": 16.82,
+"fin": 17.26
+},
+{
+"mot": "fois",
+"debut": 17.26,
+"fin": 17.54
+},
+{
+"mot": "de",
+"debut": 17.54,
+"fin": 17.68
+},
+{
+"mot": "sa",
+"debut": 17.68,
+"fin": 17.86
+},
+{
+"mot": "vie.",
+"debut": 17.86,
+"fin": 18.08
+},
+{
+"mot": "Mais",
+"debut": 18.66,
+"fin": 18.78
+},
+{
+"mot": "son",
+"debut": 18.78,
+"fin": 18.94
+},
+{
+"mot": "père,",
+"debut": 18.94,
+"fin": 19.2
+},
+{
+"mot": "le",
+"debut": 19.5,
+"fin": 19.56
+},
+{
+"mot": "duc,",
+"debut": 19.56,
+"fin": 19.8
+},
+{
+"mot": "n",
+"debut": 20.0,
+"fin": 20.16
+},
+{
+"mot": "'a",
+"debut": 20.16,
+"fin": 20.18
+},
+{
+"mot": "pas",
+"debut": 20.18,
+"fin": 20.32
+},
+{
+"mot": "changé.",
+"debut": 20.32,
+"fin": 20.7
+},
+{
+"mot": "Il",
+"debut": 21.14,
+"fin": 21.26
+},
+{
+"mot": "veut",
+"debut": 21.26,
+"fin": 21.4
+},
+{
+"mot": "la",
+"debut": 21.4,
+"fin": 21.54
+},
+{
+"mot": "marier",
+"debut": 21.54,
+"fin": 21.82
+},
+{
+"mot": "de",
+"debut": 21.82,
+"fin": 21.94
+},
+{
+"mot": "force.",
+"debut": 21.94,
+"fin": 22.3
+},
+{
+"mot": "Alors",
+"debut": 22.9,
+"fin": 23.12
+},
+{
+"mot": "Odile",
+"debut": 23.12,
+"fin": 23.44
+},
+{
+"mot": "s",
+"debut": 23.44,
+"fin": 23.62
+},
+{
+"mot": "'enfuit,",
+"debut": 23.62,
+"fin": 23.94
+},
+{
+"mot": "seul,",
+"debut": 24.18,
+"fin": 24.5
+},
+{
+"mot": "dans",
+"debut": 24.74,
+"fin": 24.82
+},
+{
+"mot": "la",
+"debut": 24.82,
+"fin": 24.96
+},
+{
+"mot": "forêt.",
+"debut": 24.96,
+"fin": 25.28
+},
+{
+"mot": "Le",
+"debut": 25.8,
+"fin": 25.94
+},
+{
+"mot": "duc",
+"debut": 25.94,
+"fin": 26.12
+},
+{
+"mot": "la",
+"debut": 26.12,
+"fin": 26.28
+},
+{
+"mot": "poursuit",
+"debut": 26.28,
+"fin": 26.72
+},
+{
+"mot": "et",
+"debut": 26.72,
+"fin": 27.32
+},
+{
+"mot": "la",
+"debut": 27.32,
+"fin": 27.44
+},
+{
+"mot": "rattrape",
+"debut": 27.44,
+"fin": 27.9
+},
+{
+"mot": "au",
+"debut": 27.9,
+"fin": 28.0
+},
+{
+"mot": "pied",
+"debut": 28.0,
+"fin": 28.16
+},
+{
+"mot": "d",
+"debut": 28.16,
+"fin": 28.26
+},
+{
+"mot": "'un",
+"debut": 28.26,
+"fin": 28.32
+},
+{
+"mot": "rocher.",
+"debut": 28.32,
+"fin": 28.64
+},
+{
+"mot": "Ce",
+"debut": 29.02,
+"fin": 29.38
+},
+{
+"mot": "qui",
+"debut": 29.38,
+"fin": 29.54
+},
+{
+"mot": "arrive",
+"debut": 29.54,
+"fin": 29.76
+},
+{
+"mot": "à",
+"debut": 29.76,
+"fin": 29.88
+},
+{
+"mot": "ce",
+"debut": 29.88,
+"fin": 29.98
+},
+{
+"mot": "moment",
+"debut": 29.98,
+"fin": 30.16
+},
+{
+"mot": "-là,",
+"debut": 30.16,
+"fin": 30.4
+},
+{
+"mot": "je",
+"debut": 30.68,
+"fin": 30.72
+},
+{
+"mot": "vous",
+"debut": 30.72,
+"fin": 30.84
+},
+{
+"mot": "le",
+"debut": 30.84,
+"fin": 30.92
+},
+{
+"mot": "raconte",
+"debut": 30.92,
+"fin": 31.24
+},
+{
+"mot": "dans",
+"debut": 31.24,
+"fin": 31.38
+},
+{
+"mot": "l",
+"debut": 31.38,
+"fin": 31.48
+},
+{
+"mot": "'épisode",
+"debut": 31.48,
+"fin": 31.74
+},
+{
+"mot": "3.",
+"debut": 31.74,
+"fin": 32.06
+},
+{
+"mot": "Enregistrez",
+"debut": 32.8,
+"fin": 33.16
+},
+{
+"mot": "cette",
+"debut": 33.16,
+"fin": 33.32
+},
+{
+"mot": "vidéo",
+"debut": 33.32,
+"fin": 33.72
+},
+{
+"mot": "et",
+"debut": 33.72,
+"fin": 34.06
+},
+{
+"mot": "abonnez",
+"debut": 34.06,
+"fin": 34.52
+},
+{
+"mot": "-vous",
+"debut": 34.52,
+"fin": 34.64
+},
+{
+"mot": "pour",
+"debut": 34.64,
+"fin": 34.8
+},
+{
+"mot": "ne",
+"debut": 34.8,
+"fin": 34.92
+},
+{
+"mot": "pas",
+"debut": 34.92,
+"fin": 35.1
+},
+{
+"mot": "rater",
+"debut": 35.1,
+"fin": 35.28
+},
+{
+"mot": "la",
+"debut": 35.28,
+"fin": 35.42
+},
+{
+"mot": "suite.",
+"debut": 35.42,
+"fin": 35.62
+}
+]
