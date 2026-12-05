@@ -1,0 +1,209 @@
+{
+ "titre": "Obernai, la légende d'Odile (épisode 2)",
+ "type": "type3",
+ "serie": "LES LÉGENDES DE NOS VILLES · ÉP. 2",
+ "lieu": {
+  "nom": "Obernai",
+  "sous": "Bas-Rhin · Alsace"
+ },
+ "sources": [
+  "https://www.biblisem.net/PDF/Baur_La_legende_de_sainte_Odile_BIBLISEM.pdf",
+  "https://wikipedia.com/wiki/Odilla",
+  "https://www.alsacemonde.org/wp-content/uploads/FISCHER-Odile-de-Hohenbourg-LAlsace-dans-le-Monde-n-62-Printemps-2020.pdf"
+ ],
+ "musique": "piste-59548",
+ "musique_db": -15,
+ "voix_fichier": "voix-b.mp3",
+ "duree": 37.4,
+ "credits": [],
+ "plans": [],
+ "tampons": [
+  {
+   "t": 2.2,
+   "fin": 3.6,
+   "texte": "ÉPISODE 2",
+   "rot": -5
+  },
+  {
+   "t": 8.0,
+   "fin": 9.0,
+   "texte": "12 ANS",
+   "rot": 6
+  },
+  {
+   "t": 9.04,
+   "fin": 10.6,
+   "texte": "SAINT ERHARD",
+   "rot": -4
+  },
+  {
+   "t": 15.84,
+   "fin": 16.9,
+   "texte": "ELLE VOIT !",
+   "rot": -7
+  },
+  {
+   "t": 21.6,
+   "fin": 22.95,
+   "texte": "MARIAGE FORCÉ",
+   "rot": 5
+  },
+  {
+   "t": 28.4,
+   "fin": 29.25,
+   "texte": "LE ROCHER…",
+   "rot": -6
+  }
+ ],
+ "sous_titres": [
+  {
+   "debut": 0.0,
+   "fin": 2.1,
+   "texte": "**Obernai**, la légende d'Odile"
+  },
+  {
+   "debut": 2.12,
+   "fin": 3.72,
+   "texte": "**Épisode 2**"
+  },
+  {
+   "debut": 3.74,
+   "fin": 5.5,
+   "texte": "Odile, **née aveugle**,"
+  },
+  {
+   "debut": 5.52,
+   "fin": 6.18,
+   "texte": "grandit cachée"
+  },
+  {
+   "debut": 6.2,
+   "fin": 7.6,
+   "texte": "dans un **monastère**."
+  },
+  {
+   "debut": 7.62,
+   "fin": 8.36,
+   "texte": "Elle a **douze ans**"
+  },
+  {
+   "debut": 8.38,
+   "fin": 9.38,
+   "texte": "quand l'évêque **Erhard**"
+  },
+  {
+   "debut": 9.4,
+   "fin": 10.66,
+   "texte": "vient la **baptiser**."
+  },
+  {
+   "debut": 10.68,
+   "fin": 12.6,
+   "texte": "Il pose l'eau sur **ses yeux**…"
+  },
+  {
+   "debut": 12.62,
+   "fin": 13.9,
+   "texte": "et selon la **légende**,"
+  },
+  {
+   "debut": 13.92,
+   "fin": 15.53,
+   "texte": "Odile **ouvre les yeux**."
+  },
+  {
+   "debut": 15.54,
+   "fin": 16.52,
+   "texte": "**Elle voit.**"
+  },
+  {
+   "debut": 16.54,
+   "fin": 17.62,
+   "texte": "Pour la **première fois**"
+  },
+  {
+   "debut": 17.64,
+   "fin": 18.68,
+   "texte": "de sa **vie**."
+  },
+  {
+   "debut": 18.7,
+   "fin": 20.0,
+   "texte": "Mais son père, **le duc**,"
+  },
+  {
+   "debut": 20.02,
+   "fin": 21.08,
+   "texte": "n'a **pas changé**."
+  },
+  {
+   "debut": 21.1,
+   "fin": 22.98,
+   "texte": "Il veut la **marier de force**."
+  },
+  {
+   "debut": 23.0,
+   "fin": 24.28,
+   "texte": "Alors Odile **s'enfuit**,"
+  },
+  {
+   "debut": 24.3,
+   "fin": 25.86,
+   "texte": "seule, dans la **forêt**."
+  },
+  {
+   "debut": 25.88,
+   "fin": 27.22,
+   "texte": "Le duc la **poursuit**…"
+  },
+  {
+   "debut": 27.24,
+   "fin": 28.18,
+   "texte": "et la rattrape au pied"
+  },
+  {
+   "debut": 28.2,
+   "fin": 29.3,
+   "texte": "**d'un rocher**."
+  },
+  {
+   "debut": 29.32,
+   "fin": 30.66,
+   "texte": "Ce qui arrive à ce moment-là,"
+  },
+  {
+   "debut": 30.68,
+   "fin": 31.38,
+   "texte": "je vous le raconte"
+  },
+  {
+   "debut": 31.4,
+   "fin": 32.6,
+   "texte": "dans l'**épisode 3**."
+  },
+  {
+   "debut": 32.62,
+   "fin": 34.02,
+   "texte": "**Enregistrez** cette vidéo,"
+  },
+  {
+   "debut": 34.04,
+   "fin": 34.7,
+   "texte": "et **abonnez-vous**"
+  },
+  {
+   "debut": 34.72,
+   "fin": 36.2,
+   "texte": "pour ne pas rater **la suite**."
+  }
+ ],
+ "fin": {
+  "debut": 29.3,
+  "titre": "Que s'est-il passé\n**au pied du rocher ?**",
+  "badge": "Réponse dans l'épisode 3",
+  "bouton1": "🔖 Enregistrez",
+  "bouton2": "➕ Abonnez-vous",
+  "t_bouton1": 32.64,
+  "t_bouton2": 34.16
+ }
+}
