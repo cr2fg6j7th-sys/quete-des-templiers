@@ -1,0 +1,306 @@
+{
+ "titre": "Vacances de Noël : que faire ?",
+ "type": "type2",
+ "sujet": "Réel type 2 : idée d'activité pour les vacances de Noël (quête dans votre ville)",
+ "promesses": [
+  "ville",
+  "pret-2-minutes",
+  "prix-par-groupe",
+  "apercu-gratuit"
+ ],
+ "musique": "aventure",
+ "musique_db": -14,
+ "voix_fichier": "voix-a.mp3",
+ "duree": 22,
+ "titre_accroche": {
+  "texte": "Vacances de **Noël** :\nque faire ?",
+  "debut": 0,
+  "fin": 2.8
+ },
+ "sous_titres": [
+  {
+   "debut": 0.0,
+   "fin": 1.18,
+   "texte": "Vacances de **Noël** :"
+  },
+  {
+   "debut": 1.2,
+   "fin": 2.72,
+   "texte": "que faire avec les **enfants** ?"
+  },
+  {
+   "debut": 2.96,
+   "fin": 3.8,
+   "texte": "Cette année,"
+  },
+  {
+   "debut": 3.84,
+   "fin": 4.76,
+   "texte": "transformez **votre ville**"
+  },
+  {
+   "debut": 4.8,
+   "fin": 6.12,
+   "texte": "en terrain d'**aventure**."
+  },
+  {
+   "debut": 6.24,
+   "fin": 7.1,
+   "texte": "Une **chasse au trésor**"
+  },
+  {
+   "debut": 7.12,
+   "fin": 7.96,
+   "texte": "de **chevaliers**,"
+  },
+  {
+   "debut": 8.0,
+   "fin": 9.56,
+   "texte": "prête en **deux minutes**."
+  },
+  {
+   "debut": 9.6,
+   "fin": 11.0,
+   "texte": "Les **énigmes** du Grand Maître"
+  },
+  {
+   "debut": 11.04,
+   "fin": 11.86,
+   "texte": "les **indices**,"
+  },
+  {
+   "debut": 11.88,
+   "fin": 12.98,
+   "texte": "le **mot secret**…"
+  },
+  {
+   "debut": 13.0,
+   "fin": 14.6,
+   "texte": "et le **trésor final** !"
+  },
+  {
+   "debut": 14.64,
+   "fin": 15.62,
+   "texte": "Toute la **famille** joue,"
+  },
+  {
+   "debut": 15.64,
+   "fin": 16.58,
+   "texte": "**cousins** compris,"
+  },
+  {
+   "debut": 16.6,
+   "fin": 17.7,
+   "texte": "pour le **même prix**."
+  },
+  {
+   "debut": 17.76,
+   "fin": 19.0,
+   "texte": "Votre aperçu est **gratuit** :"
+  },
+  {
+   "debut": 19.04,
+   "fin": 20.2,
+   "texte": "**lien en bio**."
+  }
+ ],
+ "planche": [
+  {
+   "type": "vide",
+   "t": 0,
+   "fin": 3.84,
+   "x": 270,
+   "y": 700,
+   "rot": -5,
+   "legende": "?"
+  },
+  {
+   "type": "vide",
+   "t": 0,
+   "fin": 6.24,
+   "x": 800,
+   "y": 690,
+   "rot": 4,
+   "legende": "?"
+  },
+  {
+   "type": "photo",
+   "t": 3.84,
+   "x": 270,
+   "y": 700,
+   "rot": -5,
+   "image": "img/ville.jpg",
+   "cadrage": "45% 70%",
+   "legende": "Votre ville"
+  },
+  {
+   "type": "photo",
+   "t": 6.24,
+   "x": 800,
+   "y": 690,
+   "rot": 4,
+   "image": "img/enigme.jpg",
+   "cadrage": "55% 55%",
+   "legende": "La quête"
+  },
+  {
+   "type": "tampon",
+   "t": 8.6,
+   "x": 545,
+   "y": 1150,
+   "rot": -8,
+   "texte": "PRÊTE EN 2 MIN"
+  },
+  {
+   "type": "note",
+   "t": 9.76,
+   "x": 290,
+   "y": 1590,
+   "rot": -4,
+   "titre": "Étape 1",
+   "texte": "Les énigmes"
+  },
+  {
+   "type": "note",
+   "t": 11.04,
+   "x": 790,
+   "y": 1600,
+   "rot": 3,
+   "titre": "Étape 2",
+   "texte": "Les indices"
+  },
+  {
+   "type": "note",
+   "t": 11.88,
+   "x": 290,
+   "y": 1860,
+   "rot": 3,
+   "titre": "Étape 3",
+   "texte": "Le mot secret"
+  },
+  {
+   "type": "note",
+   "t": 13.0,
+   "x": 790,
+   "y": 1870,
+   "rot": -3,
+   "titre": "Étape 4",
+   "texte": "Le trésor !"
+  },
+  {
+   "type": "photo",
+   "t": 13.6,
+   "x": 300,
+   "y": 2950,
+   "rot": -4,
+   "image": "img/tresor.jpg",
+   "cadrage": "50% 70%",
+   "legende": "Le trésor"
+  },
+  {
+   "type": "photo",
+   "t": 14.64,
+   "x": 790,
+   "y": 2990,
+   "rot": 3,
+   "image": "img/indice.jpg",
+   "cadrage": "60% 60%",
+   "legende": "En famille"
+  },
+  {
+   "type": "tampon",
+   "t": 15.9,
+   "x": 545,
+   "y": 2640,
+   "rot": -7,
+   "texte": "MÊME PRIX"
+  }
+ ],
+ "liens": [
+  {
+   "d": "M 485 1590 C 530 1560 560 1560 595 1590",
+   "t": 10.9
+  },
+  {
+   "d": "M 720 1700 C 640 1760 470 1730 380 1770",
+   "t": 11.7
+  },
+  {
+   "d": "M 485 1860 C 530 1830 560 1830 595 1865",
+   "t": 12.8
+  }
+ ],
+ "camera": [
+  {
+   "t": 0,
+   "x": 540,
+   "y": 930,
+   "z": 0.92
+  },
+  {
+   "t": 9.2,
+   "x": 540,
+   "y": 950,
+   "z": 0.92
+  },
+  {
+   "t": 9.8,
+   "x": 540,
+   "y": 1730,
+   "z": 1.0
+  },
+  {
+   "t": 12.9,
+   "x": 540,
+   "y": 1760,
+   "z": 0.98
+  },
+  {
+   "t": 13.4,
+   "x": 540,
+   "y": 2910,
+   "z": 1.0
+  },
+  {
+   "t": 16.7,
+   "x": 540,
+   "y": 2930,
+   "z": 0.97
+  },
+  {
+   "t": 17.4,
+   "x": 540,
+   "y": 1700,
+   "z": 0.44
+  },
+  {
+   "t": 22,
+   "x": 540,
+   "y": 1700,
+   "z": 0.42
+  }
+ ],
+ "fin": {
+  "debut": 17.7,
+  "titre": "Des vacances\n**en aventure !**",
+  "photos": [
+   {
+    "image": "img/ville.jpg",
+    "cadrage": "45% 70%",
+    "legende": "Votre ville"
+   },
+   {
+    "image": "img/tresor.jpg",
+    "cadrage": "50% 70%",
+    "legende": "Le trésor"
+   },
+   {
+    "image": "img/enigme.jpg",
+    "cadrage": "55% 55%",
+    "legende": "Les énigmes"
+   }
+  ],
+  "bouton": "CRÉER MON APERÇU GRATUIT",
+  "sous": "Détails sur notre site · lien en bio"
+ }
+}
