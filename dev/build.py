@@ -216,6 +216,7 @@ price = re.search(r'let PRICE="([^"]+)";', t).group(1)
 - [Organiser un anniversaire chevalier]({SITE}/anniversaire-chevalier) : déroulé sur 2 h 30, invitation, costumes, jeux
 - [Anniversaire chevalier à la maison quand il pleut]({SITE}/anniversaire-chevalier-a-la-maison) : déroulé de 2 h, jeux d'intérieur
 - [Chasse au trésor d'anniversaire dehors]({SITE}/chasse-au-tresor-anniversaire-dehors) : parcours, sécurité, indices, trésor
+- [Qui sommes-nous ?]({SITE}/qui-sommes-nous) : Nathan, en Alsace, qui prépare et teste les quêtes, et ses engagements
 
 ## Informations
 
