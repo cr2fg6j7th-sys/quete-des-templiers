@@ -40,7 +40,7 @@ try {
   // The pages are published without .html (canonical tags, sitemap, links): Cloudflare must serve them
   // there directly, without a redirect. Otherwise only a warning: the old .html links keep working.
   {
-    const pages = ["/anniversaire-chevalier", "/anniversaire-chevalier-a-la-maison", "/chasse-au-tresor-anniversaire-dehors", "/legal/cgv"];
+    const pages = ["/anniversaire-chevalier", "/anniversaire-chevalier-a-la-maison", "/chasse-au-tresor-anniversaire-dehors", "/qui-sommes-nous", "/legal/cgv"];
     const odd = [];
     for (const p of pages) {
       try {
