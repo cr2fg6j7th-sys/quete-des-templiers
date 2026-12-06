@@ -1,0 +1,245 @@
+{
+ "titre": "Rappel : le concours de Noël est toujours ouvert",
+ "type": "type2",
+ "sujet": "Réel type 2 : rappel du concours (tirage ven. 11/12), CTA vers la publication épinglée",
+ "promesses": [],
+ "musique": "piste-50753",
+ "musique_db": -14,
+ "voix_fichier": "voix-a.mp3",
+ "duree": 19,
+ "titre_accroche": {
+  "texte": "Le **concours** est\ntoujours ouvert !",
+  "debut": 0,
+  "fin": 2.6
+ },
+ "sous_titres": [
+  {
+   "debut": 0.0,
+   "fin": 1.0,
+   "texte": "Le **concours** de Noël"
+  },
+  {
+   "debut": 1.04,
+   "fin": 2.26,
+   "texte": "est **toujours ouvert** !"
+  },
+  {
+   "debut": 2.29,
+   "fin": 3.12,
+   "texte": "À gagner :"
+  },
+  {
+   "debut": 3.14,
+   "fin": 3.8,
+   "texte": "une **aventure**"
+  },
+  {
+   "debut": 3.84,
+   "fin": 4.92,
+   "texte": "Ma Quête Légendaire,"
+  },
+  {
+   "debut": 4.96,
+   "fin": 6.5,
+   "texte": "à vivre avec **votre enfant**."
+  },
+  {
+   "debut": 6.53,
+   "fin": 7.24,
+   "texte": "**Tirage au sort**"
+  },
+  {
+   "debut": 7.28,
+   "fin": 9.06,
+   "texte": "ce **vendredi 11 décembre**."
+  },
+  {
+   "debut": 9.12,
+   "fin": 10.12,
+   "texte": "Pour **participer**,"
+  },
+  {
+   "debut": 10.16,
+   "fin": 10.7,
+   "texte": "Rendez-vous"
+  },
+  {
+   "debut": 10.72,
+   "fin": 11.48,
+   "texte": "sur la publication"
+  },
+  {
+   "debut": 11.52,
+   "fin": 13.14,
+   "texte": "**épinglée** de notre profil."
+  },
+  {
+   "debut": 13.16,
+   "fin": 14.4,
+   "texte": "Il est **encore temps** !"
+  }
+ ],
+ "planche": [
+  {
+   "type": "vide",
+   "t": 0,
+   "fin": 2.4,
+   "x": 270,
+   "y": 700,
+   "rot": -5,
+   "legende": "?"
+  },
+  {
+   "type": "vide",
+   "t": 0,
+   "fin": 4.96,
+   "x": 800,
+   "y": 690,
+   "rot": 4,
+   "legende": "?"
+  },
+  {
+   "type": "tampon",
+   "t": 1.5,
+   "x": 545,
+   "y": 1150,
+   "rot": -8,
+   "texte": "TOUJOURS OUVERT"
+  },
+  {
+   "type": "photo",
+   "t": 2.4,
+   "x": 270,
+   "y": 700,
+   "rot": -5,
+   "image": "img/cadeau.jpg",
+   "cadrage": "50% 65%",
+   "legende": "À gagner !"
+  },
+  {
+   "type": "photo",
+   "t": 4.96,
+   "x": 800,
+   "y": 690,
+   "rot": 4,
+   "image": "img/aventure.jpg",
+   "cadrage": "50% 62%",
+   "legende": "Avec votre enfant"
+  },
+  {
+   "type": "photo",
+   "t": 6.6,
+   "x": 300,
+   "y": 1680,
+   "rot": -3,
+   "image": "img/sablier.jpg",
+   "cadrage": "40% 55%",
+   "legende": "Tic-tac…"
+  },
+  {
+   "type": "tampon",
+   "t": 7.7,
+   "x": 770,
+   "y": 1700,
+   "rot": 6,
+   "texte": "VEN. 11 DÉC."
+  },
+  {
+   "type": "note",
+   "t": 10.16,
+   "x": 290,
+   "y": 2850,
+   "rot": -4,
+   "titre": "Étape 1",
+   "texte": "Allez sur notre profil"
+  },
+  {
+   "type": "note",
+   "t": 11.52,
+   "x": 790,
+   "y": 2900,
+   "rot": 3,
+   "titre": "Étape 2",
+   "texte": "Ouvrez le post épinglé 📌"
+  }
+ ],
+ "liens": [
+  {
+   "d": "M 485 2850 C 560 2800 620 2830 650 2880",
+   "t": 11.2
+  }
+ ],
+ "camera": [
+  {
+   "t": 0,
+   "x": 540,
+   "y": 930,
+   "z": 0.92
+  },
+  {
+   "t": 6.2,
+   "x": 540,
+   "y": 950,
+   "z": 0.92
+  },
+  {
+   "t": 6.8,
+   "x": 540,
+   "y": 1720,
+   "z": 1.12
+  },
+  {
+   "t": 9.6,
+   "x": 540,
+   "y": 1740,
+   "z": 1.12
+  },
+  {
+   "t": 10.1,
+   "x": 540,
+   "y": 2880,
+   "z": 1.25
+  },
+  {
+   "t": 12.4,
+   "x": 540,
+   "y": 2900,
+   "z": 1.2
+  },
+  {
+   "t": 13.0,
+   "x": 540,
+   "y": 1800,
+   "z": 0.44
+  },
+  {
+   "t": 19,
+   "x": 540,
+   "y": 1800,
+   "z": 0.42
+  }
+ ],
+ "fin": {
+  "debut": 13.16,
+  "titre": "Il est encore\n**temps !**",
+  "photos": [
+   {
+    "image": "img/cadeau.jpg",
+    "cadrage": "50% 65%",
+    "legende": "Le cadeau"
+   },
+   {
+    "image": "img/aventure.jpg",
+    "cadrage": "50% 62%",
+    "legende": "L'aventure"
+   },
+   {
+    "image": "img/sablier.jpg",
+    "cadrage": "40% 55%",
+    "legende": "Ven. 11 déc."
+   }
+  ],
+  "bouton": "📌 VOIR LE POST ÉPINGLÉ",
+  "sous": "Tirage au sort le vendredi 11 décembre"
+ }
+}
