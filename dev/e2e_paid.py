@@ -60,8 +60,12 @@ async def main():
             ctx, pg = await new_page(b, errs)
             await pg.goto(BASE + "/")
             body0 = await pg.inner_text("body")
-            check("Une chasse au trésor de chevaliers" in body0 and "7 à 10 ans" in body0 and "Essayer une énigme à Obernai" in body0 and "Comment se passe la quête" in body0,
+            check("Une chasse au trésor de chevaliers" in body0 and "7 à 10 ans" in body0 and "Essayez une énigme chez vous" in body0 and "Comment se passe la quête" in body0,
                   "accueil : titre, infos clés et démo avant le formulaire")
+            await pg.click("text=Essayez une énigme chez vous")
+            await pg.wait_for_timeout(500)
+            check(await pg.locator("#hero-name").is_visible(), "lien « Essayez une énigme chez vous » : ouvre la création de l'aperçu")
+            await pg.goto(BASE + "/")
             await pg.click("button.big >> nth=0")
             await pg.fill("#hero-name", "Michael")
             await pg.evaluate("document.querySelectorAll('details.more').forEach(d=>d.open=true)")   # "Préciser le point de départ"
@@ -370,10 +374,10 @@ async def main():
                   "ouverture : ni voix ni vidéo de démo chargées (seule la musique d'ambiance peut démarrer)")
             music = await pgA.evaluate("(()=>{const b=document.getElementById('music');return b&&{inhead:b.classList.contains('inhead'),on:b.getAttribute('aria-pressed'),t:b.textContent}})()")
             check(music and music["inhead"] and "Musique" in music["t"], f"musique : interrupteur « Musique » dans l'en-tête ({music})")
-            await pgA.click("text=Essayer une énigme à Obernai")
-            await pgA.wait_for_timeout(700)
-            check(await pgA.evaluate("document.activeElement && document.activeElement.id === 'etape'") and await pgA.locator("text=Étape de démonstration").count() == 1,
-                  "lien « Essayer une énigme à Obernai » : arrive sur l'étape de démonstration")
+            await pgA.evaluate("document.getElementById('etape').scrollIntoView()")
+            await pgA.wait_for_timeout(300)
+            check(await pgA.locator("text=Étape de démonstration").count() == 1 and "Essayez une énigme chez vous" in await pgA.inner_text("#essai-t"),
+                  "démonstration : titre « Essayez une énigme chez vous » et étape de la fontaine")
             await pgA.click(".gm-listen")
             await pgA.wait_for_timeout(600)
             check(await pgA.get_attribute(".gm-listen", "aria-pressed") == "true" and "Le Grand Maître parle" in await pgA.inner_text(".gm-status")
