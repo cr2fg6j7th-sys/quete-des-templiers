@@ -23,7 +23,7 @@ html,body{{margin:0;background:#192342}}
 #h svg{{width:68px;height:68px;flex:none}}
 .k{{font-family:"Alegreya Sans SC",sans-serif;font-weight:700;font-size:13px;letter-spacing:.14em;color:#e9c46a;margin:0 0 2px 2px}}
 .w{{font-family:"UnifrakturMaguntia",serif;font-size:38px;line-height:1.05;color:#fffaf0;white-space:nowrap}}
-</style></head><body><div id="h">{SEAL}<div><div class="k">ANNIVERSAIRE 7-10 ANS</div><div class="w">Ma Quête Légendaire</div></div></div></body></html>"""
+</style></head><body><div id="h">{SEAL}<div><div class="k">TOUTES LES OCCASIONS · 7-10 ANS</div><div class="w">Ma Quête Légendaire</div></div></div></body></html>"""
 
 
 def crop(src, out, width, ratio, top):

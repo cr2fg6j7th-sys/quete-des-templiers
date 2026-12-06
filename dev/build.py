@@ -202,7 +202,7 @@ home_videos = "".join(f"<video:video><video:thumbnail_loc>{SITE}/{f}.jpg</video:
 price = re.search(r'let PRICE="([^"]+)";', t).group(1)
 (site / "llms.txt").write_text(f"""# Ma Quête Légendaire
 
-> Ma Quête Légendaire crée « La Quête du Chevalier », une chasse au trésor d'anniversaire pour les enfants de 7 à 10 ans, au prénom de l'enfant. Un adulte la guide depuis son téléphone avec la voix enregistrée du Grand Maître. Elle se joue dans les rues de sa ville ou de son village, partout en France (4 à 6 lieux publics à pied), ou à la maison avec six cartes à cacher.
+> Ma Quête Légendaire crée « La Quête du Chevalier », une chasse au trésor de chevaliers pour les enfants de 7 à 10 ans, au prénom de l'enfant, pour toutes les occasions : anniversaire, goûter entre copains, sortie en famille, école ou centre de loisirs, Noël, Halloween. Un adulte la guide depuis son téléphone avec la voix enregistrée du Grand Maître. Elle se joue dans les rues de sa ville ou de son village, partout en France (4 à 6 lieux publics à pied), ou à la maison avec six cartes à cacher.
 
 - Prix : {price} pour tout le groupe, de 4 à 15 enfants.
 - Aperçu gratuit et sans compte (étapes, distance, durée) avant de payer ; paiement sécurisé par Stripe.
@@ -213,9 +213,9 @@ price = re.search(r'let PRICE="([^"]+)";', t).group(1)
 ## Pages
 
 - [La Quête du Chevalier]({SITE}/) : démonstration, déroulé, prix et questions fréquentes
-- [Organiser un anniversaire chevalier]({SITE}/anniversaire-chevalier) : déroulé sur 2 h 30, invitation, costumes, jeux
-- [Anniversaire chevalier à la maison quand il pleut]({SITE}/anniversaire-chevalier-a-la-maison) : déroulé de 2 h, jeux d'intérieur
-- [Chasse au trésor d'anniversaire dehors]({SITE}/chasse-au-tresor-anniversaire-dehors) : parcours, sécurité, indices, trésor
+- [Organiser une fête de chevaliers]({SITE}/anniversaire-chevalier) : déroulé sur 2 h 30, invitation, costumes, jeux
+- [Une fête de chevaliers à la maison quand il pleut]({SITE}/anniversaire-chevalier-a-la-maison) : déroulé de 2 h, jeux d'intérieur
+- [Chasse au trésor pour enfants dehors]({SITE}/chasse-au-tresor-anniversaire-dehors) : parcours, sécurité, indices, trésor
 - [Qui sommes-nous ?]({SITE}/qui-sommes-nous) : Nathan, en Alsace, qui prépare et teste les quêtes, et ses engagements
 
 ## Informations

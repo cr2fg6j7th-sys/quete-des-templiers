@@ -70,7 +70,7 @@ console.log("Adresses du site : tous les tests passent.");
   // the first name only from the list; the town from the API Géo, escaped; the link on the site's address
   assert.deepStrictEqual(await call("/api/rappel", { email: "Parent@Exemple.fr", apercu: home.token, n: "<b>x</b>", h: "f", k: 5, ref: "tiktok" }), [200, { ok: true }]);
   let m = sent.pop().body;
-  assert.strictEqual(m.subject, "L'aperçu de votre quête d'anniversaire");
+  assert.strictEqual(m.subject, "L'aperçu de votre quête de chevaliers");
   assert.ok(!m.htmlContent.includes("<b>x</b>") && !m.textContent.includes("<b>x</b>"), "no typed text in the e-mail");
   assert.deepStrictEqual(m.to, [{ email: "parent@exemple.fr" }]);
   assert.strictEqual(m.sender.email, "bonjour@maquetelegendaire.fr");
@@ -131,7 +131,7 @@ console.log("Adresses du site : tous les tests passent.");
   days = 7.01; await worker.scheduled({ scheduledTime: Date.now() }, menv, { waitUntil() {} });
   assert.strictEqual(sent.length, 4, "one reminder each at 7 days");
   const late = sent.filter(x => x.body.to[0].email === "journal@exemple.fr");
-  assert.ok(late.length === 1 && late[0].body.subject === "L'aperçu de votre quête d'anniversaire" && late[0].body.textContent.includes("notre envoi n'avait pas pu partir")
+  assert.ok(late.length === 1 && late[0].body.subject === "L'aperçu de votre quête de chevaliers" && late[0].body.textContent.includes("notre envoi n'avait pas pu partir")
     && late[0].body.textContent.includes("C'est le seul message que vous recevrez") && !late[0].body.textContent.includes("seul rappel") && !late[0].body.textContent.includes("pour ne pas recevoir le rappel") && late[0].body.textContent.includes("?apercu=" + home.token),
     "the first e-mail never went: the 7th day's e-mail says so, with the link");
   sent.splice(sent.indexOf(late[0]), 1);
@@ -158,7 +158,7 @@ console.log("Adresses du site : tous les tests passent.");
     && x.body.textContent.includes("C'est notre dernier message") && x.body.textContent.includes("Rien d'autre ne vous sera envoyé")
     && x.body.htmlContent.includes("Un mois plus tard") && !x.body.htmlContent.includes("L&#39;aperçu de la quête") && !/promo|NOEL/i.test(x.body.textContent)), "last reminder: text");
   assert.ok(sent.every(x => /^<https:\/\/maquetelegendaire\.fr\/api\/rappel\/stop\?id=[0-9a-f]{16}\.[0-9a-f]{16}&s=[0-9a-f]{32}>$/.test(x.body.headers["List-Unsubscribe"])), "last reminder: unsubscribe link");
-  assert.ok(sent.some(x => x.body.subject === "La quête de Léo est toujours prête") && sent.some(x => x.body.subject === "Votre quête d'anniversaire est toujours prête"), "last reminder: subjects");
+  assert.ok(sent.some(x => x.body.subject === "La quête de Léo est toujours prête") && sent.some(x => x.body.subject === "Votre quête de chevaliers est toujours prête"), "last reminder: subjects");
   assert.strictEqual(months().length, 0, "deleted after the last reminder");
   await cron();
   assert.strictEqual(sent.length, 3, "the last reminder never twice");

@@ -1,4 +1,4 @@
-// Town pages for Google: « Anniversaire chevalier à Colmar », one page per commune of villes.json,
+// Town pages for Google: « Chasse au trésor de chevaliers à Colmar » (6/12/2026: the words name every occasion, the addresses keep « anniversaire-chevalier- »), one page per commune of villes.json,
 // built from the same places of France the quests use (OpenStreetMap tiles of dev/places/).
 //   node dev/villes/build.mjs places-data site https://maquetelegendaire.fr [--communes test.json]
 // Run by the deploy workflow after build.py, once the tiles are there. Each page carries what only
@@ -215,7 +215,7 @@ function page(c, s, siblings) {
   const n = s.places.length, q = s.quest;
   const top = s.named.slice(0, 8);
   const ex = top.slice(0, 2).map(p => p.name);
-  const title = `Anniversaire chevalier ${a(c.nom)} (7-10 ans) | Ma Quête Légendaire`;
+  const title = `Chasse au trésor de chevaliers ${a(c.nom)} (7-10 ans) | Ma Quête Légendaire`;
   const desc = `Une chasse au trésor de chevaliers ${a(c.nom)}, ${ex.length ? `de ${list(ex)}` : "dans les rues du centre"} : ${n} lieux à pied autour ${s.startDe}, au prénom de votre enfant. Prête en 2 minutes, aperçu gratuit.`;
   const faq = [
     [`Est-ce que la quête marche ${a(c.nom)} ?`, `Oui. Autour ${s.startDe} ${de(c.nom)}, ${n} lieux publics peuvent servir d'étapes, dont ${list(countsText(s.counts).slice(0, 3))}. Le Grand Maître en choisit 4 à 6 selon votre point de départ, et l'aperçu gratuit vous dit le nombre d'étapes, la distance et la durée avant de payer.`],
@@ -241,7 +241,7 @@ function page(c, s, siblings) {
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="${esc(`Anniversaire chevalier ${a(c.nom)}`)}">
+<meta property="og:title" content="${esc(`Chasse au trésor de chevaliers ${a(c.nom)}`)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${SITE}/og.png">
@@ -258,12 +258,12 @@ ${ld.map(o => `<script type="application/ld+json">${JSON.stringify(o)}</script>`
 <body>
 <main>
 <p class="back"><a href="./">Ma Quête Légendaire</a> › <a href="anniversaire-chevalier-villes">Par ville</a> › ${esc(c.nom)}</p>
-<h1>Anniversaire chevalier à ${esc(c.nom)}</h1>
-<p>À ${esc(c.nom)} (${esc(c.dep)}${repere(c) ? `, à ${repere(c).km} km ${esc(de(repere(c).nom))}` : ""}), Ma Quête Légendaire prépare en deux minutes une chasse au trésor d'une heure pour un anniversaire de 7 à 10 ans : ${n} lieux publics à moins de ${R} m ${s.startDe} peuvent servir d'étapes${ex.length ? `, comme ${esc(list(ex))}` : ""}. Le Grand Maître appelle votre enfant par son prénom et guide la troupe de lieu en lieu.</p>
+<h1>Chasse au trésor de chevaliers à ${esc(c.nom)}</h1>
+<p>À ${esc(c.nom)} (${esc(c.dep)}${repere(c) ? `, à ${repere(c).km} km ${esc(de(repere(c).nom))}` : ""}), Ma Quête Légendaire prépare en deux minutes une chasse au trésor d'une heure pour les 7 à 10 ans (anniversaire, goûter entre copains, sortie en famille ou d'école) : ${n} lieux publics à moins de ${R} m ${s.startDe} peuvent servir d'étapes${ex.length ? `, comme ${esc(list(ex))}` : ""}. Le Grand Maître appelle votre enfant par son prénom et guide la troupe de lieu en lieu.</p>
 
 <h2>Une quête au départ ${s.startDe}</h2>
 <div class="facts"><div><b>${q.steps.length}</b><span>étapes</span></div><div><b>${km(q.walkM)}</b><span>à pied</span></div><div><b>${q.minutes} min</b><span>de jeu environ</span></div></div>
-<p>À chaque étape, les enfants écoutent le Grand Maître, relèvent un défi, résolvent une énigme et gagnent une lettre du mot secret. Le parcours exact reste une surprise jusqu'au jour de la fête : l'aperçu gratuit le calcule pour votre point de départ.</p>
+<p>À chaque étape, les enfants écoutent le Grand Maître, relèvent un défi, résolvent une énigme et gagnent une lettre du mot secret. Le parcours exact reste une surprise jusqu'au jour de la quête : l'aperçu gratuit le calcule pour votre point de départ.</p>
 ${big ? `<p>À ${esc(c.nom)}, inutile d'aller dans le centre : partez de votre rue, d'une place ou d'un parc de votre quartier, la quête se construit avec les lieux autour.</p>` : ""}
 
 <h2>Les lieux du Grand Maître à ${esc(c.nom)}</h2>
@@ -280,8 +280,8 @@ ${top.length ? `<p>Parmi eux :</p>\n<ul class="lieux">\n${top.map(p => `<li>${es
 <h2>Questions fréquentes</h2>
 ${faq.map(([qq, a]) => `<h3>${esc(qq)}</h3>\n<p>${esc(a)}</p>`).join("\n")}
 
-<h2>Pour le reste de la fête</h2>
-<p>Le déroulé sur 2 h 30, une invitation à copier, des costumes faits maison et l'adoubement final : <a href="anniversaire-chevalier">organiser un anniversaire chevalier</a>.</p>
+<h2>Pour organiser la fête</h2>
+<p>Le déroulé sur 2 h 30, une invitation à copier, des costumes faits maison et l'adoubement final : <a href="anniversaire-chevalier">organiser une fête de chevaliers</a>.</p>
 ${siblings.length ? `<p>Aussi près ${esc(de(c.nom))} : ${siblings.map(o => `<a href="anniversaire-chevalier-${slug(o.c.nom)}">${esc(o.c.nom)}</a>`).join(", ")}.</p>` : ""}
 <p class="src">Lieux : © contributeurs OpenStreetMap (licence ODbL). Communes : geo.api.gouv.fr. Point de départ : Base Adresse Nationale (IGN).</p>
 </main>
@@ -300,12 +300,12 @@ function hub(done) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Anniversaire chevalier ${esc(z || "près de chez vous")}, ville par ville</title>
-<meta name="description" content="Une chasse au trésor de chevaliers pour un anniversaire de 7 à 10 ans, dans les rues de votre village ou de votre ville : les lieux du Grand Maître à ${esc(list(sorted.slice(0, 5).map(o => o.c.nom)))}…">
+<title>Chasse au trésor de chevaliers ${esc(z || "près de chez vous")}, ville par ville</title>
+<meta name="description" content="Une chasse au trésor de chevaliers pour les 7 à 10 ans (anniversaire, goûter, sortie en famille), dans les rues de votre village ou de votre ville : les lieux du Grand Maître à ${esc(list(sorted.slice(0, 5).map(o => o.c.nom)))}…">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="Anniversaire chevalier ${esc(z || "près de chez vous")}">
+<meta property="og:title" content="Chasse au trésor de chevaliers ${esc(z || "près de chez vous")}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${SITE}/og.png">
 <meta property="og:site_name" content="Ma Quête Légendaire">
@@ -316,10 +316,10 @@ ${style}
 <body>
 <main>
 <p class="back"><a href="./">Ma Quête Légendaire</a></p>
-<h1>Anniversaire chevalier ${esc(z || "près de chez vous")}</h1>
+<h1>Chasse au trésor de chevaliers ${esc(z || "près de chez vous")}</h1>
 <p>La quête se construit dans chaque village ou ville où il y a quelques lieux publics à pied : église, fontaine, vieille porte, place, parc. Voici, commune par commune, combien de lieux le Grand Maître peut choisir autour de la mairie.</p>
 <ul>
-${sorted.map(o => { const r = repere(o.c); return `<li><a href="${o.file.replace(/\.html$/, "")}">Anniversaire chevalier à ${esc(o.c.nom)}</a> : ${o.s.places.length} lieux à pied${r ? `, à ${r.km} km ${esc(de(r.nom))}` : ""}</li>`; }).join("\n")}
+${sorted.map(o => { const r = repere(o.c); return `<li><a href="${o.file.replace(/\.html$/, "")}">Chasse au trésor à ${esc(o.c.nom)}</a> : ${o.s.places.length} lieux à pied${r ? `, à ${r.km} km ${esc(de(r.nom))}` : ""}</li>`; }).join("\n")}
 </ul>
 <p>Votre commune n'est pas dans la liste ? La quête marche partout en France : <a href="./?ref=v-hub">créez l'aperçu gratuit</a> avec votre adresse.</p>
 <p class="src">Lieux : © contributeurs OpenStreetMap (licence ODbL).</p>
@@ -385,7 +385,7 @@ if (done.length) {
   fs.writeFileSync(sm, xml);
   const llms = path.join(siteDir, "llms.txt");
   if (fs.existsSync(llms)) fs.writeFileSync(llms, fs.readFileSync(llms, "utf-8").replace("\n## Informations",
-    `- [Anniversaire chevalier, ville par ville](${out[0]}) : les lieux de la quête dans ${done.length} commune${done.length > 1 ? "s" : ""} ${zone ? zone.nom : ""}\n\n## Informations`));
+    `- [Chasse au trésor de chevaliers, ville par ville](${out[0]}) : les lieux de la quête dans ${done.length} commune${done.length > 1 ? "s" : ""} ${zone ? zone.nom : ""}\n\n## Informations`));
 }
 if (cache) { cache.pages = { count: done.length, at: today, communes: done.map(o => o.c.nom) }; saveCache(); }
 console.log(`${done.length} pages de ville sur ${conf.length} : ${done.map(o => `${o.c.nom} (${o.s.places.length} lieux)`).join(", ")}`);

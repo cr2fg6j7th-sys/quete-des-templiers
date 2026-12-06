@@ -239,7 +239,7 @@ async def main():
             _, out = call("/api/preview", {"start": {"lat": 48.5, "lon": 7.47}})
             check(call("/api/rappel", {"email": "html@exemple.fr", "apercu": out["token"], "n": "<b>x</b>", "ref": "moi"})[0] == 200, "prénom et commune piégés : envoyé")
             m = mails()[-1]
-            check("<b>x</b>" not in m["html"] and "&lt;b&gt;x&lt;/b&gt;" in m["html"] and m["subject"] == "L'aperçu de votre quête d'anniversaire", "échappement HTML : prénom écarté, commune échappée")
+            check("<b>x</b>" not in m["html"] and "&lt;b&gt;x&lt;/b&gt;" in m["html"] and m["subject"] == "L'aperçu de votre quête de chevaliers", "échappement HTML : prénom écarté, commune échappée")
             call("/__geo?nom=Bourg-Test")
             # anti-abuse: 3 per address per 24 hours, and a cap for the day
             codes = [call("/api/rappel", {"email": "trois@exemple.fr", "apercu": home["token"]})[0] for _ in range(4)]
@@ -263,7 +263,7 @@ async def main():
             urllib.request.urlopen(urllib.request.Request(c["url"].replace("/fake-checkout?", "/fake-checkout?pay=1&"), method="HEAD"))
             time.sleep(0.4)
             kvs = call("/__kv?prefix=rappel")[1]
-            check(unl.get("ok") is True and set(unl) == {"ok", "quest", "name", "hero", "kids", "town"}, "paiement : la quête s'ouvre, réponse inchangée")
+            check(unl.get("ok") is True and set(unl) == {"ok", "quest", "name", "hero", "occasion", "kids", "town"}, "paiement : la quête s'ouvre, avec l'occasion en plus")
             check(not any(k.startswith("rappel:") and json.loads(v["v"])["email"] == "paye@exemple.fr" for k, v in kvs.items()) and any(k.startswith("rappel-paye:") for k in kvs),
                   "paiement : demande de rappel effacée tout de suite")
             # unsubscribe in the browser

@@ -2015,5 +2015,13 @@
   "musique": {
     "accueil-a": "https://v3b.fal.media/files/b/0aae7f72/5BmvBXxjeVwfbyIbxInBr_output.mp3"
   },
-  "musique_accueil": "accueil-a"
+  "musique_accueil": "accueil-a",
+  "coupes": {
+    "voix/prologue-autre-dehors-m": "voix/prologue-dehors-m sans « Aujourd'hui, c'est ton anniversaire, » (dev/video/prologue_court.py)",
+    "voix/prologue-autre-dehors-f": "voix/prologue-dehors-f sans « Aujourd'hui, c'est ton anniversaire, » (dev/video/prologue_court.py)",
+    "voix/prologue-autre-maison-m": "voix/prologue-maison-m sans « Aujourd'hui, c'est ton anniversaire, » (dev/video/prologue_court.py)",
+    "voix/prologue-autre-maison-f": "voix/prologue-maison-f sans « Aujourd'hui, c'est ton anniversaire, » (dev/video/prologue_court.py)",
+    "voix/nomme-autre-m": "voix/nomme-m sans « Joyeux anniversaire ! » (dev/video/prologue_court.py)",
+    "voix/nomme-autre-f": "voix/nomme-f sans « Joyeux anniversaire ! » (dev/video/prologue_court.py)"
+  }
 }

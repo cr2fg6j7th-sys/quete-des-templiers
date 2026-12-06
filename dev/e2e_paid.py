@@ -68,6 +68,7 @@ async def main():
             await pg.goto(BASE + "/")
             await pg.click("button.big >> nth=0")
             await pg.fill("#hero-name", "Michael")
+            await pg.click("label[for=occ-anniv]")   # the occasion: a birthday (the Grand Maître names it)
             await pg.evaluate("document.querySelectorAll('details.more').forEach(d=>d.open=true)")   # "Préciser le point de départ"
             await pg.fill("#start-q", "place de l'église Bourg-Test")
             await pg.click("button:has-text('Chercher')")
@@ -208,6 +209,8 @@ async def main():
             await pg.click("text=Ouvrir le Sceau")
             await pg.wait_for_selector("text=Le trésor est à vous", timeout=4000)
             check("Michael" in await pg.inner_text(".diploma"), f"quête jouée jusqu'au diplôme ({n} étapes, mot {word})")
+            occ = await pg.evaluate("JSON.parse(localStorage.getItem('quete-templiers-v3')).occasion")
+            check(occ == "anniv" and "Joyeux anniversaire" in await pg.inner_text("body"), f"anniversaire choisi : gardé après le paiement ({occ}) et souhaité à la fin")
             await pg.evaluate("window.print=()=>{window.__printed=document.querySelectorAll('#print .dip').length}")
             await pg.locator("button:has-text('Imprimer les diplômes')").click()
             kids = await pg.evaluate("JSON.parse(localStorage.getItem('quete-templiers-v3')).kids")
@@ -270,6 +273,8 @@ async def main():
             await pg3.click("label[for=mode-maison]")
             await pg3.click("#create-home")
             await pg3.wait_for_selector("text=quête à la maison", timeout=6000)
+            prolog = await pg3.text_content(".prolog")
+            check("Et j'ai besoin" in prolog and "anniversaire" not in prolog, "sans occasion choisie : le prologue ne parle pas d'anniversaire")
             await pg3.check("#consent")
             await pg3.click("button:has-text('Débloquer la quête')")
             await pg3.wait_for_url("**/fake-checkout**", timeout=5000)
@@ -394,7 +399,7 @@ async def main():
             check(vid["t"] > 0.5 and not vid["p"] and "demo-quete" in vid["src"], f"vidéo du parcours : chargée et lue au clic ({vid})")
             await pgA.click(".essai-cta button.big")
             bodyF = await pgA.inner_text("body")
-            check(all(x in bodyF for x in ("Votre enfant", "La fête", "Le départ", "Dans ma ville", "À la maison")) and "sur 3" not in bodyF and await pgA.is_checked("#mode-ville"),
+            check(all(x in bodyF for x in ("Votre enfant", "L'occasion", "C'est pour…", "Le départ", "Dans ma ville", "À la maison")) and "sur 3" not in bodyF and await pgA.is_checked("#mode-ville"),
                   "formulaire sur un écran : choix ville / maison, trois cartes, sans « Étape 1 sur 3 »")
             await pgA.click("form.town button[type=submit]")
             check(await pgA.is_visible("#hero-name-err") and await pgA.get_attribute("#hero-name", "aria-invalid") == "true", "formulaire : l'erreur s'affiche sous le prénom")
@@ -450,7 +455,7 @@ async def main():
             # anonymous counts of the visit, and the report's access to them
             counts = json.loads(urllib.request.urlopen(BASE + "/__counts").read())
             events = {k.split("|")[1] for k in counts}
-            want = {"home", "setup", "preview", "checkout", "unlock", "achat", "demo", "diploma", "apercu", "apercu-ouvert", "horsligne", "share", "geo-refus", "geo-echec", "prologue", "annule", "apercu-garde", "apercu-retour", "paybar", "commune-liste"}
+            want = {"home", "setup", "preview", "checkout", "unlock", "achat", "demo", "diploma", "apercu", "apercu-ouvert", "horsligne", "share", "geo-refus", "geo-echec", "prologue", "annule", "apercu-garde", "apercu-retour", "paybar", "commune-liste", "occ-anniv"}
             check(want <= events and all(len(k.split("|")) == 4 for k in counts), "compteurs anonymes : " + ", ".join(sorted(events)))
             key = hashlib.sha256(b"stats:sk_test_local").hexdigest()
             req = lambda body: urllib.request.Request(BASE + "/api/stats", data=json.dumps(body).encode(), headers={"content-type": "application/json"}, method="POST")

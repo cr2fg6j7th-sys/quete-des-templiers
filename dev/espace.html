@@ -511,6 +511,8 @@ const PHASES=[
     ["localiser-ok","Position du téléphone trouvée",""],["localiser-echec","Position du téléphone introuvable",""],
     ["geo-refus","Position refusée par la personne",""],["geo-echec","Position impossible (GPS)",""],
     ["preview","Aperçu créé","La quête est calculée : la personne voit les étapes floutées et entend la voix.",1],
+    ["occ-anniv","Occasion choisie : anniversaire","Compté avec l'aperçu, quand la case « C'est pour… » est remplie."],["occ-famille","Occasion choisie : sortie en famille",""],
+    ["occ-gouter","Occasion choisie : goûter entre copains",""],["occ-ecole","Occasion choisie : école ou centre de loisirs",""],["occ-fete","Occasion choisie : Noël, Halloween, autre fête",""],
     ["few","Peu de lieux trouvés autour","L'aperçu propose d'élargir ou de jouer à la maison."],["nodata","Aucun lieu trouvé",""],["neterr","Erreur de réseau","Le téléphone n'a pas pu joindre le site."]]],
   ["Après l'aperçu",[["mail-demande","Aperçu demandé par e-mail","Adresse laissée sous l'aperçu : voir la section E-mails.",1],
     ["apercu-garde","« M'envoyer l'aperçu » avec l'app e-mail","La personne s'envoie le lien elle-même : le site ne voit pas l'adresse."],
@@ -577,7 +579,8 @@ const hmP=t=>new Date(t).toLocaleTimeString("fr-FR",{timeZone:"Europe/Paris",hou
 const PHASE_COL=["--s1","--s4","--s3","--s2","--s5"];
 const phaseOf=evt=>PHASES.findIndex(([,l])=>l.some(x=>x[0]===evt));
 function questText(v){return (v.child?"quête "+(/^[aeiouyéèêàâîïôœh]/i.test(v.child)?"d'":"de ")+v.child:"quête sans prénom")
-  +(v.steps?" · "+v.steps+" étapes":"")+(v.indoor?" à la maison":v.town?" à "+v.town:"")+(v.kids?" · "+v.kids+" enfants":"");}
+  +(v.steps?" · "+v.steps+" étapes":"")+(v.indoor?" à la maison":v.town?" à "+v.town:"")+(v.kids?" · "+v.kids+" enfants":"")+(OCC_NAMES[v.occasion]?" · "+OCC_NAMES[v.occasion]:"");}
+const OCC_NAMES={anniv:"anniversaire",famille:"sortie en famille",gouter:"goûter entre copains",ecole:"école ou centre de loisirs",fete:"fête de l'année"};
 function saleLine(v){
   if(v.paid)return el("li",{class:"who"},
     el("span",{class:"w1",text:hmP(v.at)+" · Achat · "+euros(v.amount||0)+(v.discount?" (code promo −"+euros(v.discount)+")":"")+(v.refund?" · remboursé"+(v.refund==="partiel"?" en partie":""):"")}),

@@ -36,7 +36,11 @@ const EVENTS = new Set(["home", "setup", "preview", "few", "nodata", "neterr", "
   "liens", "liens-site", "liens-instagram", "liens-tiktok", "liens-pinterest",
   "prologue", "annule", "apercu-retour", "apercu-garde", "paybar",
   "commune-liste", "commune-tapee", "commune-proche", "localiser-ok", "localiser-echec",
-  "mail-demande", "mail-rappel", "mail-mois", "mail-stop", "mail-retour"]);
+  "mail-demande", "mail-rappel", "mail-mois", "mail-stop", "mail-retour",
+  "occ-anniv", "occ-famille", "occ-gouter", "occ-ecole", "occ-fete"]);
+// The occasion chosen in the form (6/12/2026): only a birthday changes the quest (see OCCASIONS in the app).
+const OCCASIONS = new Set(["anniv", "famille", "gouter", "ecole", "fete"]);
+const occOf = v => OCCASIONS.has(v) ? v : "";
 function count(env, ctx, evt, ref) {
   if (!env.STATS || !EVENTS.has(evt)) return;
   const now = new Date(), day = now.toISOString().slice(0, 10);
@@ -196,7 +200,7 @@ async function checkout(request, env, ctx) {
   const quest = questOf(t);
   if (!quest) return reply({ ok: false, reason: "token" }, 400);
   const origin = new URL(request.url).origin;
-  const name = String(b.name || "").slice(0, 24), hero = b.hero === "f" ? "f" : "m";
+  const name = String(b.name || "").slice(0, 24), hero = b.hero === "f" ? "f" : "m", occasion = occOf(b.occasion);
   const town = String(b.town || "").slice(0, 60), kids = Math.max(2, Math.min(15, parseInt(b.kids, 10) || 8));
   const token = String(b.token);
   const params = {
@@ -207,14 +211,14 @@ async function checkout(request, env, ctx) {
     "line_items[0][price_data][unit_amount]": String(priceCents(env)),
     "line_items[0][price_data][product_data][name]": "La Quête du Chevalier · Ma Quête Légendaire",
     "line_items[0][price_data][product_data][description]":
-      `Quête d'anniversaire de ${name || "votre enfant"} : ${quest.steps.length} étapes${quest.indoorOnly ? " à la maison" : town ? " à " + town : ""}. Accès immédiat.`,
+      `La quête ${name ? (/^[aeiouyéèêàâîïôœh]/i.test(name) ? "d'" : "de ") + name : "de votre enfant"} : ${quest.steps.length} étapes${quest.indoorOnly ? " à la maison" : town ? " à " + town : ""}. Accès immédiat.`,
     success_url: origin + "/?paid={CHECKOUT_SESSION_ID}",
     cancel_url: origin + "/?annule=1",
     // promotion codes (NOEL10…) are created by Nathan in the Stripe Dashboard and typed on the payment page
     allow_promotion_codes: "true",
     "custom_text[submit][message]": "Vous avez demandé l'accès immédiat à la quête et renoncé au droit de rétractation (article L221-28 du Code de la consommation).",
     "metadata[n]": name, "metadata[h]": hero, "metadata[k]": String(kids), "metadata[v]": town,
-    "metadata[consent]": new Date().toISOString(), "metadata[ref]": refOf(b)
+    "metadata[consent]": new Date().toISOString(), "metadata[ref]": refOf(b), ...(occasion ? { "metadata[o]": occasion } : {})
   };
   for (let i = 0; i * 490 < token.length; i++) params[`metadata[t${i}]`] = token.slice(i * 490, (i + 1) * 490);
   // The brand on the payment page, set here so it is the same in Stripe's test and live modes
@@ -263,7 +267,7 @@ async function unlock(request, env, ctx) {
   if (b.first === true && s.total_details && s.total_details.amount_discount > 0) count(env, ctx, "promo", refOf(m));
   // Paid: no e-mail reminder for this quest. Best effort, after the answer; it can never fail or slow the unlock.
   if (ctx && ctx.waitUntil) ctx.waitUntil(forgetReminders(env, token).catch(() => {}));
-  return reply({ ok: true, quest, name: m.n || "", hero: m.h === "f" ? "f" : "m", kids: parseInt(m.k, 10) || 8, town: m.v || "" });
+  return reply({ ok: true, quest, name: m.n || "", hero: m.h === "f" ? "f" : "m", occasion: occOf(m.o), kids: parseInt(m.k, 10) || 8, town: m.v || "" });
 }
 
 // Before the opening: a family who tests the quest gets it free, and answers a few questions at the end.
@@ -430,7 +434,7 @@ async function saleOf(env, s) {
     at: Number(s.created) * 1000 || null, paid, status: String(s.status || ""),
     amount: paid ? Number(s.amount_total) || 0 : null, discount: paid ? Number(s.total_details && s.total_details.amount_discount) || 0 : 0,
     email: paid ? String(cd.email || "") : "", buyer: paid ? String(cd.name || "") : "",
-    child: String(m.n || ""), hero: m.h === "f" ? "f" : "m", kids: parseInt(m.k, 10) || null, town: String(m.v || ""), ref: String(m.ref || "") || "-",
+    child: String(m.n || ""), hero: m.h === "f" ? "f" : "m", occasion: occOf(m.o), kids: parseInt(m.k, 10) || null, town: String(m.v || ""), ref: String(m.ref || "") || "-",
     steps, indoor, refund: ch ? (ch.refunded ? "total" : Number(ch.amount_refunded) > 0 ? "partiel" : "") : null,
     id: String(s.id || "").slice(-8)
   };
@@ -530,14 +534,14 @@ const inTown = w => { const m = w.match(/^(les?)\s+(.+)$/i); return m ? (m[1].le
 function mailOf(env, rec, kind, stop) {
   const who = rec.name ? ofName(rec.name) : "", price = priceLabel(env), n = rec.count;
   const km = (Number(rec.walkM || 0) / 1000).toFixed(1).replace(".", ",");
-  const quest = who ? `la quête d'anniversaire ${who}` : "votre quête d'anniversaire";
+  const quest = who ? `la quête ${who}` : "votre quête de chevaliers";
   const where = rec.indoor ? `${n} cachettes à la maison, environ ${rec.minutes} minutes de jeu`
     : `${n} étapes à pied ${rec.town ? inTown(rec.town) : "autour de votre point de départ"}, environ ${km} km et ${rec.minutes} minutes de jeu`;
   // v2: the request accepted the reminder of the month (the texts announce it); r: the reminder of the 7th day went
   const v2 = rec.v === 2, after7 = !!rec.r;
-  const subject = kind === 2 ? (who ? `La quête ${who} vous attend` : "Votre quête d'anniversaire vous attend")
-    : kind === 4 ? (who ? `La quête ${who} est toujours prête` : "Votre quête d'anniversaire est toujours prête")
-    : (who ? `L'aperçu de la quête ${who}` : "L'aperçu de votre quête d'anniversaire");
+  const subject = kind === 2 ? (who ? `La quête ${who} vous attend` : "Votre quête de chevaliers vous attend")
+    : kind === 4 ? (who ? `La quête ${who} est toujours prête` : "Votre quête de chevaliers est toujours prête")
+    : (who ? `L'aperçu de la quête ${who}` : "L'aperçu de votre quête de chevaliers");
   const steps = rec.indoor ? `Les ${n} cachettes et leurs cartes à imprimer, la voix du Grand Maître, les défis et les énigmes`
     : `Les ${n} étapes, la voix du Grand Maître, les défis et les énigmes`;
   const list = kind === 1 ? [steps, "Le guide de l'adulte, l'invitation et les diplômes"]
@@ -710,9 +714,9 @@ async function askReminder(request, env, ctx) {
 
   const p = QuestEngine.preview(quest);
   const name = PRENOMS.get(String(b.n || "").trim().toLowerCase()) || "";
-  const hero = b.h === "f" ? "f" : "m", kids = Math.max(2, Math.min(15, parseInt(b.k, 10) || 8));
+  const hero = b.h === "f" ? "f" : "m", occasion = occOf(b.o), kids = Math.max(2, Math.min(15, parseInt(b.k, 10) || 8));
   const town = t.i ? "" : await communeAt(env, t.a);
-  const link = `${base}/?apercu=${token}&n=${encodeURIComponent(name)}&h=${hero}&k=${kids}&v=${encodeURIComponent(town)}&ref=mail`;
+  const link = `${base}/?apercu=${token}&n=${encodeURIComponent(name)}&h=${hero}&k=${kids}&v=${encodeURIComponent(town)}${occasion ? "&o=" + occasion : ""}&ref=mail`;
   // v: 2, the form announced two reminders at most (7 days, then a month after the request)
   const rec = { email, link, name, hero, kids, town, indoor: !!quest.indoorOnly, count: p.count, walkM: p.walkM, minutes: p.minutes, created: now, ref, v: 2 };
   const key = "rappel:" + id, expiration = Math.floor(now / 1000) + KEEP_DAYS * 86400;
