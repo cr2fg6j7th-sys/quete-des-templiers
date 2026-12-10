@@ -106,3 +106,11 @@
 - **Solution** : « Énigmes, chevaliers, / *et votre ville.* »
 - **Promesse** : produit + `ville` ⚠️ toute promesse pédagogique (histoire, patrimoine) est à confirmer avec Nathan avant production.
 - **SEO** : activité éducative enfant, jeu chevalier enfant, découvrir sa ville en famille, patrimoine Alsace enfant
+
+## 15. Marché de Noël bondé avec les enfants
+- **Problème** : la foule, les enfants ne voient que des manteaux, ils ont froid et veulent rentrer.
+- **Accroche** : « Marché de Noël, 15 h : / *la cohue.* »
+- **Stickers** : « On voit rien ! », « J'ai froid », « Bousculade », « On rentre ? »
+- **Solution** : « Une chasse au trésor / *loin de la foule.* »
+- **Promesse** : `ville`, `pret-2-minutes`, `prix-par-groupe`
+- **SEO** : marché de Noël avec des enfants, sortie enfant Noël Alsace, chasse au trésor enfant, activité famille week-end

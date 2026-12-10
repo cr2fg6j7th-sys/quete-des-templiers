@@ -1,0 +1,64 @@
+{
+  "titre": "Marché de Noël : la cohue",
+  "sujet": "Marché de Noël bondé avec les enfants (15)",
+  "promesses": ["ville", "pret-2-minutes", "prix-par-groupe", "apercu-gratuit"],
+  "musique": "piste-30292",
+  "rebours": "La suite dans",
+  "scenes": [
+    {
+      "type": "probleme", "debut": 0, "fin": 3.2,
+      "badge": "RESTEZ JUSQU'AU BOUT",
+      "l1": "Marché de Noël, 15 h :",
+      "l2": "**la cohue.**",
+      "image": "img/s1.jpg",
+      "prompt": "A packed Alsatian Christmas market at dusk with wooden chalets, garlands and warm lights, a crowd of adults in winter coats pressed together, in the middle a father carries a 7 year old boy on his shoulders while a 9 year old girl squeezed between legs looks up with a grumpy face, gently funny mood."
+    },
+    {
+      "type": "probleme", "debut": 3.2, "fin": 7.1,
+      "surtitre": "ET LES ENFANTS…",
+      "l1": "Ils ne voient rien,",
+      "l2": "**ils veulent rentrer.**",
+      "stickers": ["On voit rien !", "J'ai froid", "Bousculade", "On rentre ?"],
+      "image": "img/s2.jpg",
+      "prompt": "Close view at child height in a crowded Christmas market: two bored children aged 7 and 9 in winter hats and scarves only see the backs of adult coats and shopping bags around them, one child yawns, the other tugs the sleeve of a tired mother holding a cup, warm string lights above, gently funny mood."
+    },
+    {
+      "type": "solution", "debut": 7.1, "fin": 10.9,
+      "surtitre": "LA SOLUTION",
+      "l1": "Une chasse au trésor",
+      "l2": "**loin de la foule.**",
+      "pastille": "PRÊTE EN 2 MINUTES",
+      "cta": "🗝️ À vous de jouer : **lien en bio**",
+      "image": "img/s3.jpg",
+      "prompt": "A quiet snowy side lane in an Alsatian village with half-timbered houses and a few Christmas lights, no crowd, two children aged 7 and 9 wearing burgundy fabric knight tunics over their winter coats and small silver helmets with red plumes study a rolled blank parchment map with a magnifying glass, their smiling father holds a smartphone with a blank screen."
+    },
+    {
+      "type": "benefice", "debut": 10.9, "fin": 14.6,
+      "surtitre": "DANS VOTRE VILLE",
+      "l1": "Les petites rues",
+      "l2": "**deviennent le jeu.**",
+      "cta": "👀 Le trésor, **à la fin**…",
+      "image": "img/s4.jpg",
+      "prompt": "Two children aged 7 and 9 wearing burgundy fabric knight tunics and small silver helmets with red plumes run happily along an empty snowy cobbled lane with half-timbered houses and wreaths on the doors, one points at a carved wooden door, their mother follows laughing, soft snowfall, plain walls."
+    },
+    {
+      "type": "benefice", "debut": 14.6, "fin": 18.2,
+      "surtitre": "PETIT PRIX",
+      "l1": "Cousins compris :",
+      "l2": "**même prix.**",
+      "cta": "📲 Votre aperçu : **lien en bio**",
+      "image": "img/s5.jpg",
+      "prompt": "Five cousins aged 7 to 10 wearing burgundy fabric knight tunics and small silver helmets with red plumes cheer around a snowy stone well in a calm Alsatian village square with a small decorated fir tree, two parents and a grandmother laugh behind them, golden winter light."
+    },
+    {
+      "type": "cta", "debut": 18.2, "fin": 22,
+      "surtitre": "MAQUETELEGENDAIRE.FR",
+      "l1": "Ce week-end,",
+      "l2": "**l'aventure au calme.**",
+      "bouton": "CRÉER MON APERÇU GRATUIT",
+      "sous_bouton": "Détails sur notre site · lien en bio",
+      "image": "img/s6.jpg",
+      "prompt": "Two children aged 7 and 9 wearing burgundy fabric knight tunics open a small wooden treasure chest glowing with golden light in a quiet snowy courtyard of half-timbered houses at dusk, a kind old wise man with a long white beard and a burgundy cloak smiles, their parents hug behind them, warm lanterns."
+    }
+  ]
+}
