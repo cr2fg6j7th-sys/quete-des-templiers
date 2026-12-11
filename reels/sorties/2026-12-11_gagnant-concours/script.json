@@ -1,0 +1,271 @@
+{
+ "titre": "Concours de Noël : la gagnante",
+ "type": "type2",
+ "sujet": "Réel type 2 : annonce de la gagnante du concours de Noël (tirage ven. 11/12)",
+ "promesses": [
+  "ville"
+ ],
+ "musique": "piste-50753",
+ "musique_db": -14,
+ "voix_fichier": "voix.mp3",
+ "duree": 24,
+ "titre_accroche": {
+  "texte": "Concours de Noël :\n**la gagnante !**",
+  "debut": 0,
+  "fin": 2.6
+ },
+ "sous_titres": [
+  {
+   "debut": 0.0,
+   "fin": 1.0,
+   "texte": "Le **concours** de Noël"
+  },
+  {
+   "debut": 1.04,
+   "fin": 2.0,
+   "texte": "est **terminé** !"
+  },
+  {
+   "debut": 2.08,
+   "fin": 3.0,
+   "texte": "Merci à tous"
+  },
+  {
+   "debut": 3.04,
+   "fin": 4.3,
+   "texte": "pour votre participation."
+  },
+  {
+   "debut": 4.48,
+   "fin": 6.12,
+   "texte": "Le **tirage au sort** a parlé…"
+  },
+  {
+   "debut": 6.16,
+   "fin": 7.85,
+   "texte": "et voici notre **gagnante** !"
+  },
+  {
+   "debut": 7.92,
+   "fin": 8.75,
+   "texte": "**Bravo** !"
+  },
+  {
+   "debut": 8.8,
+   "fin": 9.96,
+   "texte": "Tu remportes une **aventure**"
+  },
+  {
+   "debut": 10.0,
+   "fin": 11.14,
+   "texte": "Ma Quête Légendaire,"
+  },
+  {
+   "debut": 11.16,
+   "fin": 12.5,
+   "texte": "à vivre avec **ton enfant**,"
+  },
+  {
+   "debut": 12.52,
+   "fin": 13.46,
+   "texte": "dans **ta ville**."
+  },
+  {
+   "debut": 13.48,
+   "fin": 15.1,
+   "texte": "On t'a écrit en **privé**."
+  },
+  {
+   "debut": 15.2,
+   "fin": 16.3,
+   "texte": "Attention :"
+  },
+  {
+   "debut": 16.36,
+   "fin": 17.48,
+   "texte": "on ne contacte la gagnante"
+  },
+  {
+   "debut": 17.52,
+   "fin": 18.6,
+   "texte": "que **depuis ce compte**."
+  },
+  {
+   "debut": 18.64,
+   "fin": 20.3,
+   "texte": "Merci à tous **d'avoir joué** !"
+  }
+ ],
+ "planche": [
+  {
+   "type": "vide",
+   "t": 0,
+   "fin": 4.48,
+   "x": 270,
+   "y": 700,
+   "rot": -5,
+   "legende": "?"
+  },
+  {
+   "type": "vide",
+   "t": 0,
+   "fin": 7.92,
+   "x": 800,
+   "y": 690,
+   "rot": 4,
+   "legende": "?"
+  },
+  {
+   "type": "tampon",
+   "t": 1.5,
+   "x": 545,
+   "y": 1150,
+   "rot": -8,
+   "texte": "TERMINÉ"
+  },
+  {
+   "type": "photo",
+   "t": 4.48,
+   "x": 270,
+   "y": 700,
+   "rot": -5,
+   "image": "img/tirage.jpg",
+   "cadrage": "50% 50%",
+   "legende": "Le tirage"
+  },
+  {
+   "type": "photo",
+   "t": 7.92,
+   "x": 800,
+   "y": 690,
+   "rot": 4,
+   "image": "img/joie.jpg",
+   "cadrage": "45% 55%",
+   "legende": "La gagnante !"
+  },
+  {
+   "type": "note",
+   "t": 9.52,
+   "x": 290,
+   "y": 1620,
+   "rot": -4,
+   "titre": "À gagner",
+   "texte": "Une aventure Ma Quête Légendaire"
+  },
+  {
+   "type": "note",
+   "t": 11.52,
+   "x": 790,
+   "y": 1640,
+   "rot": 3,
+   "titre": "Pour qui ?",
+   "texte": "Toi et ton enfant, dans ta ville"
+  },
+  {
+   "type": "note",
+   "t": 13.76,
+   "x": 290,
+   "y": 1900,
+   "rot": 3,
+   "titre": "Message privé",
+   "texte": "Regarde tes messages 📩"
+  },
+  {
+   "type": "tampon",
+   "t": 16.8,
+   "x": 760,
+   "y": 1930,
+   "rot": -6,
+   "texte": "COMPTE OFFICIEL"
+  }
+ ],
+ "liens": [
+  {
+   "d": "M 485 1640 C 560 1590 620 1610 650 1660",
+   "t": 11.5
+  },
+  {
+   "d": "M 600 1700 C 520 1780 440 1800 380 1840",
+   "t": 13.8
+  }
+ ],
+ "encart": {
+  "grand": "@blackmamba35240",
+  "petit": "notre gagnante du concours de Noël 🎉",
+  "debut": 6.32,
+  "fin": 8.75
+ },
+ "camera": [
+  {
+   "t": 0,
+   "x": 540,
+   "y": 930,
+   "z": 0.92
+  },
+  {
+   "t": 9.2,
+   "x": 540,
+   "y": 950,
+   "z": 0.92
+  },
+  {
+   "t": 9.7,
+   "x": 540,
+   "y": 1720,
+   "z": 1.05
+  },
+  {
+   "t": 13.4,
+   "x": 540,
+   "y": 1740,
+   "z": 1.02
+  },
+  {
+   "t": 13.9,
+   "x": 540,
+   "y": 1860,
+   "z": 1.05
+  },
+  {
+   "t": 17.9,
+   "x": 540,
+   "y": 1870,
+   "z": 1.0
+  },
+  {
+   "t": 18.5,
+   "x": 540,
+   "y": 1400,
+   "z": 0.5
+  },
+  {
+   "t": 24,
+   "x": 540,
+   "y": 1400,
+   "z": 0.48
+  }
+ ],
+ "fin": {
+  "debut": 18.64,
+  "titre": "Merci à tous\n**d'avoir joué !**",
+  "photos": [
+   {
+    "image": "img/tirage.jpg",
+    "cadrage": "50% 50%",
+    "legende": "Le tirage"
+   },
+   {
+    "image": "img/joie.jpg",
+    "cadrage": "45% 55%",
+    "legende": "La gagnante"
+   },
+   {
+    "image": "img/joie.jpg",
+    "cadrage": "30% 70%",
+    "legende": "L'aventure"
+   }
+  ],
+  "bouton": "🎉 FÉLICITATIONS !",
+  "sous": "Bravo @blackmamba35240 · merci à tous !"
+ }
+}
