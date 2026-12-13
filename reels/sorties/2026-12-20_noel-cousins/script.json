@@ -1,0 +1,316 @@
+{
+ "titre": "Noël : l'après-midi des cousins",
+ "type": "type2",
+ "sujet": "Réel type 2 : l'après-midi du 25 décembre avec les cousins (quête dans votre ville)",
+ "promesses": [
+  "ville",
+  "pret-2-minutes",
+  "prix-par-groupe",
+  "apercu-gratuit"
+ ],
+ "musique": "piste-78738",
+ "musique_db": -14,
+ "voix_fichier": "voix-a.mp3",
+ "duree": 23,
+ "titre_accroche": {
+  "texte": "**25 décembre**, 15 h :\nle repas s'éternise…",
+  "debut": 0,
+  "fin": 2.8
+ },
+ "sous_titres": [
+  {
+   "debut": 0,
+   "fin": 1.24,
+   "texte": "**25 décembre**,"
+  },
+  {
+   "debut": 1.28,
+   "fin": 2.1,
+   "texte": "15 heures."
+  },
+  {
+   "debut": 2.12,
+   "fin": 3.86,
+   "texte": "Le repas **n'en finit pas**…"
+  },
+  {
+   "debut": 3.88,
+   "fin": 4.52,
+   "texte": "et les **cousins**"
+  },
+  {
+   "debut": 4.56,
+   "fin": 5.72,
+   "texte": "tournent en rond."
+  },
+  {
+   "debut": 5.76,
+   "fin": 6.44,
+   "texte": "Cette année,"
+  },
+  {
+   "debut": 6.48,
+   "fin": 7.4,
+   "texte": "on sort **tous ensemble**"
+  },
+  {
+   "debut": 7.44,
+   "fin": 8.42,
+   "texte": "pour une **chasse au trésor**"
+  },
+  {
+   "debut": 8.44,
+   "fin": 9.3,
+   "texte": "de **chevaliers**,"
+  },
+  {
+   "debut": 9.32,
+   "fin": 10.56,
+   "texte": "dans **votre ville** !"
+  },
+  {
+   "debut": 10.59,
+   "fin": 12.02,
+   "texte": "Les **énigmes** du Grand Maître"
+  },
+  {
+   "debut": 12.04,
+   "fin": 12.84,
+   "texte": "les **indices**,"
+  },
+  {
+   "debut": 12.88,
+   "fin": 14.02,
+   "texte": "le **mot secret**…"
+  },
+  {
+   "debut": 14.04,
+   "fin": 15.5,
+   "texte": "et le **trésor** au bout."
+  },
+  {
+   "debut": 15.68,
+   "fin": 16.86,
+   "texte": "Prête en **2 minutes**,"
+  },
+  {
+   "debut": 16.92,
+   "fin": 17.84,
+   "texte": "**même prix** quel que soit"
+  },
+  {
+   "debut": 17.88,
+   "fin": 18.9,
+   "texte": "le **nombre d'enfants**."
+  },
+  {
+   "debut": 18.92,
+   "fin": 20.3,
+   "texte": "Créez votre aperçu **gratuit**"
+  },
+  {
+   "debut": 20.32,
+   "fin": 21.3,
+   "texte": "**lien en bio** !"
+  }
+ ],
+ "planche": [
+  {
+   "type": "vide",
+   "t": 0,
+   "fin": 2.12,
+   "x": 270,
+   "y": 700,
+   "rot": -5,
+   "legende": "?"
+  },
+  {
+   "type": "vide",
+   "t": 0,
+   "fin": 6.48,
+   "x": 800,
+   "y": 690,
+   "rot": 4,
+   "legende": "?"
+  },
+  {
+   "type": "photo",
+   "t": 2.12,
+   "x": 270,
+   "y": 700,
+   "rot": -5,
+   "image": "img/repas.jpg",
+   "cadrage": "50% 60%",
+   "legende": "Le repas…"
+  },
+  {
+   "type": "tampon",
+   "t": 4.56,
+   "x": 545,
+   "y": 1150,
+   "rot": -8,
+   "texte": "ILS S'ENNUIENT"
+  },
+  {
+   "type": "photo",
+   "t": 6.48,
+   "x": 800,
+   "y": 690,
+   "rot": 4,
+   "image": "img/depart.jpg",
+   "cadrage": "45% 65%",
+   "legende": "Tous dehors !"
+  },
+  {
+   "type": "note",
+   "t": 10.72,
+   "x": 290,
+   "y": 1590,
+   "rot": -4,
+   "titre": "Étape 1",
+   "texte": "Les énigmes"
+  },
+  {
+   "type": "note",
+   "t": 12.16,
+   "x": 790,
+   "y": 1600,
+   "rot": 3,
+   "titre": "Étape 2",
+   "texte": "Les indices"
+  },
+  {
+   "type": "note",
+   "t": 13.04,
+   "x": 290,
+   "y": 1860,
+   "rot": 3,
+   "titre": "Étape 3",
+   "texte": "Le mot secret"
+  },
+  {
+   "type": "note",
+   "t": 14.48,
+   "x": 790,
+   "y": 1870,
+   "rot": -3,
+   "titre": "Étape 4",
+   "texte": "Le trésor !"
+  },
+  {
+   "type": "photo",
+   "t": 15.6,
+   "x": 300,
+   "y": 2950,
+   "rot": -4,
+   "image": "img/enigme.jpg",
+   "cadrage": "50% 60%",
+   "legende": "Avec Mamie"
+  },
+  {
+   "type": "photo",
+   "t": 16.1,
+   "x": 790,
+   "y": 2990,
+   "rot": 3,
+   "image": "img/tresor.jpg",
+   "cadrage": "50% 70%",
+   "legende": "Le trésor"
+  },
+  {
+   "type": "tampon",
+   "t": 17.0,
+   "x": 545,
+   "y": 2640,
+   "rot": -7,
+   "texte": "MÊME PRIX"
+  }
+ ],
+ "liens": [
+  {
+   "d": "M 485 1590 C 530 1560 560 1560 595 1590",
+   "t": 12.0
+  },
+  {
+   "d": "M 720 1700 C 640 1760 470 1730 380 1770",
+   "t": 12.9
+  },
+  {
+   "d": "M 485 1860 C 530 1830 560 1830 595 1865",
+   "t": 14.3
+  }
+ ],
+ "camera": [
+  {
+   "t": 0,
+   "x": 540,
+   "y": 930,
+   "z": 0.92
+  },
+  {
+   "t": 10.0,
+   "x": 540,
+   "y": 950,
+   "z": 0.92
+  },
+  {
+   "t": 10.6,
+   "x": 540,
+   "y": 1730,
+   "z": 1.0
+  },
+  {
+   "t": 15.0,
+   "x": 540,
+   "y": 1760,
+   "z": 0.98
+  },
+  {
+   "t": 15.5,
+   "x": 540,
+   "y": 2910,
+   "z": 1.0
+  },
+  {
+   "t": 18.2,
+   "x": 540,
+   "y": 2930,
+   "z": 0.97
+  },
+  {
+   "t": 18.8,
+   "x": 540,
+   "y": 1700,
+   "z": 0.44
+  },
+  {
+   "t": 23,
+   "x": 540,
+   "y": 1700,
+   "z": 0.42
+  }
+ ],
+ "fin": {
+  "debut": 18.92,
+  "titre": "Un Noël\n**en aventure !**",
+  "photos": [
+   {
+    "image": "img/depart.jpg",
+    "cadrage": "45% 65%",
+    "legende": "Tous dehors"
+   },
+   {
+    "image": "img/tresor.jpg",
+    "cadrage": "50% 70%",
+    "legende": "Le trésor"
+   },
+   {
+    "image": "img/enigme.jpg",
+    "cadrage": "50% 60%",
+    "legende": "En famille"
+   }
+  ],
+  "bouton": "CRÉER MON APERÇU GRATUIT",
+  "sous": "Détails sur notre site · lien en bio"
+ }
+}
