@@ -1,0 +1,64 @@
+{
+  "titre": "2 h de route, 3 h de queue",
+  "sujet": "Trajets longs vers les parcs d'attractions (13)",
+  "promesses": ["ville", "pret-2-minutes", "prix-par-groupe", "apercu-gratuit"],
+  "musique": "piste-42315",
+  "rebours": "Réponse dans",
+  "scenes": [
+    {
+      "type": "probleme", "debut": 0, "fin": 3.4,
+      "badge": "ATTENDEZ LA FIN",
+      "l1": "2 h de route,",
+      "l2": "**3 h de queue.**",
+      "image": "img/s1.jpg",
+      "prompt": "A family car stuck in a long traffic jam on a snowy highway in winter, seen from the side, inside two bored children aged 7 and 9 slump in the back seat, one presses the face against the window, the father at the wheel sighs, rows of cars with red tail lights ahead, gently funny mood."
+    },
+    {
+      "type": "probleme", "debut": 3.4, "fin": 7.2,
+      "surtitre": "ET SUR PLACE…",
+      "l1": "Billets, parking,",
+      "l2": "**tout le monde à bout.**",
+      "stickers": ["Bouchons", "On arrive quand ?", "Parking €€", "Billets × 4"],
+      "image": "img/s2.jpg",
+      "prompt": "A very long winding queue of families in winter coats in front of the closed gates of a generic winter fairground with a plain carousel and garlands, a tired mother and father hold two grumpy children aged 7 and 9, one child sits on the ground, gently funny mood, no signs."
+    },
+    {
+      "type": "solution", "debut": 7.2, "fin": 10.9,
+      "surtitre": "LA SOLUTION",
+      "l1": "L'aventure commence",
+      "l2": "**au coin de la rue.**",
+      "pastille": "PRÊTE EN 2 MINUTES",
+      "cta": "🗝️ C'est par ici : **lien en bio**",
+      "image": "img/s3.jpg",
+      "prompt": "Two children aged 7 and 9 wearing burgundy fabric knight tunics over winter coats and small silver helmets with red plumes step out of their front door into a snowy Alsatian street with half-timbered houses, one holds a rolled blank parchment map, their smiling mother holds a smartphone with a blank screen, Christmas wreath on the door."
+    },
+    {
+      "type": "benefice", "debut": 10.9, "fin": 14.5,
+      "surtitre": "DANS VOTRE VILLE",
+      "l1": "Zéro bouchon,",
+      "l2": "**zéro file d'attente.**",
+      "cta": "👀 Le trésor arrive **à la fin**…",
+      "image": "img/s4.jpg",
+      "prompt": "Two children aged 7 and 9 wearing burgundy fabric knight tunics and small silver helmets with red plumes solve a riddle on a blank parchment with a magnifying glass next to a snowy stone fountain in a calm Alsatian village square, nobody else around, their father smiles, small decorated fir tree, plain walls."
+    },
+    {
+      "type": "benefice", "debut": 14.5, "fin": 18.1,
+      "surtitre": "PETIT PRIX",
+      "l1": "Toute la tribu :",
+      "l2": "**même prix.**",
+      "cta": "📲 Votre aperçu : **lien en bio**",
+      "image": "img/s5.jpg",
+      "prompt": "Five siblings and cousins aged 7 to 10 wearing burgundy fabric knight tunics and small silver helmets with red plumes run laughing along a snowy cobbled lane with half-timbered houses and Christmas lights, two parents follow, one child points ahead, golden winter light."
+    },
+    {
+      "type": "cta", "debut": 18.1, "fin": 22,
+      "surtitre": "MAQUETELEGENDAIRE.FR",
+      "l1": "Vos vacances,",
+      "l2": "**à deux pas.**",
+      "bouton": "CRÉER MON APERÇU GRATUIT",
+      "sous_bouton": "Détails sur notre site · lien en bio",
+      "image": "img/s6.jpg",
+      "prompt": "Two children aged 7 and 9 wearing burgundy fabric knight tunics open a small wooden treasure chest filled with gold coins in a quiet snowy courtyard of half-timbered houses at dusk, a kind old wise man with a long white beard and a burgundy cloak smiles, their parents hug behind them, warm lanterns. No fire, no flames."
+    }
+  ]
+}
