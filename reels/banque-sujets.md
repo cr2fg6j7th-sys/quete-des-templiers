@@ -93,7 +93,7 @@
 - **Promesse** : `pret-2-minutes`
 - **SEO** : activité enfant sans réservation, idée sortie de dernière minute, activité enfant aujourd'hui
 
-## 13. Trajets longs vers les parcs d'attractions
+## 13. Trajets longs vers les parcs d'attractions (utilisé le 14/12/2026)
 - **Accroche** : « 2 h de route / *pour s'amuser ?* »
 - **Stickers** : « Bouchons », « Péage €€ », « On arrive quand ? »
 - **Solution** : « L'aventure commence / *au coin de la rue.* »
