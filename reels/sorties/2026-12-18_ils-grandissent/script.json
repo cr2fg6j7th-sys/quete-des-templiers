@@ -1,0 +1,70 @@
+{
+ "titre": "Ils grandissent tellement vite",
+ "type": "type2",
+ "sujet": "Réel type 2 émotion : profiter de l'âge des chevaliers",
+ "promesses": ["ville", "pret-2-minutes", "prix-par-groupe"],
+ "musique": "piste-41041",
+ "musique_db": -15,
+ "voix_fichier": "voix-a.mp3",
+ "duree": 22,
+ "titre_accroche": {"texte": "**Ils grandissent**\ntellement vite…", "debut": 0, "fin": 3.1},
+ "sous_titres": [
+  {"debut": 0.16, "fin": 1.0, "texte": "**Un jour…**"},
+  {"debut": 1.1, "fin": 1.98, "texte": "il ne voudra plus jouer"},
+  {"debut": 2.0, "fin": 3.0, "texte": "aux **chevaliers**."},
+  {"debut": 3.2, "fin": 4.2, "texte": "Alors **ces vacances**,"},
+  {"debut": 4.28, "fin": 5.1, "texte": "**profitez-en**."},
+  {"debut": 5.28, "fin": 6.6, "texte": "Offrez-lui une **vraie quête** :"},
+  {"debut": 6.8, "fin": 7.62, "texte": "des **énigmes**,"},
+  {"debut": 7.68, "fin": 8.98, "texte": "les indices du **Grand Maître**,"},
+  {"debut": 9.0, "fin": 10.18, "texte": "un **mot secret**…"},
+  {"debut": 10.2, "fin": 11.13, "texte": "et un **trésor**,"},
+  {"debut": 11.15, "fin": 12.4, "texte": "dans **sa propre ville**."},
+  {"debut": 12.56, "fin": 13.64, "texte": "Prête en **2 minutes**,"},
+  {"debut": 13.68, "fin": 14.92, "texte": "pour lui, **ses frères**,"},
+  {"debut": 14.96, "fin": 16.3, "texte": "ses **cousins**, ses **copains**."},
+  {"debut": 16.5, "fin": 17.3, "texte": "Parce que les plus beaux"},
+  {"debut": 17.36, "fin": 18.18, "texte": "**souvenirs**…"},
+  {"debut": 18.2, "fin": 19.6, "texte": "se vivent **ensemble**."}
+ ],
+ "planche": [
+  {"type": "vide", "t": 0, "fin": 1.1, "x": 270, "y": 700, "rot": -5, "legende": "?"},
+  {"type": "vide", "t": 0, "fin": 3.2, "x": 800, "y": 690, "rot": 4, "legende": "?"},
+  {"type": "photo", "t": 1.1, "x": 270, "y": 700, "rot": -5, "image": "img/adoubement.jpg", "cadrage": "50% 55%", "legende": "Petit chevalier"},
+  {"type": "photo", "t": 3.2, "x": 800, "y": 690, "rot": 4, "image": "img/vacances.jpg", "cadrage": "50% 60%", "legende": "Ces vacances"},
+  {"type": "tampon", "t": 4.4, "x": 545, "y": 1150, "rot": -8, "texte": "PROFITEZ-EN"},
+  {"type": "note", "t": 6.8, "x": 290, "y": 1590, "rot": -4, "titre": "La quête", "texte": "Des énigmes"},
+  {"type": "note", "t": 7.9, "x": 790, "y": 1600, "rot": 3, "titre": "Le guide", "texte": "Le Grand Maître"},
+  {"type": "note", "t": 9.1, "x": 290, "y": 1860, "rot": 3, "titre": "Le défi", "texte": "Un mot secret"},
+  {"type": "note", "t": 10.3, "x": 790, "y": 1870, "rot": -3, "titre": "La fin", "texte": "Un trésor"},
+  {"type": "tampon", "t": 11.5, "x": 545, "y": 2140, "rot": 6, "texte": "SA VILLE"},
+  {"type": "photo", "t": 13.7, "x": 300, "y": 2950, "rot": -4, "image": "img/bande.jpg", "cadrage": "50% 60%", "legende": "Toute la bande"},
+  {"type": "photo", "t": 14.96, "x": 790, "y": 2990, "rot": 3, "image": "img/fierte.jpg", "cadrage": "50% 55%", "legende": "Les cousins"}
+ ],
+ "liens": [
+  {"d": "M 485 1590 C 530 1560 560 1560 595 1590", "t": 7.7},
+  {"d": "M 720 1700 C 640 1760 470 1730 380 1770", "t": 8.9},
+  {"d": "M 485 1860 C 530 1830 560 1830 595 1865", "t": 10.1}
+ ],
+ "camera": [
+  {"t": 0, "x": 540, "y": 930, "z": 0.92},
+  {"t": 6.2, "x": 540, "y": 950, "z": 0.92},
+  {"t": 6.8, "x": 540, "y": 1730, "z": 1.0},
+  {"t": 12.9, "x": 540, "y": 1800, "z": 0.96},
+  {"t": 13.5, "x": 540, "y": 2910, "z": 1.0},
+  {"t": 16.0, "x": 540, "y": 2930, "z": 0.97},
+  {"t": 16.5, "x": 540, "y": 1700, "z": 0.44},
+  {"t": 22, "x": 540, "y": 1700, "z": 0.42}
+ ],
+ "fin": {
+  "debut": 16.5,
+  "titre": "Des souvenirs\n**à vivre ensemble**",
+  "photos": [
+   {"image": "img/enigme.jpg", "cadrage": "50% 60%", "legende": "Les énigmes"},
+   {"image": "img/tresor.jpg", "cadrage": "50% 70%", "legende": "Le trésor"},
+   {"image": "img/fierte.jpg", "cadrage": "50% 55%", "legende": "La fierté"}
+  ],
+  "bouton": "CRÉER MON APERÇU GRATUIT",
+  "sous": "Détails sur notre site · lien en bio"
+ }
+}
