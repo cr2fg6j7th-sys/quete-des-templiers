@@ -1,0 +1,304 @@
+{
+ "titre": "Ma Quête Légendaire arrive sur Facebook",
+ "type": "type2",
+ "sujet": "Réel type 2 : ouverture de la page Facebook",
+ "promesses": [
+  "ville",
+  "pret-2-minutes"
+ ],
+ "musique": "piste-79149",
+ "musique_db": -14,
+ "voix_fichier": "voix-a.mp3",
+ "duree": 22,
+ "titre_accroche": {
+  "texte": "**Grande nouvelle** :\nbonjour Facebook !",
+  "debut": 0,
+  "fin": 3.4
+ },
+ "sous_titres": [
+  {
+   "debut": 0,
+   "fin": 0.76,
+   "texte": "**Grande nouvelle** :"
+  },
+  {
+   "debut": 0.8,
+   "fin": 2.16,
+   "texte": "Ma Quête Légendaire"
+  },
+  {
+   "debut": 2.2,
+   "fin": 3.6,
+   "texte": "arrive sur **Facebook** !"
+  },
+  {
+   "debut": 3.7,
+   "fin": 4.6,
+   "texte": "Sur notre page,"
+  },
+  {
+   "debut": 4.64,
+   "fin": 5.3,
+   "texte": "vous trouverez"
+  },
+  {
+   "debut": 5.36,
+   "fin": 6.08,
+   "texte": "des **idées de sorties**"
+  },
+  {
+   "debut": 6.12,
+   "fin": 7.06,
+   "texte": "avec les enfants,"
+  },
+  {
+   "debut": 7.12,
+   "fin": 8.5,
+   "texte": "les **énigmes** du Grand Maître"
+  },
+  {
+   "debut": 8.6,
+   "fin": 9.44,
+   "texte": "et toutes les nouvelles"
+  },
+  {
+   "debut": 9.52,
+   "fin": 10.6,
+   "texte": "de nos **aventures**."
+  },
+  {
+   "debut": 10.64,
+   "fin": 12.34,
+   "texte": "Des **chasses au trésor**"
+  },
+  {
+   "debut": 12.35,
+   "fin": 13.22,
+   "texte": "dans **votre ville**,"
+  },
+  {
+   "debut": 13.24,
+   "fin": 14.74,
+   "texte": "prêtes en **2 minutes**."
+  },
+  {
+   "debut": 14.8,
+   "fin": 15.8,
+   "texte": "**Abonnez-vous** à la page,"
+  },
+  {
+   "debut": 15.84,
+   "fin": 16.7,
+   "texte": "et **partagez-la**"
+  },
+  {
+   "debut": 16.76,
+   "fin": 17.86,
+   "texte": "aux parents autour de vous !"
+  },
+  {
+   "debut": 17.92,
+   "fin": 19.3,
+   "texte": "Bienvenue, **chevaliers** !"
+  }
+ ],
+ "planche": [
+  {
+   "type": "vide",
+   "t": 0,
+   "fin": 3.7,
+   "x": 270,
+   "y": 700,
+   "rot": -5,
+   "legende": "?"
+  },
+  {
+   "type": "vide",
+   "t": 0,
+   "fin": 5.36,
+   "x": 800,
+   "y": 690,
+   "rot": 4,
+   "legende": "?"
+  },
+  {
+   "type": "tampon",
+   "t": 2.64,
+   "x": 545,
+   "y": 1150,
+   "rot": -8,
+   "texte": "NOUVEAU"
+  },
+  {
+   "type": "photo",
+   "t": 3.7,
+   "x": 270,
+   "y": 700,
+   "rot": -5,
+   "image": "img/joie.jpg",
+   "cadrage": "45% 55%",
+   "legende": "Notre page"
+  },
+  {
+   "type": "photo",
+   "t": 5.36,
+   "x": 800,
+   "y": 690,
+   "rot": 4,
+   "image": "img/depart.jpg",
+   "cadrage": "45% 65%",
+   "legende": "Idées de sorties"
+  },
+  {
+   "type": "note",
+   "t": 7.28,
+   "x": 290,
+   "y": 1590,
+   "rot": -4,
+   "titre": "Sur la page",
+   "texte": "Les énigmes du Grand Maître"
+  },
+  {
+   "type": "note",
+   "t": 9.1,
+   "x": 790,
+   "y": 1600,
+   "rot": 3,
+   "titre": "En coulisses",
+   "texte": "Nos aventures"
+  },
+  {
+   "type": "note",
+   "t": 10.8,
+   "x": 290,
+   "y": 1860,
+   "rot": 3,
+   "titre": "La quête",
+   "texte": "Dans votre ville"
+  },
+  {
+   "type": "note",
+   "t": 13.8,
+   "x": 790,
+   "y": 1870,
+   "rot": -3,
+   "titre": "Prête",
+   "texte": "En 2 minutes"
+  },
+  {
+   "type": "photo",
+   "t": 14.8,
+   "x": 300,
+   "y": 2950,
+   "rot": -4,
+   "image": "img/tirage.jpg",
+   "cadrage": "50% 50%",
+   "legende": "Le Grand Maître"
+  },
+  {
+   "type": "photo",
+   "t": 15.4,
+   "x": 790,
+   "y": 2990,
+   "rot": 3,
+   "image": "img/tresor.jpg",
+   "cadrage": "50% 70%",
+   "legende": "Le trésor"
+  },
+  {
+   "type": "tampon",
+   "t": 15.9,
+   "x": 545,
+   "y": 2640,
+   "rot": -7,
+   "texte": "ABONNEZ-VOUS"
+  }
+ ],
+ "liens": [
+  {
+   "d": "M 485 1590 C 530 1560 560 1560 595 1590",
+   "t": 8.9
+  },
+  {
+   "d": "M 720 1700 C 640 1760 470 1730 380 1770",
+   "t": 10.6
+  },
+  {
+   "d": "M 485 1860 C 530 1830 560 1830 595 1865",
+   "t": 13.6
+  }
+ ],
+ "camera": [
+  {
+   "t": 0,
+   "x": 540,
+   "y": 930,
+   "z": 0.92
+  },
+  {
+   "t": 6.6,
+   "x": 540,
+   "y": 950,
+   "z": 0.92
+  },
+  {
+   "t": 7.2,
+   "x": 540,
+   "y": 1730,
+   "z": 1.0
+  },
+  {
+   "t": 14.2,
+   "x": 540,
+   "y": 1760,
+   "z": 0.98
+  },
+  {
+   "t": 14.7,
+   "x": 540,
+   "y": 2910,
+   "z": 1.0
+  },
+  {
+   "t": 17.3,
+   "x": 540,
+   "y": 2930,
+   "z": 0.97
+  },
+  {
+   "t": 17.9,
+   "x": 540,
+   "y": 1700,
+   "z": 0.44
+  },
+  {
+   "t": 22,
+   "x": 540,
+   "y": 1700,
+   "z": 0.42
+  }
+ ],
+ "fin": {
+  "debut": 17.92,
+  "titre": "Bienvenue,\n**chevaliers !**",
+  "photos": [
+   {
+    "image": "img/depart.jpg",
+    "cadrage": "45% 65%",
+    "legende": "Les sorties"
+   },
+   {
+    "image": "img/tresor.jpg",
+    "cadrage": "50% 70%",
+    "legende": "Le trésor"
+   },
+   {
+    "image": "img/tirage.jpg",
+    "cadrage": "50% 50%",
+    "legende": "Les énigmes"
+   }
+  ],
+  "bouton": "👍 S'ABONNER À LA PAGE",
+  "sous": "Ma Quête Légendaire · maquetelegendaire.fr"
+ }
+}
