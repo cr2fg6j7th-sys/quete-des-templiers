@@ -28,3 +28,5 @@
 | Date | Publication | Format | Heure | Couverture | Réactions | Commentaires | Partages | Clics lien | Abonnés +/- | Enseignement |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 16/12/2026 | `2026-12-16_enigme-escalier` (énigme) | image 4:5 + lien en commentaire | à remplir | | | | | | | |
+
+> 16/12 : à la demande de Nathan, la 1re publication présente la marque (`2026-12-16_presentation-marque`) au lieu de l'énigme ; l'énigme reste disponible pour plus tard. Règle : alterner contenus « marque » et contenus « engagement », toujours avec une question en commentaire.
