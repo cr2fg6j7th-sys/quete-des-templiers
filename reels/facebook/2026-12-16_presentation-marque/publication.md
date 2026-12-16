@@ -5,25 +5,30 @@
 **Images** : illustrations déjà produites (Réel « Noël avec les cousins »), aucune image générée
 **Remplace** : la publication énigme du même jour
 
-## Texte de la publication
+## Texte de la publication (version émotion)
 
 ```
-Et si vos enfants devenaient chevaliers… dans leur propre ville ? 🏰
+Ils grandissent tellement vite… 🥹
 
-Nous, c'est Ma Quête Légendaire 👋
-On crée des chasses au trésor de chevaliers pour les 7-10 ans, adaptées à VOTRE ville.
+Un jour, ils ne voudront plus jouer aux chevaliers.
+Alors tant qu'il en est encore temps, offrez-leur une aventure dont ils se souviendront.
 
-🧩 Des énigmes et les indices du Grand Maître
-🗺️ Vos rues deviennent le terrain de jeu
-🔑 Un mot secret à trouver
-💰 Et un trésor final à la clé
+Imaginez leurs yeux qui brillent quand ils déchiffrent la première énigme.
+Leurs petites mains qui serrent la carte.
+Leur fierté quand ils trouvent le mot secret… et leurs cris de joie devant le trésor 💛
 
-Pour un anniversaire, une fête ou une simple sortie du week-end.
-La quête est prête en 2 minutes sur le site : rien à envoyer, rien d'obligatoire à imprimer. Et c'est le même prix quel que soit le nombre d'enfants 🙌
+C'est ce qu'on a voulu créer avec Ma Quête Légendaire :
+une chasse au trésor de chevaliers pour les 7-10 ans, dans VOTRE ville.
+Vos rues, celles qu'ils connaissent par cœur, deviennent le décor de leur légende 🏰
 
-👇 Dites-nous en commentaire : dans quelle ville vos petits chevaliers partiraient à l'aventure ?
+Pour un anniversaire, une fête, ou juste un samedi ensemble.
+Prête en 2 minutes, et le même prix quel que soit le nombre d'enfants : les frères, les sœurs, les cousins, les copains… tout le monde embarque.
 
-#chasseautresor #sortieenfants
+Parce que les plus beaux souvenirs d'enfance ne s'achètent pas en magasin : ils se vivent ensemble.
+
+👇 Et vous, quel jeu de votre enfance vous rend encore nostalgique ?
+
+#souvenirsdenfance #chasseautresor
 ```
 
 ## 1er commentaire (à poster juste après, par la page)
@@ -34,7 +39,7 @@ La quête est prête en 2 minutes sur le site : rien à envoyer, rien d'obligato
 
 ## Pendant les 2 premières heures
 
-- Répondre à chaque commentaire en citant la ville (« Obernai, belle idée ! Les rues s'y prêtent parfaitement 🏰 ») : chaque réponse relance la publication.
+- Répondre à chaque commentaire en citant la ville avec chaleur, en rebondissant sur le souvenir partagé (« Les cabanes dans les bois… quel souvenir 🥹 ») : chaque réponse relance la publication.
 - Aimer chaque commentaire.
 - Partager la publication en Story Facebook et en Story Instagram.
 - L'épingler en haut de la page Facebook (publication de présentation).

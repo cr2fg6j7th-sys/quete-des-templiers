@@ -30,3 +30,5 @@
 | 16/12/2026 | `2026-12-16_enigme-escalier` (énigme) | image 4:5 + lien en commentaire | à remplir | | | | | | | |
 
 > 16/12 : à la demande de Nathan, la 1re publication présente la marque (`2026-12-16_presentation-marque`) au lieu de l'énigme ; l'énigme reste disponible pour plus tard. Règle : alterner contenus « marque » et contenus « engagement », toujours avec une question en commentaire.
+
+> 16/12 : demande de Nathan, **ton émotionnel** dans les publications : ouvrir sur un sentiment de parent (le temps qui passe, la fierté, les souvenirs), décrire des images concrètes (yeux qui brillent, cris de joie), puis le produit, puis une question nostalgique ou personnelle en commentaire. Jamais de culpabilisation lourde ni de faux témoignage.
