@@ -1,0 +1,315 @@
+{
+ "titre": "De nouvelles quêtes arrivent bientôt",
+ "type": "type2",
+ "sujet": "Réel type 2 actualité : nouveaux thèmes de quêtes (annonce Nathan 17/12)",
+ "promesses": [],
+ "musique": "piste-56677",
+ "musique_db": -15,
+ "voix_fichier": "voix-a.mp3",
+ "duree": 30,
+ "titre_accroche": {
+  "texte": "**Grande nouvelle**…\nmais chut 🤫",
+  "debut": 0,
+  "fin": 3.4
+ },
+ "sous_titres": [
+  {
+   "debut": 0.15,
+   "fin": 0.83,
+   "texte": "**Bon…**"
+  },
+  {
+   "debut": 0.96,
+   "fin": 1.5,
+   "texte": "j'ai une **nouvelle**"
+  },
+  {
+   "debut": 1.52,
+   "fin": 2.31,
+   "texte": "à vous **annoncer**,"
+  },
+  {
+   "debut": 2.37,
+   "fin": 3.2,
+   "texte": "et **franchement**,"
+  },
+  {
+   "debut": 3.26,
+   "fin": 4.04,
+   "texte": "j'ai du mal à la garder"
+  },
+  {
+   "debut": 4.07,
+   "fin": 4.81,
+   "texte": "**pour moi**…"
+  },
+  {
+   "debut": 5.41,
+   "fin": 5.91,
+   "texte": "Vous connaissez"
+  },
+  {
+   "debut": 5.93,
+   "fin": 7.09,
+   "texte": "nos **quêtes de chevaliers** ?"
+  },
+  {
+   "debut": 7.13,
+   "fin": 7.87,
+   "texte": "Les **énigmes**,"
+  },
+  {
+   "debut": 7.89,
+   "fin": 8.65,
+   "texte": "le **Grand Maître**,"
+  },
+  {
+   "debut": 8.67,
+   "fin": 9.63,
+   "texte": "le **trésor**…"
+  },
+  {
+   "debut": 9.67,
+   "fin": 10.69,
+   "texte": "Eh bien **très bientôt**,"
+  },
+  {
+   "debut": 10.7,
+   "fin": 11.39,
+   "texte": "il n'y aura plus que"
+  },
+  {
+   "debut": 11.41,
+   "fin": 12.31,
+   "texte": "des **chevaliers**."
+  },
+  {
+   "debut": 12.33,
+   "fin": 12.65,
+   "texte": "**Euh…**"
+  },
+  {
+   "debut": 12.67,
+   "fin": 13.3,
+   "texte": "non, **attendez**,"
+  },
+  {
+   "debut": 13.33,
+   "fin": 14.44,
+   "texte": "je **reformule** !"
+  },
+  {
+   "debut": 14.52,
+   "fin": 15.74,
+   "texte": "Les chevaliers **restent**, hein !"
+  },
+  {
+   "debut": 15.75,
+   "fin": 16.33,
+   "texte": "Mais il va y avoir"
+  },
+  {
+   "debut": 16.37,
+   "fin": 17.15,
+   "texte": "**de nouvelles quêtes**,"
+  },
+  {
+   "debut": 17.19,
+   "fin": 18.48,
+   "texte": "dans **plein d'autres thèmes** !"
+  },
+  {
+   "debut": 18.52,
+   "fin": 19.24,
+   "texte": "**Lesquels** ?"
+  },
+  {
+   "debut": 19.26,
+   "fin": 20.11,
+   "texte": "Ah… **ça**,"
+  },
+  {
+   "debut": 20.15,
+   "fin": 21.44,
+   "texte": "c'est encore **un secret**."
+  },
+  {
+   "debut": 21.48,
+   "fin": 22.5,
+   "texte": "Même pour vous…"
+  },
+  {
+   "debut": 22.64,
+   "fin": 23.61,
+   "texte": "Alors, pour ne pas louper"
+  },
+  {
+   "debut": 23.63,
+   "fin": 24.35,
+   "texte": "leur **arrivée**,"
+  },
+  {
+   "debut": 24.37,
+   "fin": 25.14,
+   "texte": "**abonnez-vous** !"
+  },
+  {
+   "debut": 25.16,
+   "fin": 25.6,
+   "texte": "Et dites-moi"
+  },
+  {
+   "debut": 25.63,
+   "fin": 26.34,
+   "texte": "**en commentaire** :"
+  },
+  {
+   "debut": 26.39,
+   "fin": 27.87,
+   "texte": "vous rêvez de **quel thème** ?"
+  }
+ ],
+ "planche": [
+  {
+   "type": "vide",
+   "t": 0.0,
+   "fin": 5.46,
+   "x": 270,
+   "y": 700,
+   "rot": -5,
+   "legende": "?"
+  },
+  {
+   "type": "vide",
+   "t": 0.0,
+   "fin": 7.13,
+   "x": 800,
+   "y": 690,
+   "rot": 4,
+   "legende": "?"
+  },
+  {
+   "type": "photo",
+   "t": 5.46,
+   "x": 270,
+   "y": 700,
+   "rot": -5,
+   "image": "img/adoubement.jpg",
+   "cadrage": "50% 55%",
+   "legende": "Nos chevaliers"
+  },
+  {
+   "type": "photo",
+   "t": 7.13,
+   "x": 800,
+   "y": 690,
+   "rot": 4,
+   "image": "img/enigme.jpg",
+   "cadrage": "50% 60%",
+   "legende": "Les énigmes"
+  },
+  {
+   "type": "tampon",
+   "t": 10.19,
+   "x": 330,
+   "y": 1130,
+   "rot": -8,
+   "texte": "TRÈS BIENTÔT"
+  },
+  {
+   "type": "note",
+   "t": 13.43,
+   "x": 800,
+   "y": 1170,
+   "rot": 5,
+   "titre": "Oups !",
+   "texte": "Je reformule…"
+  },
+  {
+   "type": "vide",
+   "t": 16.39,
+   "x": 270,
+   "y": 1750,
+   "rot": -4,
+   "legende": "Thème secret"
+  },
+  {
+   "type": "vide",
+   "t": 17.22,
+   "x": 800,
+   "y": 1760,
+   "rot": 4,
+   "legende": "Thème secret"
+  },
+  {
+   "type": "tampon",
+   "t": 20.93,
+   "x": 545,
+   "y": 2130,
+   "rot": -7,
+   "texte": "TOP SECRET"
+  }
+ ],
+ "liens": [],
+ "camera": [
+  {
+   "t": 0.0,
+   "x": 540,
+   "y": 930,
+   "z": 0.92
+  },
+  {
+   "t": 15.65,
+   "x": 540,
+   "y": 980,
+   "z": 0.92
+  },
+  {
+   "t": 16.2,
+   "x": 540,
+   "y": 1800,
+   "z": 1.0
+  },
+  {
+   "t": 22.22,
+   "x": 540,
+   "y": 1830,
+   "z": 0.97
+  },
+  {
+   "t": 22.64,
+   "x": 540,
+   "y": 1500,
+   "z": 0.44
+  },
+  {
+   "t": 30,
+   "x": 540,
+   "y": 1500,
+   "z": 0.42
+  }
+ ],
+ "fin": {
+  "debut": 22.64,
+  "titre": "De nouvelles quêtes\n**arrivent bientôt**",
+  "photos": [
+   {
+    "image": "img/adoubement.jpg",
+    "cadrage": "50% 55%",
+    "legende": "Les chevaliers"
+   },
+   {
+    "image": "img/tresor.jpg",
+    "cadrage": "50% 70%",
+    "legende": "Et bientôt…"
+   },
+   {
+    "image": "img/enigme.jpg",
+    "cadrage": "50% 60%",
+    "legende": "… la surprise"
+   }
+  ],
+  "bouton": "🔔 ABONNEZ-VOUS",
+  "sous": "Votre thème rêvé ? Dites-le en commentaire"
+ }
+}
