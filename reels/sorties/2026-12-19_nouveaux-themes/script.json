@@ -231,7 +231,7 @@
    "x": 270,
    "y": 1750,
    "rot": -4,
-   "legende": "Thème secret"
+   "legende": "Votre idée ?"
   },
   {
    "type": "vide",
@@ -239,7 +239,7 @@
    "x": 800,
    "y": 1760,
    "rot": 4,
-   "legende": "Thème secret"
+   "legende": "Votre idée ?"
   },
   {
    "type": "tampon",
@@ -291,7 +291,7 @@
  ],
  "fin": {
   "debut": 22.64,
-  "titre": "De nouvelles quêtes\n**arrivent bientôt**",
+  "titre": "Et vous, quel thème\n**pour vos enfants ?**",
   "photos": [
    {
     "image": "img/adoubement.jpg",
@@ -299,17 +299,17 @@
     "legende": "Les chevaliers"
    },
    {
-    "image": "img/tresor.jpg",
-    "cadrage": "50% 70%",
-    "legende": "Et bientôt…"
+    "image": "img/idee1.jpg",
+    "cadrage": "50% 50%",
+    "legende": "Votre idée ?"
    },
    {
-    "image": "img/enigme.jpg",
-    "cadrage": "50% 60%",
-    "legende": "… la surprise"
+    "image": "img/idee2.jpg",
+    "cadrage": "50% 50%",
+    "legende": "Et la vôtre ?"
    }
   ],
-  "bouton": "🔔 ABONNEZ-VOUS",
-  "sous": "Votre thème rêvé ? Dites-le en commentaire"
+  "bouton": "💬 VOTRE IDÉE 👇",
+  "sous": "1 mot ou 1 emoji suffit 👇 · abonnez-vous 🔔"
  }
 }

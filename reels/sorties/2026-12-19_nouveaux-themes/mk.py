@@ -13,17 +13,17 @@ s={"titre":"De nouvelles quêtes arrivent bientôt","type":"type2","sujet":"Rée
  {"type":"photo","t":7.7,"x":800,"y":690,"rot":4,"image":"img/enigme.jpg","cadrage":"50% 60%","legende":"Les énigmes"},
  {"type":"tampon","t":11.0,"x":330,"y":1130,"rot":-8,"texte":"TRÈS BIENTÔT"},
  {"type":"note","t":14.5,"x":800,"y":1170,"rot":5,"titre":"Oups !","texte":"Je reformule…"},
- {"type":"vide","t":17.7,"x":270,"y":1750,"rot":-4,"legende":"Thème secret"},
- {"type":"vide","t":18.6,"x":800,"y":1760,"rot":4,"legende":"Thème secret"},
+ {"type":"vide","t":17.7,"x":270,"y":1750,"rot":-4,"legende":"Votre idée ?"},
+ {"type":"vide","t":18.6,"x":800,"y":1760,"rot":4,"legende":"Votre idée ?"},
  {"type":"tampon","t":22.6,"x":545,"y":2130,"rot":-7,"texte":"TOP SECRET"}
 ],
 "liens":[],
 "camera":[{"t":0,"x":540,"y":930,"z":0.92},{"t":16.9,"x":540,"y":980,"z":0.92},{"t":17.5,"x":540,"y":1800,"z":1.0},{"t":24.0,"x":540,"y":1830,"z":0.97},{"t":24.45,"x":540,"y":1500,"z":0.44},{"t":32.5,"x":540,"y":1500,"z":0.42}],
-"fin":{"debut":24.45,"titre":"De nouvelles quêtes\n**arrivent bientôt**","photos":[
+"fin":{"debut":24.45,"titre":"Et vous, quel thème\n**pour vos enfants ?**","photos":[
  {"image":"img/adoubement.jpg","cadrage":"50% 55%","legende":"Les chevaliers"},
- {"image":"img/tresor.jpg","cadrage":"50% 70%","legende":"Et bientôt…"},
- {"image":"img/enigme.jpg","cadrage":"50% 60%","legende":"… la surprise"}],
- "bouton":"🔔 ABONNEZ-VOUS","sous":"Votre thème rêvé ? Dites-le en commentaire"}}
+ {"image":"img/idee1.jpg","cadrage":"50% 50%","legende":"Votre idée ?"},
+ {"image":"img/idee2.jpg","cadrage":"50% 50%","legende":"Et la vôtre ?"}],
+ "bouton":"💬 VOTRE IDÉE 👇","sous":"1 mot ou 1 emoji suffit 👇 · abonnez-vous 🔔"}}
 for p in s["planche"]:
     p["t"]=round(p["t"]*F,2)
     if "fin" in p and p["fin"]: p["fin"]=round(p["fin"]*F,2)
