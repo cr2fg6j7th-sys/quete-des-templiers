@@ -1,0 +1,64 @@
+{
+  "titre": "26 décembre : les cadeaux déjà oubliés",
+  "sujet": "Lendemain de Noël, les cadeaux ne suffisent plus (16)",
+  "promesses": ["ville", "pret-2-minutes", "prix-par-groupe", "apercu-gratuit"],
+  "musique": "piste-16438",
+  "rebours": "Réponse dans",
+  "scenes": [
+    {
+      "type": "probleme", "debut": 0, "fin": 3.4,
+      "badge": "ATTENDEZ LA FIN",
+      "l1": "26 décembre, 10 h :",
+      "l2": "**« On s'ennuie… »**",
+      "image": "img/s1.jpg",
+      "prompt": "Image réutilisée (type2-souvenir/cadeaux.jpg), aucune génération."
+    },
+    {
+      "type": "probleme", "debut": 3.4, "fin": 7.2,
+      "surtitre": "ET POURTANT…",
+      "l1": "Plein de cadeaux…",
+      "l2": "**déjà oubliés.**",
+      "stickers": ["Piles à plat", "Encore un écran ?", "Il pleut", "Il reste 10 jours"],
+      "image": "img/s2.jpg",
+      "prompt": "Image réutilisée (grands-parents/s2.jpg), aucune génération."
+    },
+    {
+      "type": "solution", "debut": 7.2, "fin": 10.9,
+      "surtitre": "LA SOLUTION",
+      "l1": "Le vrai cadeau :",
+      "l2": "**une aventure.**",
+      "pastille": "PRÊTE EN 2 MINUTES",
+      "cta": "🗝️ C'est par ici : **lien en bio**",
+      "image": "img/s3.jpg",
+      "prompt": "Image réutilisée (noel-cousins/depart.jpg), aucune génération."
+    },
+    {
+      "type": "benefice", "debut": 10.9, "fin": 14.5,
+      "surtitre": "DANS VOTRE VILLE",
+      "l1": "Des énigmes,",
+      "l2": "**dans vos rues.**",
+      "cta": "👀 Le trésor arrive **à la fin**…",
+      "image": "img/s4.jpg",
+      "prompt": "Image réutilisée (noel-cousins/enigme.jpg), aucune génération."
+    },
+    {
+      "type": "benefice", "debut": 14.5, "fin": 18.1,
+      "surtitre": "PETIT PRIX",
+      "l1": "Cousins compris :",
+      "l2": "**même prix.**",
+      "cta": "📲 Votre aperçu : **lien en bio**",
+      "image": "img/s5.jpg",
+      "prompt": "Image réutilisée (trajet-parc/s5.jpg), aucune génération."
+    },
+    {
+      "type": "cta", "debut": 18.1, "fin": 22,
+      "surtitre": "MAQUETELEGENDAIRE.FR",
+      "l1": "Le cadeau qui dure",
+      "l2": "**toute la vie.**",
+      "bouton": "CRÉER MON APERÇU GRATUIT",
+      "sous_bouton": "Détails sur notre site · lien en bio",
+      "image": "img/s6.jpg",
+      "prompt": "Image réutilisée (noel-cousins/tresor.jpg), aucune génération."
+    }
+  ]
+}

@@ -114,3 +114,11 @@
 - **Solution** : « Une chasse au trésor / *loin de la foule.* »
 - **Promesse** : `ville`, `pret-2-minutes`, `prix-par-groupe`
 - **SEO** : marché de Noël avec des enfants, sortie enfant Noël Alsace, chasse au trésor enfant, activité famille week-end
+
+## 16. Le lendemain de Noël, les cadeaux déjà oubliés (utilisé le 20/12/2026)
+- **Problème** : le 26 décembre, les cadeaux sont délaissés, les enfants s'ennuient, il reste des jours de vacances.
+- **Accroche** : « 26 décembre, 10 h : / *« On s'ennuie… »* »
+- **Stickers** : « Piles à plat », « Encore un écran ? », « Il pleut », « Il reste 10 jours »
+- **Solution** : « Le vrai cadeau : / *une aventure.* »
+- **Promesse** : `ville`, `pret-2-minutes`, `prix-par-groupe`, `apercu-gratuit`
+- **SEO** : activité enfant vacances de Noël, que faire après Noël avec les enfants, chasse au trésor enfant
