@@ -1,0 +1,325 @@
+{
+ "titre": "31 décembre : la dernière aventure de l'année",
+ "type": "type2",
+ "sujet": "Réel type 2 : après-midi du 31 décembre (Nouvel An) avec les enfants",
+ "promesses": [
+  "ville",
+  "pret-2-minutes",
+  "prix-par-groupe"
+ ],
+ "musique": "piste-99591",
+ "musique_db": -15,
+ "voix_fichier": "voix-a.mp3",
+ "duree": 25,
+ "titre_accroche": {
+  "texte": "**31 décembre**, 16 h :\nils sont intenables",
+  "debut": 0,
+  "fin": 3.0
+ },
+ "sous_titres": [
+  {
+   "debut": 0,
+   "fin": 1.24,
+   "texte": "**31 décembre**,"
+  },
+  {
+   "debut": 1.28,
+   "fin": 2.26,
+   "texte": "16 h."
+  },
+  {
+   "debut": 2.28,
+   "fin": 3.56,
+   "texte": "Le repas **n'est pas prêt**,"
+  },
+  {
+   "debut": 3.6,
+   "fin": 4.5,
+   "texte": "les invités arrivent"
+  },
+  {
+   "debut": 4.56,
+   "fin": 5.62,
+   "texte": "dans **3 heures**…"
+  },
+  {
+   "debut": 5.64,
+   "fin": 6.74,
+   "texte": "et les enfants, eux,"
+  },
+  {
+   "debut": 6.76,
+   "fin": 8.2,
+   "texte": "ne tiennent **plus en place**."
+  },
+  {
+   "debut": 8.4,
+   "fin": 9.54,
+   "texte": "Et si vous leur offriez"
+  },
+  {
+   "debut": 9.6,
+   "fin": 10.62,
+   "texte": "**la dernière aventure**"
+  },
+  {
+   "debut": 10.64,
+   "fin": 11.4,
+   "texte": "de l'année ?"
+  },
+  {
+   "debut": 11.44,
+   "fin": 12.28,
+   "texte": "Une **chasse au trésor**"
+  },
+  {
+   "debut": 12.3,
+   "fin": 13.08,
+   "texte": "de **chevaliers**,"
+  },
+  {
+   "debut": 13.08,
+   "fin": 14.08,
+   "texte": "dans **votre ville**."
+  },
+  {
+   "debut": 14.1,
+   "fin": 14.95,
+   "texte": "Des **énigmes**,"
+  },
+  {
+   "debut": 14.98,
+   "fin": 15.84,
+   "texte": "le **Grand Maître**,"
+  },
+  {
+   "debut": 15.86,
+   "fin": 16.88,
+   "texte": "un **trésor**…"
+  },
+  {
+   "debut": 16.9,
+   "fin": 18.0,
+   "texte": "Prête en **2 minutes**,"
+  },
+  {
+   "debut": 18.02,
+   "fin": 18.9,
+   "texte": "et le **même prix**"
+  },
+  {
+   "debut": 18.9,
+   "fin": 20.14,
+   "texte": "pour tous les **petits invités**."
+  },
+  {
+   "debut": 20.16,
+   "fin": 21.26,
+   "texte": "Finissez l'année…"
+  },
+  {
+   "debut": 21.3,
+   "fin": 22.36,
+   "texte": "**en légende** !"
+  }
+ ],
+ "planche": [
+  {
+   "type": "vide",
+   "t": 0,
+   "fin": 2.3,
+   "x": 270,
+   "y": 700,
+   "rot": -5,
+   "legende": "?"
+  },
+  {
+   "type": "vide",
+   "t": 0,
+   "fin": 5.7,
+   "x": 800,
+   "y": 690,
+   "rot": 4,
+   "legende": "?"
+  },
+  {
+   "type": "photo",
+   "t": 2.3,
+   "x": 270,
+   "y": 700,
+   "rot": -5,
+   "image": "img/repas.jpg",
+   "cadrage": "50% 55%",
+   "legende": "Le repas…"
+  },
+  {
+   "type": "photo",
+   "t": 5.7,
+   "x": 800,
+   "y": 690,
+   "rot": 4,
+   "image": "img/agites.jpg",
+   "cadrage": "50% 55%",
+   "legende": "Les enfants !"
+  },
+  {
+   "type": "tampon",
+   "t": 7.4,
+   "x": 545,
+   "y": 1150,
+   "rot": -8,
+   "texte": "INTENABLES"
+  },
+  {
+   "type": "note",
+   "t": 11.5,
+   "x": 290,
+   "y": 1590,
+   "rot": -4,
+   "titre": "Le plan",
+   "texte": "Une chasse au trésor"
+  },
+  {
+   "type": "note",
+   "t": 13.1,
+   "x": 790,
+   "y": 1600,
+   "rot": 3,
+   "titre": "Le terrain",
+   "texte": "Votre ville"
+  },
+  {
+   "type": "note",
+   "t": 14.1,
+   "x": 290,
+   "y": 1860,
+   "rot": 3,
+   "titre": "Le défi",
+   "texte": "Des énigmes"
+  },
+  {
+   "type": "note",
+   "t": 15.9,
+   "x": 790,
+   "y": 1870,
+   "rot": -3,
+   "titre": "La fin",
+   "texte": "Un trésor"
+  },
+  {
+   "type": "photo",
+   "t": 16.9,
+   "x": 300,
+   "y": 2950,
+   "rot": -4,
+   "image": "img/depart.jpg",
+   "cadrage": "45% 65%",
+   "legende": "Prête en 2 min"
+  },
+  {
+   "type": "photo",
+   "t": 18.0,
+   "x": 790,
+   "y": 2990,
+   "rot": 3,
+   "image": "img/invites.jpg",
+   "cadrage": "50% 55%",
+   "legende": "Tous les invités"
+  },
+  {
+   "type": "tampon",
+   "t": 18.5,
+   "x": 545,
+   "y": 2640,
+   "rot": -7,
+   "texte": "MÊME PRIX"
+  }
+ ],
+ "liens": [
+  {
+   "d": "M 485 1590 C 530 1560 560 1560 595 1590",
+   "t": 12.9
+  },
+  {
+   "d": "M 720 1700 C 640 1760 470 1730 380 1770",
+   "t": 13.9
+  },
+  {
+   "d": "M 485 1860 C 530 1830 560 1830 595 1865",
+   "t": 15.7
+  }
+ ],
+ "camera": [
+  {
+   "t": 0,
+   "x": 540,
+   "y": 930,
+   "z": 0.92
+  },
+  {
+   "t": 10.8,
+   "x": 540,
+   "y": 950,
+   "z": 0.92
+  },
+  {
+   "t": 11.4,
+   "x": 540,
+   "y": 1730,
+   "z": 1.0
+  },
+  {
+   "t": 16.3,
+   "x": 540,
+   "y": 1760,
+   "z": 0.98
+  },
+  {
+   "t": 16.85,
+   "x": 540,
+   "y": 2910,
+   "z": 1.0
+  },
+  {
+   "t": 19.6,
+   "x": 540,
+   "y": 2930,
+   "z": 0.97
+  },
+  {
+   "t": 20.16,
+   "x": 540,
+   "y": 1700,
+   "z": 0.44
+  },
+  {
+   "t": 25,
+   "x": 540,
+   "y": 1700,
+   "z": 0.42
+  }
+ ],
+ "fin": {
+  "debut": 20.16,
+  "titre": "Finissez l'année\n**en légende !**",
+  "photos": [
+   {
+    "image": "img/enigme.jpg",
+    "cadrage": "50% 60%",
+    "legende": "Les énigmes"
+   },
+   {
+    "image": "img/tresor.jpg",
+    "cadrage": "50% 70%",
+    "legende": "Le trésor"
+   },
+   {
+    "image": "img/adoubement.jpg",
+    "cadrage": "50% 55%",
+    "legende": "Les chevaliers"
+   }
+  ],
+  "bouton": "CRÉER MON APERÇU GRATUIT",
+  "sous": "Détails sur notre site · lien en bio"
+ }
+}
