@@ -1,7 +1,7 @@
 # Bon réveillon (réel type 2 de vœux, Instagram + Facebook) — 24/12/2026
 
 **Voix** : ElevenLabs « Elisa », 1 prise (derniers crédits du compte : 123 sur 130), posée à 4 s
-**Musique** : piste-33810 · **Images** : déjà produites · **Promesses** : aucune (vœux, pas de vente)
+**Habillage** : couleurs de Noël (vert sapin, rouge, or, neige) — exception à la charte, demandée par Nathan · **Musique** : piste-33810 · **Images** : déjà produites · **Promesses** : aucune (vœux, pas de vente)
 **Musique tendance (compte pro)** : chercher « christmas piano », « silent night » ou « cozy christmas ».
 
 ## Légende (Instagram et Facebook)
@@ -24,4 +24,4 @@ Et chez vous, quelle est LA tradition du réveillon ? 🎄👇
 
 ## Couverture
 
-Image du Réel à 15 s (écran final « Joyeux Noël à toutes les familles »).
+`couverture.jpg` (écran final « Joyeux Noël à toutes les familles », couleurs de Noël).

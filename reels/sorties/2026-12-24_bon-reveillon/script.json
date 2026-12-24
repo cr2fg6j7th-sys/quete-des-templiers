@@ -180,5 +180,6 @@
   ],
   "bouton": "🎄 JOYEUX NOËL",
   "sous": "Toute l'équipe de Ma Quête Légendaire"
- }
+ },
+ "theme_css": "\n/* Thème Noël : vert sapin, rouge, or, neige */\nbody{background:#163a2b}\n#papier{background:radial-gradient(circle at 12% 18%,rgba(255,255,255,.55) 0 3px,transparent 4px) 17px 41px/173px 191px,radial-gradient(circle at 70% 60%,rgba(255,255,255,.4) 0 2px,transparent 3px) 63px 9px/127px 149px,radial-gradient(circle at 40% 85%,rgba(255,255,255,.3) 0 2px,transparent 3px) 29px 77px/97px 113px,radial-gradient(ellipse at 50% 40%,#2f6d4d 0%,#1e4d37 55%,#123326 100%)}\n#grain{opacity:.12}\n#vignette{background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 55%,rgba(0,20,10,.45) 100%)}\n#titre,.fin-titre{color:#fff6e0;text-shadow:0 4px 18px rgba(0,0,0,.45)}\n#titre b,.fin-titre b{color:#f0c75e}\n.fin-marque{color:#f0c75e}\n.fin-filet{background:#f0c75e}\n.fin-sous{color:#fff6e0}\n.fin-bouton{background:#c0262d;box-shadow:0 12px 26px rgba(120,10,20,.45)}\n.tampon{color:#f0c75e;border-color:#f0c75e;mix-blend-mode:normal;opacity:.95;background:rgba(192,38,45,.85)}\n#soustitre b{color:#c0262d}\n.note{background:#fff8ea;border-color:#e8d3a0}\n.note .tt{color:#c0262d;border-bottom-color:#e8c97a}\n.note .tx{color:#1e4d37}\n.liens path{stroke:#f0c75e}\n.vide{border-color:#f0c75e;color:#f0c75e;background:rgba(255,255,255,.06)}\n.pola .leg{color:#1e4d37}\n.pola .ph img{filter:none}\n.scotch{background:rgba(192,38,45,.88)}\n"
 }

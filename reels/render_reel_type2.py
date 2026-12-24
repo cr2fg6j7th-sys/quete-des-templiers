@@ -100,6 +100,8 @@ def main():
         sys.exit("Script refusé :\n- " + "\n- ".join(err))
     html = (ICI / "gabarit-type2.html").read_text(encoding="utf-8")
     html = html.replace("__FONTS__", (ICI / "fonts").as_uri()).replace("__DATA__", json.dumps(s, ensure_ascii=False))
+    if s0.get("theme_css"):                              # habillage exceptionnel (ex. couleurs de Noël), demandé par Nathan
+        html = html.replace("</style>", s0["theme_css"] + "\n</style>", 1)
     tmp = sp.parent / "_reel2.html"; tmp.write_text(html, encoding="utf-8")
     duree = s["duree"]; n = int(round(duree * FPS))
     with sync_playwright() as p:
