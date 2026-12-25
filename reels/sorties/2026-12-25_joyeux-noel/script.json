@@ -1,0 +1,182 @@
+{
+ "titre": "Joyeux Noël (25 décembre)",
+ "type": "type2",
+ "sujet": "Réel type 2 sans voix : vœux du 25 décembre",
+ "promesses": [],
+ "musique": "piste-15831",
+ "musique_db": -8,
+ "duree": 20,
+ "theme_css": "\n/* Thème Noël : vert sapin, rouge, or, neige */\nbody{background:#163a2b}\n#papier{background:radial-gradient(circle at 12% 18%,rgba(255,255,255,.55) 0 3px,transparent 4px) 17px 41px/173px 191px,radial-gradient(circle at 70% 60%,rgba(255,255,255,.4) 0 2px,transparent 3px) 63px 9px/127px 149px,radial-gradient(circle at 40% 85%,rgba(255,255,255,.3) 0 2px,transparent 3px) 29px 77px/97px 113px,radial-gradient(ellipse at 50% 40%,#2f6d4d 0%,#1e4d37 55%,#123326 100%)}\n#grain{opacity:.12}\n#vignette{background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 55%,rgba(0,20,10,.45) 100%)}\n#titre,.fin-titre{color:#fff6e0;text-shadow:0 4px 18px rgba(0,0,0,.45)}\n#titre b,.fin-titre b{color:#f0c75e}\n.fin-marque{color:#f0c75e}\n.fin-filet{background:#f0c75e}\n.fin-sous{color:#fff6e0}\n.fin-bouton{background:#c0262d;box-shadow:0 12px 26px rgba(120,10,20,.45)}\n.tampon{color:#f0c75e;border-color:#f0c75e;mix-blend-mode:normal;opacity:.95;background:rgba(192,38,45,.85)}\n#soustitre b{color:#c0262d}\n.note{background:#fff8ea;border-color:#e8d3a0}\n.note .tt{color:#c0262d;border-bottom-color:#e8c97a}\n.note .tx{color:#1e4d37}\n.liens path{stroke:#f0c75e}\n.vide{border-color:#f0c75e;color:#f0c75e;background:rgba(255,255,255,.06)}\n.pola .leg{color:#1e4d37}\n.pola .ph img{filter:none}\n.scotch{background:rgba(192,38,45,.88)}\n",
+ "titre_accroche": {
+  "texte": "**Joyeux Noël**\nà tous !",
+  "debut": 0,
+  "fin": 3.4
+ },
+ "sous_titres": [
+  {
+   "debut": 0.6,
+   "fin": 2.4,
+   "texte": "**Noël**, c'est aujourd'hui !"
+  },
+  {
+   "debut": 2.6,
+   "fin": 4.4,
+   "texte": "Des yeux qui **brillent**,"
+  },
+  {
+   "debut": 4.6,
+   "fin": 6.4,
+   "texte": "des **cadeaux** à ouvrir,"
+  },
+  {
+   "debut": 6.6,
+   "fin": 8.4,
+   "texte": "des **rires** autour de la table…"
+  },
+  {
+   "debut": 8.6,
+   "fin": 10.4,
+   "texte": "et surtout,"
+  },
+  {
+   "debut": 10.6,
+   "fin": 12.6,
+   "texte": "le bonheur d'être **ensemble**."
+  },
+  {
+   "debut": 12.8,
+   "fin": 14.4,
+   "texte": "**Joyeux Noël** !"
+  }
+ ],
+ "planche": [
+  {
+   "type": "vide",
+   "t": 0,
+   "fin": 2.6,
+   "x": 270,
+   "y": 700,
+   "rot": -5,
+   "legende": "?"
+  },
+  {
+   "type": "vide",
+   "t": 0,
+   "fin": 4.6,
+   "x": 800,
+   "y": 690,
+   "rot": 4,
+   "legende": "?"
+  },
+  {
+   "type": "photo",
+   "t": 2.6,
+   "x": 270,
+   "y": 700,
+   "rot": -5,
+   "image": "img/marche.jpg",
+   "cadrage": "50% 50%",
+   "legende": "Les lumières"
+  },
+  {
+   "type": "photo",
+   "t": 4.6,
+   "x": 800,
+   "y": 690,
+   "rot": 4,
+   "image": "img/cadeaux.jpg",
+   "cadrage": "50% 55%",
+   "legende": "Les cadeaux"
+  },
+  {
+   "type": "tampon",
+   "t": 1.4,
+   "x": 545,
+   "y": 1150,
+   "rot": -8,
+   "texte": "25 DÉCEMBRE"
+  },
+  {
+   "type": "photo",
+   "t": 6.8,
+   "x": 300,
+   "y": 1700,
+   "rot": -4,
+   "image": "img/repas.jpg",
+   "cadrage": "50% 55%",
+   "legende": "Tous à table"
+  },
+  {
+   "type": "photo",
+   "t": 10.6,
+   "x": 790,
+   "y": 1740,
+   "rot": 3,
+   "image": "img/depart.jpg",
+   "cadrage": "45% 65%",
+   "legende": "Ensemble"
+  }
+ ],
+ "liens": [],
+ "camera": [
+  {
+   "t": 0,
+   "x": 540,
+   "y": 930,
+   "z": 0.92
+  },
+  {
+   "t": 6.0,
+   "x": 540,
+   "y": 950,
+   "z": 0.92
+  },
+  {
+   "t": 6.6,
+   "x": 540,
+   "y": 1650,
+   "z": 1.0
+  },
+  {
+   "t": 12.3,
+   "x": 540,
+   "y": 1680,
+   "z": 0.97
+  },
+  {
+   "t": 12.8,
+   "x": 540,
+   "y": 1500,
+   "z": 0.44
+  },
+  {
+   "t": 20,
+   "x": 540,
+   "y": 1500,
+   "z": 0.42
+  }
+ ],
+ "fin": {
+  "debut": 12.8,
+  "titre": "Joyeux Noël\n**à toutes les familles**",
+  "photos": [
+   {
+    "image": "img/repas.jpg",
+    "cadrage": "50% 55%",
+    "legende": "En famille"
+   },
+   {
+    "image": "img/tresor.jpg",
+    "cadrage": "50% 70%",
+    "legende": "Des merveilles"
+   },
+   {
+    "image": "img/depart.jpg",
+    "cadrage": "45% 65%",
+    "legende": "Et des aventures"
+   }
+  ],
+  "bouton": "🎄 JOYEUX NOËL",
+  "sous": "Toute l'équipe de Ma Quête Légendaire"
+ }
+}
