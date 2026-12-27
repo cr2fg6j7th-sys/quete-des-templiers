@@ -1,6 +1,6 @@
 {
- "titre": "Rentrée lundi, et on n'a rien fait",
- "sujet": "Dernier week-end des vacances (17)",
+ "titre": "Rentrée dans 8 jours, et on n'a rien fait",
+ "sujet": "Fin des vacances, rentrée dans 8 jours (17)",
  "promesses": [
   "ville",
   "pret-2-minutes",
@@ -15,7 +15,7 @@
    "debut": 0,
    "fin": 3.4,
    "badge": "ATTENDEZ LA FIN",
-   "l1": "Rentrée lundi…",
+   "l1": "Rentrée dans 8 jours…",
    "l2": "**et on n'a rien fait.**",
    "image": "img/s1.jpg",
    "prompt": "Image réutilisée, aucune génération."
@@ -24,11 +24,11 @@
    "type": "probleme",
    "debut": 3.4,
    "fin": 7.2,
-   "surtitre": "LE DERNIER WEEK-END",
+   "surtitre": "LA DERNIÈRE SEMAINE",
    "l1": "Il pleut, on tourne",
    "l2": "**en rond au salon.**",
    "stickers": [
-    "Rentrée lundi",
+    "Plus que 8 jours",
     "Déjà fini ?",
     "Cartables à faire",
     "On s'ennuie"
