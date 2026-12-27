@@ -122,3 +122,9 @@
 - **Solution** : « Le vrai cadeau : / *une aventure.* »
 - **Promesse** : `ville`, `pret-2-minutes`, `prix-par-groupe`, `apercu-gratuit`
 - **SEO** : activité enfant vacances de Noël, que faire après Noël avec les enfants, chasse au trésor enfant
+
+### 17. Dernier week-end des vacances, rentrée lundi
+- **Problème** : « Rentrée lundi… / *et on n'a rien fait.* » ; il pleut, on tourne en rond au salon.
+- **Solution** : « Une dernière aventure / *avant la rentrée.* »
+- **Promesse** : `ville`, `pret-2-minutes`, `prix-par-groupe`, `apercu-gratuit`
+- **SEO** : activité enfant fin des vacances, que faire le dernier week-end des vacances, chasse au trésor enfant
