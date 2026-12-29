@@ -1,0 +1,296 @@
+{
+ "titre": "Les jours flous entre Noël et le Nouvel An",
+ "type": "type2",
+ "sujet": "Réel type 2 : les jours flous entre Noël et le Nouvel An (nouveau thème)",
+ "promesses": [
+  "ville"
+ ],
+ "musique": "piste-39844",
+ "musique_db": -15,
+ "duree": 26,
+ "voix": {
+  "voix": "ff_siwis",
+  "vitesse": 0.9,
+  "phrases": [
+   {
+    "debut": 0.4,
+    "texte": "Entre Noël et le Nouvel An… on ne sait plus quel jour on est.",
+    "sous_titres": [
+     "Entre **Noël**",
+     "et le **Nouvel An**…",
+     "on ne sait plus",
+     "**quel jour** on est."
+    ]
+   },
+   {
+    "debut": 4.3,
+    "texte": "Le pyjama reste toute la journée. La bûche aussi.",
+    "sous_titres": [
+     "Le **pyjama** reste",
+     "toute la journée.",
+     "La **bûche** aussi."
+    ]
+   },
+   {
+    "debut": 7.9,
+    "texte": "Et les enfants, eux, tournent en rond.",
+    "sous_titres": [
+     "Et les **enfants**, eux,",
+     "tournent **en rond**."
+    ]
+   },
+   {
+    "debut": 10.5,
+    "texte": "Alors, pour ces jours un peu flous, offrez-leur un vrai souvenir :",
+    "sous_titres": [
+     "Alors, pour ces jours",
+     "un peu **flous**,",
+     "offrez-leur",
+     "un **vrai souvenir** :"
+    ]
+   },
+   {
+    "debut": 14.4,
+    "texte": "une chasse au trésor de chevaliers, dans les rues de votre ville.",
+    "sous_titres": [
+     "une **chasse au trésor**",
+     "de **chevaliers**,",
+     "dans les rues",
+     "de **votre ville**."
+    ]
+   },
+   {
+    "debut": 19.0,
+    "texte": "Ces vacances méritent mieux que le canapé !",
+    "sous_titres": [
+     "Ces vacances méritent",
+     "mieux que le **canapé** !"
+    ]
+   }
+  ]
+ },
+ "titre_accroche": {
+  "texte": "On est **quel jour**,\ndéjà ?",
+  "debut": 0,
+  "fin": 3.7095011337868478
+ },
+ "planche": [
+  {
+   "type": "vide",
+   "t": 0,
+   "fin_sur": [
+    0,
+    1
+   ],
+   "x": 270,
+   "y": 700,
+   "rot": -5,
+   "legende": "Mardi ?"
+  },
+  {
+   "type": "vide",
+   "t": 0,
+   "fin_sur": [
+    0,
+    2
+   ],
+   "x": 800,
+   "y": 690,
+   "rot": 4,
+   "legende": "Jeudi ?"
+  },
+  {
+   "type": "photo",
+   "sur": [
+    0,
+    1
+   ],
+   "x": 270,
+   "y": 700,
+   "rot": -5,
+   "image": "img/s2.jpg",
+   "cadrage": "50% 55%",
+   "legende": "Lundi ? Jeudi ?"
+  },
+  {
+   "type": "photo",
+   "sur": [
+    0,
+    2
+   ],
+   "x": 800,
+   "y": 690,
+   "rot": 4,
+   "image": "img/repas.jpg",
+   "cadrage": "50% 55%",
+   "legende": "Encore des restes"
+  },
+  {
+   "type": "tampon",
+   "sur": [
+    0,
+    3
+   ],
+   "x": 545,
+   "y": 1150,
+   "rot": -8,
+   "texte": "QUEL JOUR ?"
+  },
+  {
+   "type": "note",
+   "sur": [
+    1,
+    0
+   ],
+   "decalage": 0.3,
+   "x": 290,
+   "y": 1590,
+   "rot": -4,
+   "titre": "Le pyjama",
+   "texte": "Toute la journée"
+  },
+  {
+   "type": "note",
+   "sur": [
+    1,
+    2
+   ],
+   "x": 790,
+   "y": 1600,
+   "rot": 3,
+   "titre": "La bûche",
+   "texte": "Encore une part ?"
+  },
+  {
+   "type": "note",
+   "sur": [
+    2,
+    1
+   ],
+   "x": 545,
+   "y": 1860,
+   "rot": 2,
+   "titre": "Les enfants",
+   "texte": "Tournent en rond 🌀"
+  },
+  {
+   "type": "tampon",
+   "sur": [
+    3,
+    3
+   ],
+   "x": 545,
+   "y": 2640,
+   "rot": -6,
+   "texte": "UN VRAI SOUVENIR"
+  },
+  {
+   "type": "photo",
+   "sur": [
+    4,
+    0
+   ],
+   "x": 300,
+   "y": 2950,
+   "rot": -4,
+   "image": "img/s3.jpg",
+   "cadrage": "50% 50%",
+   "legende": "La quête"
+  },
+  {
+   "type": "photo",
+   "sur": [
+    4,
+    2
+   ],
+   "x": 790,
+   "y": 2990,
+   "rot": 4,
+   "image": "img/s4.jpg",
+   "cadrage": "50% 55%",
+   "legende": "Dans vos rues"
+  }
+ ],
+ "liens": [
+  {
+   "d": "M 485 1600 C 530 1570 560 1570 595 1600",
+   "sur": [
+    1,
+    2
+   ]
+  }
+ ],
+ "camera": [
+  {
+   "t": 0,
+   "x": 540,
+   "y": 930,
+   "z": 0.92
+  },
+  {
+   "t": 3.909501133786848,
+   "x": 540,
+   "y": 950,
+   "z": 0.92
+  },
+  {
+   "t": 4.3,
+   "x": 540,
+   "y": 1730,
+   "z": 1.0
+  },
+  {
+   "t": 9.856938775510203,
+   "x": 540,
+   "y": 1760,
+   "z": 0.98
+  },
+  {
+   "t": 10.8,
+   "x": 540,
+   "y": 2880,
+   "z": 1.0
+  },
+  {
+   "t": 17.766666666666666,
+   "x": 540,
+   "y": 2910,
+   "z": 0.98
+  },
+  {
+   "t": 18.166666666666664,
+   "x": 540,
+   "y": 1700,
+   "z": 0.44
+  },
+  {
+   "t": 26,
+   "x": 540,
+   "y": 1700,
+   "z": 0.42
+  }
+ ],
+ "fin": {
+  "debut": 18.17,
+  "titre": "Des jours flous…\n**et légendaires !**",
+  "photos": [
+   {
+    "image": "img/s6.jpg",
+    "cadrage": "50% 60%",
+    "legende": "Le trésor"
+   },
+   {
+    "image": "img/tresor.jpg",
+    "cadrage": "50% 70%",
+    "legende": "En famille"
+   },
+   {
+    "image": "img/s3.jpg",
+    "cadrage": "50% 50%",
+    "legende": "Nos chevaliers"
+   }
+  ],
+  "bouton": "🗝️ APERÇU GRATUIT",
+  "sous": "Lien en bio · abonnez-vous 🔔"
+ }
+}
