@@ -1,0 +1,205 @@
+{
+ "titre": "Bonne année 2027",
+ "type": "type2",
+ "sujet": "Réel type 2 : vœux de bonne année 2027",
+ "promesses": [],
+ "musique": "piste-75944",
+ "musique_db": -13,
+ "voix_fichier": "voix-a.mp3",
+ "duree": 21,
+ "theme_css": "\n/* Thème Nouvel An : nuit bleue, or, confettis */\nbody{background:#111a2e}\n#papier{background:radial-gradient(circle at 15% 20%,#f0c75e 0 4px,transparent 5px) 23px 31px/170px 190px,radial-gradient(circle at 60% 70%,#c0262d 0 3px,transparent 4px) 71px 13px/130px 150px,radial-gradient(circle at 40% 40%,rgba(255,255,255,.7) 0 2px,transparent 3px) 9px 57px/97px 113px,radial-gradient(circle at 80% 30%,#f0c75e 0 2px,transparent 3px) 47px 89px/151px 127px,radial-gradient(ellipse at 50% 35%,#2a3a63 0%,#1a2645 55%,#0d1424 100%)}\n#grain{opacity:.1}\n#vignette{background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 55%,rgba(0,0,10,.5) 100%)}\n#titre,.fin-titre{color:#fff6e0;text-shadow:0 4px 18px rgba(0,0,0,.5)}\n#titre b,.fin-titre b{color:#f0c75e}\n.fin-marque{color:#f0c75e}.fin-filet{background:#f0c75e}.fin-sous{color:#fff6e0}\n.fin-bouton{background:#f0c75e;color:#1a2645;box-shadow:0 12px 26px rgba(0,0,0,.45)}\n.tampon{color:#1a2645;border-color:#f0c75e;mix-blend-mode:normal;opacity:.97;background:#f0c75e}\n#soustitre b{color:#b8862b}\n.note{background:#fff8ea;border-color:#e8d3a0}.note .tt{color:#1a2645;border-bottom-color:#e8c97a}.note .tx{color:#b8862b}\n.liens path{stroke:#f0c75e}\n.vide{border-color:#f0c75e;color:#f0c75e;background:rgba(255,255,255,.06)}\n.pola .leg{color:#1a2645}.pola .ph img{filter:none}\n.scotch{background:rgba(240,199,94,.9)}\n",
+ "titre_accroche": {
+  "texte": "**3, 2, 1…**\nBonne année !",
+  "debut": 0,
+  "fin": 3.7
+ },
+ "sous_titres": [
+  {
+   "debut": 2.66,
+   "fin": 3.7,
+   "texte": "**Bonne année** !"
+  },
+  {
+   "debut": 3.73,
+   "fin": 5.2,
+   "texte": "Que **2027** vous apporte"
+  },
+  {
+   "debut": 5.3,
+   "fin": 6.12,
+   "texte": "de la **joie**,"
+  },
+  {
+   "debut": 6.18,
+   "fin": 7.1,
+   "texte": "des **rires**…"
+  },
+  {
+   "debut": 7.14,
+   "fin": 7.75,
+   "texte": "et plein de belles"
+  },
+  {
+   "debut": 7.78,
+   "fin": 9.35,
+   "texte": "**aventures** en famille."
+  },
+  {
+   "debut": 9.38,
+   "fin": 10.6,
+   "texte": "Merci d'avoir été là,"
+  },
+  {
+   "debut": 10.7,
+   "fin": 12.05,
+   "texte": "avec nous, **cette année**."
+  },
+  {
+   "debut": 12.06,
+   "fin": 13.3,
+   "texte": "**Bonne année** à tous !"
+  }
+ ],
+ "planche": [
+  {
+   "type": "vide",
+   "t": 0,
+   "fin": 5.3,
+   "x": 270,
+   "y": 700,
+   "rot": -5,
+   "legende": "2026"
+  },
+  {
+   "type": "vide",
+   "t": 0,
+   "fin": 6.34,
+   "x": 800,
+   "y": 690,
+   "rot": 4,
+   "legende": "2027"
+  },
+  {
+   "type": "tampon",
+   "t": 0.9,
+   "x": 545,
+   "y": 1150,
+   "rot": -8,
+   "texte": "2027 ✨"
+  },
+  {
+   "type": "photo",
+   "t": 5.3,
+   "x": 270,
+   "y": 700,
+   "rot": -5,
+   "image": "img/repas.jpg",
+   "cadrage": "50% 55%",
+   "legende": "De la joie"
+  },
+  {
+   "type": "photo",
+   "t": 6.34,
+   "x": 800,
+   "y": 690,
+   "rot": 4,
+   "image": "img/marche.jpg",
+   "cadrage": "50% 50%",
+   "legende": "Des rires"
+  },
+  {
+   "type": "note",
+   "t": 8.0,
+   "x": 290,
+   "y": 1590,
+   "rot": -4,
+   "titre": "En 2027",
+   "texte": "Des aventures ⚔️"
+  },
+  {
+   "type": "note",
+   "t": 9.4,
+   "x": 790,
+   "y": 1600,
+   "rot": 3,
+   "titre": "Et surtout",
+   "texte": "Merci à vous 💛"
+  },
+  {
+   "type": "note",
+   "t": 10.9,
+   "x": 545,
+   "y": 1860,
+   "rot": 2,
+   "titre": "Cette année",
+   "texte": "Avec nous ✨"
+  }
+ ],
+ "liens": [
+  {
+   "d": "M 485 1600 C 530 1570 560 1570 595 1600",
+   "t": 9.4
+  }
+ ],
+ "camera": [
+  {
+   "t": 0,
+   "x": 540,
+   "y": 930,
+   "z": 0.92
+  },
+  {
+   "t": 7.4,
+   "x": 540,
+   "y": 950,
+   "z": 0.92
+  },
+  {
+   "t": 7.9,
+   "x": 540,
+   "y": 1730,
+   "z": 1.0
+  },
+  {
+   "t": 11.6,
+   "x": 540,
+   "y": 1760,
+   "z": 0.98
+  },
+  {
+   "t": 12.0,
+   "x": 540,
+   "y": 1500,
+   "z": 0.44
+  },
+  {
+   "t": 21,
+   "x": 540,
+   "y": 1500,
+   "z": 0.42
+  }
+ ],
+ "fin": {
+  "debut": 12.0,
+  "titre": "Bonne année\n**2027 !**",
+  "photos": [
+   {
+    "image": "img/tresor.jpg",
+    "cadrage": "50% 70%",
+    "legende": "De la joie"
+   },
+   {
+    "image": "img/s6.jpg",
+    "cadrage": "50% 60%",
+    "legende": "Des aventures"
+   },
+   {
+    "image": "img/depart.jpg",
+    "cadrage": "45% 65%",
+    "legende": "En famille"
+   }
+  ],
+  "bouton": "✨ BONNE ANNÉE",
+  "sous": "Toute l'équipe de Ma Quête Légendaire"
+ }
+}
